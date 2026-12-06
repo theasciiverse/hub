@@ -41,4 +41,4 @@ This is chess with a proper board. On a big terminal the pieces are drawn large 
   ([stockfishchess.org](https://stockfishchess.org)), GPL-3.0-or-later,
   shipped beside chess-tui with its licence and source
 - Asciiverse edition: Stockfish included and found without any setting
-- License: MIT (chess-tui), GPL-3.0-or-later (Stockfish)
+- License: GPL-3.0-or-later (chess-tui and Stockfish)

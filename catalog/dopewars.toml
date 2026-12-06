@@ -15,8 +15,7 @@ name = "Asciiverse"
 url = "https://asciiverse.sh"
 
 # Ben Webb's dopewars (1998 on), after John E. Dell's MS-DOS Drug Wars; this
-# edition is the curses client and server only: 1.6.2 plus upstream main as
-# of 2026-01-14, a per-user high score file and a CA bundle search for the
+# edition is the curses client and server only: 1.7.0, a per-user high score file and a CA bundle search for the
 # static curl, built by .github/workflows/asciiverse-release.yml.
 [upstream]
 name = "Ben Webb"

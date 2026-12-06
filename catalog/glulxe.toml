@@ -15,7 +15,7 @@ genre = "interpreter"
 name = "Andrew Plotkin"
 url = "https://github.com/erkyrath/glulxe"
 
-# glulxe 0.6.1 with GlkTerm (wide-character branch), four GlkTerm fixes
+# glulxe 0.6.1 plus upstream master of 2026-05-05, with GlkTerm (wide-character branch), four GlkTerm fixes
 # (PATCHES.md in theasciiverse/glulxe)
 [upstream]
 name = "Andrew Plotkin"
@@ -40,8 +40,5 @@ mouse = false
 cast = "asciiverse/glulxe.cast"
 thumbnail_at = 15.0
 
-# TODO: release v0.6.1-av.1 is tagged but not built yet (GitHub Actions
-# blocked by billing on theasciiverse); the archives and SHA256SUMS this
-# reads do not exist until the release workflow runs.
 [release]
 source = "github"
