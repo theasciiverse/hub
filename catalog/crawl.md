@@ -4,7 +4,7 @@ Somewhere deep beneath the world's surface lies the Orb of Zot. "Some say it wil
 
 Between you and it: the Dungeon, and every branch that leads off it. The Orcish Mines. The Elven Halls. The Lair of Beasts, where "there is something to be said about getting gored, mauled and eaten rather than sliced, burnt or stabbed." The Swamp, the Snake Pit, the Slime Pits, the Vaults, the Crypt and, for the brave, Hell itself. To reach the Realm of Zot at all you need at least three magical runes from the bottoms of those branches. And Zot? "No one knows who or what Zot is: demon, god, wizard, something else entirely?" Only that it hunts those who go after the Orb.
 
-- **Twenty-seven species, twenty-six backgrounds**: a Felid Berserker, an Octopode Necromancer, a Mummy, a Troll; play whatever you dare.
+- **Twenty-seven species, twenty-eight backgrounds**: a Felid Berserker, an Octopode Necromancer, a Mummy, a Troll; play whatever you dare.
 - **Gods to serve**: "a number of gods, demons and other assorted powers" will take your worship and grant favours in return, though "most gods resent being scorned".
 - **One life, no grinding**: turn-based and permanent, built by designers on a crusade against grinding and "no-brainers", so every choice counts. Autoexplore and autotravel skip the dull parts.
 - **Still growing**: in active development for twenty years, carried on in the open by the Stone Soup team.
