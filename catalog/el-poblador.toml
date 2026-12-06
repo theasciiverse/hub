@@ -14,16 +14,16 @@ genre = "board"
 
 [developer]
 name = "Vicente Reyes"
-url = "https://sr.ht/~vicho/el_poblador/"
+url = "https://github.com/VichoReyes/el-poblador"
 
 # packaged by Asciiverse with the changes in PATCHES.md
 # (theasciiverse/el-poblador): a start screen, saves in the state folder
 [upstream]
 name = "Vicente Reyes"
-url = "https://sr.ht/~vicho/el_poblador/"
-git = "https://git.sr.ht/~vicho/el_poblador"
+url = "https://github.com/VichoReyes/el-poblador"
+git = "https://github.com/VichoReyes/el-poblador"
 
-# with no arguments our start screen: name three or four players, or
+# with no arguments our start screen: name two to four players, or
 # continue a game saved in ~/.local/state/el-poblador
 [exec]
 game = "el_poblador"

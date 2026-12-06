@@ -19,7 +19,7 @@ card from a neighbour of your choice.
 - **Wheel and deal**: post an offer for everyone, or trade with the bank.
 - **A new island every game**: the tiles are shuffled, and the numbers
   spiral round them the way the board game sets them out.
-- **Three or four players at one keyboard**, each with a hand only they
+- **Two to four players at one keyboard**, each with a hand only they
   should look at.
 - **Save and come back**: the start screen picks up where you left off.
 - **Play across the room**: host a game and friends on your local network
@@ -41,7 +41,7 @@ card from a neighbour of your choice.
 ## Options
 
 - `el_poblador new Ana Bruno Carmen`: start straight away with these
-  players (three or four)
+  players (two to four)
 - `el_poblador serve -addr 0.0.0.0:2222`: host a game for your local
   network; friends join with `ssh -p 2222 <your address>`, pick or name a
   lobby and press Enter when ready
@@ -58,5 +58,5 @@ settler, and the race to ten is as fierce as ever.
 
 ## Credits
 
-- El Poblador: [Vicente Reyes](https://sr.ht/~vicho/el_poblador/)
+- El Poblador: [Vicente Reyes](https://github.com/VichoReyes/el-poblador)
 - License: EUPL-1.2
