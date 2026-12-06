@@ -24,9 +24,11 @@ name = "The XaoS project"
 url = "https://github.com/xaos-project/XaoS"
 git = "https://github.com/xaos-project/XaoS.git"
 
-# the start script runs lib/xaos by its full path, so it finds help/,
-# tutorial/, catalogs/ and examples/ beside it; files it saves go to the
-# folder it was started in
+# Linux and macOS: the start script runs lib/xaos by its full path, so it
+# finds help/, tutorial/, catalogs/ and examples/ beside it; Windows:
+# xaos.exe at the top of the zip finds them beside itself. Files it saves
+# go to the folder it was started in, or the home folder when that is the
+# install folder
 [exec]
 game = "xaos"
 
@@ -38,8 +40,7 @@ rows = 20
 
 # Notcurses: Kitty graphics or Sixel pixels where the terminal has them,
 # else octants, sextants, quadrants or half blocks in 24-bit colour,
-# falling back to 256 colours; -driver aa or View > Blitter > ASCII gives
-# plain ASCII art; the mouse zooms (left in, right out, middle moves), and
+# falling back to 256 colours; View > Renderer > ASCII gives plain ASCII; the mouse zooms (left in, right out, middle moves), and
 # the arrows, a (autopilot) and the menu bar (Enter) work from the keyboard
 [requires]
 utf8 = true
