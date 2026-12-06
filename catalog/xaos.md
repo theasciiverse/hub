@@ -9,9 +9,11 @@ looking like the desktop program; everywhere else in fine coloured blocks,
 braille dots or plain ASCII. It opens glowing in Ember, one of nine
 hand-picked palettes.
 
-Thirty-one kinds of fractal, from the Mandelbrot set and its higher
+Thirty-eight kinds of fractal, from the Mandelbrot set and its higher
 powers to Newton, Barnsley, Phoenix, Magnet, the Clock and two Sierpinski
-carpets, with their Julia sets, plus a formula of your own. Watch a Julia
+carpets, the Burning Ship and its armada, golden Lyapunov landscapes,
+Nova's bubbling horseshoe and a Mandelbrot set whose power you bend while
+you watch, with their Julia sets, plus a formula of your own. Watch a Julia
 set change as you move the pointer, swap the colouring (lit relief
 embosses the set as if carved, orbit traps and stripes paint its edges,
 period colours each bulb by its cycle, smooth log brings out the deepest
@@ -32,7 +34,8 @@ The built-in tutorials explain fractals as they play.
 - **a**: autopilot
 - **m**: from the Mandelbrot set to the Julia set under the pointer, and back
 - **j**: fast Julia mode, a small Julia set for the point under the pointer
-- **1** to **0**: fractal types
+- **1** to **0**: fractal types; **[** and **]**: bend the morphing
+  power
 - **c** and **f**: outside and inside colouring; **g**: the next named
   palette; **p**: a random palette; **y**: colour cycling
 - **e**: filters; **u**: undo
