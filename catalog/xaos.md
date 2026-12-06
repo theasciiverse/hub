@@ -20,6 +20,10 @@ period colours each bulb by its cycle, smooth log brings out the deepest
 zooms), run the colour cycling, put on filters (edge
 detection, emboss, a 3D landscape, a starfield), or hand the controls to the autopilot and watch
 it hunt for the interesting edges.
+Fractal, Attractors trades the zoomer for strange attractors: Clifford,
+de Jong, Svensson, Bedhead and Hopalong, millions of points piling up into
+veils of light. Ask for a random beautiful one, or let Drift bend it slowly
+while you watch.
 The Places menu flies you to the famous sights, from Seahorse Valley to
 the Burning Ship's masts, each in its own colours, and the Tour glides
 through them all until you press a key.
