@@ -35,9 +35,9 @@ The built-in tutorials explain fractals as they play.
 - **e**: filters; **u**: undo
 - **View > Blitter**: pixels, octants, sextants, quadrants, half blocks,
   braille or ASCII art
-- **Esc**, **F10** or **Enter**, or rest the pointer on the top row: the
-  menu bar, by keyboard or mouse; **h**: help, with every key and menu
-  explained
+- **The menu bar** on the top row: click a title, or press **Esc**,
+  **F10**, **Enter** or **Alt** and its letter; **t** hides or shows it;
+  **h**: help, with every key and menu explained
 - **q**: quit
 
 The Help menu's tutorials start with an introduction to fractals; try it
