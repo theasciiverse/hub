@@ -5,7 +5,7 @@ title = "TinTin++"
 description = "The Kickin Tickin Dikumud Client: connect to any MUD and make it do your bidding with triggers, aliases, a mapper and a scripting language of its own."
 year = 1992
 old = true
-license = "GPL-3.0-or-later"
+license = "LGPL-2.1-or-later"
 repo = "theasciiverse/tintin"
 provenance = "TinTin++ grew from Peter Unold's TinTin III (1992); Bill Reis and then Igor van den Hoven continued it, and Igor maintains it today."
 changes = "PATCHES.md"            # what Asciiverse changed, a path in repo
@@ -16,7 +16,7 @@ genre = "mud client"
 name = "Igor van den Hoven"
 url = "https://tintin.mudhalla.net"
 
-# built statically by Asciiverse from upstream's 2.02.61 tag, no code changes
+# built statically by Asciiverse from upstream 2.02.62b (fa63032), no code changes
 # (PATCHES.md in theasciiverse/tintin)
 [upstream]
 name = "Peter Unold, Bill Reis and Igor van den Hoven"
