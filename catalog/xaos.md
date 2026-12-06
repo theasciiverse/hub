@@ -33,8 +33,8 @@ The built-in tutorials explain fractals as they play.
 - **c** and **f**: outside and inside colouring; **p**: a random palette;
   **y**: colour cycling
 - **e**: filters; **u**: undo
-- **View > Blitter**: pixels, octants, sextants, quadrants, half blocks,
-  braille or ASCII art
+- **View > Renderer**: pixels, octants, sextants, quadrants, half blocks,
+  braille, ASCII or black-and-white text art; **n** steps to the next
 - **The menu bar** on the top row: click a title, or press **Esc**,
   **F10**, **Enter** or **Alt** and its letter; **t** hides or shows it;
   **h**: help, with every key and menu explained
