@@ -51,3 +51,8 @@ description = "Games from David H. Ahl's BASIC Computer Games (Creative Computin
 name = "gridbugs' 7DRLs"
 url = "https://gridbugs.itch.io"
 description = "Stephen Sherratt's (gridbugs) seven-day roguelikes, one most years since 2018, each made for the 7DRL Challenge on his own Rust library for games drawn in characters, in their terminal editions"
+
+[gemwhip]
+name = "Gemwhip"
+url = "https://github.com/theasciiverse/gemwhip"
+description = "Scott Miller's arcade adventures for Apogee, 1989 and 1990, from the Turbo Pascal source Apogee released in 2009: The Lost Adventures, Return to Gemwhip, Temple of Gemwhip and The Final Crusade"

@@ -1,0 +1,52 @@
+schema_version = 1
+id = "gemwhip-temple"
+kind = "game"
+title = "Temple of Gemwhip"
+description = "The Holy Grail lies somewhere below, across the lava. Twenty chambers of the bizarre side of Gemwhip, where nothing is what it seems."
+year = 1989
+old = true
+# every source file: GPL version 2 or (at your option) any later version
+license = "GPL-2.0-or-later"
+repo = "theasciiverse/gemwhip"
+collection = "gemwhip"
+provenance = "Scott Miller wrote this game in 1989, the second of a second trilogy in his series for Apogee; Apogee released its Turbo Pascal source in 2009."
+changes = "PATCHES.md"
+topics = ["arcade", "adventure", "classic", "dos", "apogee", "shareware", "gamepad", "rust"]
+genre = "action"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# Scott Miller's Turbo Pascal, released by Apogee on 2009-03-20
+[upstream]
+name = "Scott Miller"
+url = "https://github.com/tangentforks/kroz"
+
+# the archive holds gemwhip-temple; its levels are compiled in. Saves and high scores
+# go to $XDG_STATE_HOME/gemwhip-temple (~/.local/state/gemwhip-temple, %LOCALAPPDATA%\gemwhip-temple)
+[exec]
+game = "gemwhip-temple"
+args = []
+
+# the PC's 80x25 text screen, drawn whole in the middle of the terminal
+[min_terminal]
+cols = 80
+rows = 25
+
+# CGA colours (exact on truecolor terminals), PC speaker through ALSA and
+# gamepads through udev on Linux
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+gamepad = true
+system_deps = ["libasound2", "libudev1"]
+
+# 100x30 (asciiverse/record-preview.sh gemwhip-temple): the title, then an early level restored from a save, with creatures closing in and the whip clearing them
+[media]
+cast = "asciiverse/gemwhip-temple.cast"
+thumbnail_at = 30.0
+
+[release]
+source = "github"
