@@ -38,7 +38,7 @@ CATALOG = HUB / "catalog"
 CACHE = pathlib.Path(os.environ.get("XDG_CACHE_HOME", pathlib.Path.home() / ".cache")) / "asciiverse" / "upstream"
 OURS_URL = os.environ.get("OURS_URL", "git@github.com:")
 TIMEOUT = 900
-ENV = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_SSH_COMMAND=os.environ.get("GIT_SSH_COMMAND", "ssh -o BatchMode=yes"))
+ENV = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_NO_LAZY_FETCH="1", GIT_SSH_COMMAND=os.environ.get("GIT_SSH_COMMAND", "ssh -o BatchMode=yes"))
 
 
 def git(repo, *args, check=True):
@@ -64,6 +64,10 @@ def day(ts):
     return dt.datetime.fromtimestamp(int(ts), dt.timezone.utc).date().isoformat() if ts else "?"
 
 
+def is_ancestor(repo, a, b):
+    return subprocess.run(["git", "-C", str(repo), "merge-base", "--is-ancestor", a, b], env=ENV, capture_output=True).returncode == 0
+
+
 def check(repo, url):
     name = repo.split("/", 1)[1]
     bare = CACHE / f"{name}.git"
@@ -86,13 +90,30 @@ def check(repo, url):
         tag, ts, sha = line.split("\t")
         tags.append((tag, int(ts or 0), sha[:40] if len(sha) == 80 else sha))
     base = git(bare, "merge-base", ours, up, check=False)
+    # Upstream may have rewritten its history (or we imported from a mirror
+    # with other commit ids): then the shared history ends long before what
+    # we built from (Frotz: 2017, though built from 2.55). An upstream
+    # commit whose tree is the tree of a commit of ours is what we built
+    # from, whatever its id; commits carry their tree ids, so this needs no
+    # trees fetched.
+    our_trees = set(git(bare, "log", "--format=%T", ours).split())
+    same = None  # newest upstream commit with the tree of one of ours
+    for line in git(bare, "log", "--format=%H %T", up).splitlines():
+        sha, tree = line.split()
+        if tree in our_trees:
+            same = sha
+            break
+    if same and base and is_ancestor(bare, same, base):
+        same = None  # the shared history already reaches it
+    if same:
+        base = same
     r = {"repo": repo, "url": url, "branch": branch, "up_date": day(up_ts), "up_subject": up_subject}
     if not base:
         r["kind"] = "unlinked"
         r["newest_tag"] = (tags[0][0], day(tags[0][1])) if tags else None
         r["our_first"] = day(git(bare, "log", "--reverse", "--format=%ct", ours).splitlines()[0])
         return r
-    r["behind"] = int(git(bare, "rev-list", "--count", f"{ours}..{up}"))
+    r["behind"] = int(git(bare, "rev-list", "--count", up, f"^{ours}", f"^{base}"))
     r["base_date"] = day(git(bare, "log", "-1", "--format=%ct", base))
     r["base"] = base[:9]
     # an upstream tag is ours when our branch contains it, or when we
@@ -100,6 +121,13 @@ def check(repo, url):
     # applied one commit each, as with Debian's, rather than merged)
     our_tags = set(git(bare, "for-each-ref", "--format=%(refname:strip=2)", "refs/ours-tags").splitlines())
     base_ts = int(git(bare, "log", "-1", "--format=%ct", base))
+    # a distribution's packaging repo: its tags from before our first
+    # release were there to take when we packaged it (tag names differ:
+    # Debian's debian/5.0beta8-14 is our debian/5.0b8-14)
+    if "salsa.debian.org" in url:
+        ours_av = git(bare, "for-each-ref", "--sort=creatordate", "--format=%(creatordate:unix)", "refs/ours-tags/*-av.*").split()
+        if ours_av:
+            base_ts = max(base_ts, int(ours_av[0]))
     new = []
     for tag, ts, sha in tags:
         if tag in our_tags or f"{tag}-patches" in our_tags or ts <= base_ts:
@@ -108,8 +136,8 @@ def check(repo, url):
         commit = git(bare, "rev-parse", "-q", "--verify", f"{sha}^{{commit}}", check=False)
         if not commit:
             continue
-        ours_has = subprocess.run(["git", "-C", str(bare), "merge-base", "--is-ancestor", commit, ours], env=ENV, capture_output=True).returncode == 0
-        if ours_has:
+        if is_ancestor(bare, commit, ours) or is_ancestor(bare, commit, base) or \
+                git(bare, "log", "-1", "--format=%T", commit) in our_trees:  # the same tag under another name
             break
         new.append((tag, day(ts)))
         if len(new) >= 3:
