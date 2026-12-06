@@ -30,21 +30,23 @@ git = "https://github.com/xaos-project/XaoS.git"
 [exec]
 game = "xaos"
 
-# AAlib draws two picture rows per text row and fits the terminal; below
-# about 60x20 the menus and help no longer fit
+# the picture fits the terminal (two by two picture points per cell for
+# the menus); below about 60x20 the menus and help no longer fit
 [min_terminal]
 cols = 60
 rows = 20
 
-# plain ASCII, white on black with bold; the mouse zooms (left in, right
-# out, middle moves), and the arrows, a (autopilot) and the menu bar
-# (Enter) work from the keyboard
+# Notcurses: Kitty graphics or Sixel pixels where the terminal has them,
+# else octants, sextants, quadrants or half blocks in 24-bit colour,
+# falling back to 256 colours; -driver aa or View > Blitter > ASCII gives
+# plain ASCII art; the mouse zooms (left in, right out, middle moves), and
+# the arrows, a (autopilot) and the menu bar (Enter) work from the keyboard
 [requires]
-utf8 = false
-color = "basic"
+utf8 = true
+color = "truecolor"
 mouse = true
 
-# 100x30, asciiverse/record-preview.py: XaoS plays asciiverse/preview.xaf,
+# 100x30, asciiverse/record-preview.py: XaoS plays asciiverse/preview.xaf in colour,
 # the whole set, a dive into Elephant Valley and back, a Julia set
 # morphing into Douady's rabbit, colour cycling; about 26 s at 25 fps.
 # The still is the Julia set mid-morph
