@@ -6,10 +6,11 @@ out for the frames before, so the zoom never waits for a picture to be
 drawn. Here it all comes out as ASCII art, each character standing for
 four points of the picture.
 
-Twenty-nine kinds of fractal, from the Mandelbrot set and its higher
-powers to Newton, Barnsley, Phoenix, Magnet and the Sierpinski carpet,
-with their Julia sets, plus a formula of your own. Watch a Julia set
-change as you move the pointer, swap the colouring, run the colour
+Thirty-one kinds of fractal, from the Mandelbrot set and its higher
+powers to Newton, Barnsley, Phoenix, Magnet, the Clock and two Sierpinski
+carpets, with their Julia sets, plus a formula of your own. Watch a Julia
+set change as you move the pointer, swap the colouring (smooth log brings
+out the deepest zooms), run the colour
 cycling, put on filters, or hand the controls to the autopilot and watch
 it hunt for the interesting edges.
 The built-in tutorials explain fractals as they play.

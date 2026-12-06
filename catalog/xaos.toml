@@ -16,9 +16,9 @@ topics = ["fractal", "mandelbrot", "julia", "math", "explorer", "ascii art", "cl
 name = "Jan Hubicka and Thomas Marsh"
 url = "https://xaos-project.github.io"
 
-# release-3.7 (1709b93, 2019-05-11), the last release with the AAlib text
-# driver (XaoS 4 is Qt only), with AAlib 1.4rc5 and Debian's patches in
-# aalib/; PATCHES.md in theasciiverse/xaos
+# release-3.7 (1709b93, 2019-05-11) with the AAlib text driver, carried on
+# as a terminal-only XaoS with ports from XaoS 4.x up to 4.3.8 (2026-12-06);
+# AAlib 1.4rc5 and Debian's patches in aalib/; PATCHES.md in theasciiverse/xaos
 [upstream]
 name = "The XaoS project"
 url = "https://github.com/xaos-project/XaoS"
