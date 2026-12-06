@@ -4,8 +4,8 @@ kind = "art"
 title = "XaoS"
 description = "Fly into the Mandelbrot set in real time, in full colour in your terminal: hold a button to zoom smoothly towards any point, watch Julia sets change under the pointer, cycle the colours or let the autopilot find the way."
 year = 1996
-# XaoS GPL-2.0-or-later, AAlib LGPL-2.0-or-later, GSL GPL-3.0-or-later:
-# the binary, which links all three, is GPL-3.0-or-later
+# XaoS GPL-2.0-or-later, GSL GPL-3.0-or-later, Notcurses Apache-2.0:
+# the binary, which links them, is GPL-3.0-or-later
 license = "GPL-3.0-or-later"
 repo = "theasciiverse/xaos-terminal"
 provenance = "Jan Hubicka and Thomas Marsh wrote XaoS in 1996, a fractal zoomer fast enough to fly through the set instead of waiting for each picture; Jan Hubicka's AAlib let it draw in plain text. The XaoS project has carried it on since."
@@ -17,8 +17,8 @@ name = "Jan Hubicka and Thomas Marsh"
 url = "https://xaos-project.github.io"
 
 # release-3.7 (1709b93, 2019-05-11) with the AAlib text driver, carried on
-# as a terminal-only XaoS with ports from XaoS 4.x up to 4.3.8 (2026-12-06);
-# AAlib 1.4rc5 and Debian's patches in aalib/; PATCHES.md in theasciiverse/xaos-terminal
+# as a terminal-only XaoS on Notcurses with ports from XaoS 4.x up to 4.3.8
+# (2026-12-06); AAlib dropped in v3.7-av.8; PATCHES.md in theasciiverse/xaos-terminal
 [upstream]
 name = "The XaoS project"
 url = "https://github.com/xaos-project/XaoS"

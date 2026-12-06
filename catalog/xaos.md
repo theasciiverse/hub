@@ -5,14 +5,17 @@ without stopping, as fast as you dare. XaoS reuses the points it worked
 out for the frames before, so the zoom never waits for a picture to be
 drawn. And it comes out in full colour: in Ghostty, kitty, WezTerm, foot
 and other terminals that show pictures, at the terminal's own pixels,
-looking like the desktop program; everywhere else in fine coloured blocks.
-The classic ASCII-art look is one menu away.
+looking like the desktop program; everywhere else in fine coloured blocks,
+braille dots or plain ASCII. It opens glowing in Ember, one of nine
+hand-picked palettes.
 
 Thirty-one kinds of fractal, from the Mandelbrot set and its higher
 powers to Newton, Barnsley, Phoenix, Magnet, the Clock and two Sierpinski
 carpets, with their Julia sets, plus a formula of your own. Watch a Julia
-set change as you move the pointer, swap the colouring (smooth log brings
-out the deepest zooms), run the colour cycling, put on filters (edge
+set change as you move the pointer, swap the colouring (lit relief
+embosses the set as if carved, orbit traps and stripes paint its edges,
+period colours each bulb by its cycle, smooth log brings out the deepest
+zooms), run the colour cycling, put on filters (edge
 detection, emboss, a 3D landscape, a starfield), or hand the controls to the autopilot and watch
 it hunt for the interesting edges.
 The built-in tutorials explain fractals as they play.
@@ -30,11 +33,11 @@ The built-in tutorials explain fractals as they play.
 - **m**: from the Mandelbrot set to the Julia set under the pointer, and back
 - **j**: fast Julia mode, a small Julia set for the point under the pointer
 - **1** to **0**: fractal types
-- **c** and **f**: outside and inside colouring; **p**: a random palette;
-  **y**: colour cycling
+- **c** and **f**: outside and inside colouring; **g**: the next named
+  palette; **p**: a random palette; **y**: colour cycling
 - **e**: filters; **u**: undo
 - **View > Renderer**: pixels, octants, sextants, quadrants, half blocks,
-  braille, ASCII or black-and-white text art; **n** steps to the next
+  braille or ASCII; **n** steps to the next
 - **The menu bar** on the top row: click a title, or press **Esc**,
   **F10**, **Enter** or **Alt** and its letter; **t** hides or shows it;
   **h**: help, with every key and menu explained
@@ -49,7 +52,6 @@ first.
   and the [XaoS project](https://xaos-project.github.io) (CREDITS.md
   names everyone)
 - Notcurses: Nick Black and contributors
-- AAlib: Jan Hubicka, Kamil Toman and others
 - Asciiverse edition: a terminal-only XaoS in full colour, with the new
   fractals and fixes of XaoS 4; dragging steers the zoom, the arrow keys,
   q and the full built-in help work in the terminal
