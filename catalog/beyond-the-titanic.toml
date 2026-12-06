@@ -2,6 +2,7 @@ schema_version = 1
 id = "beyond-the-titanic"
 kind = "adventure"
 title = "Beyond the Titanic"
+featured = 3             # place in the website's carousel, 1 first
 description = "April 1912, and the unsinkable ship has just hit the iceberg. Surviving the night is only the start of a journey through caverns under the sea, a buried alien saucer and a ruined future, all the way home."
 year = 1986
 old = true

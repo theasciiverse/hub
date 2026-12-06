@@ -2,6 +2,7 @@ schema_version = 1
 id = "conquest"
 kind = "game"
 title = "Conquest"
+featured = 5             # place in the website's carousel, 1 first
 description = "Real-time space war from the VAX terminal labs of 1983: fly for the Federation, the Romulans, the Klingons or the Orions, bomb enemy worlds, beam your armies down and conquer the universe, against robots or friends on your network."
 year = 1983
 license = "MIT"

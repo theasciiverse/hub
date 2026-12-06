@@ -2,6 +2,7 @@ schema_version = 1
 id = "aftershock"
 kind = "game"
 title = "Aftershock"
+featured = 1             # place in the website's carousel, 1 first
 description = "A first-person shooter in your terminal: the 1996 shooter's engine and a whole free world of cultists, knights and things from beyond, in full colour, with a status line you can read at a glance."
 year = 2026
 new = true
