@@ -2,7 +2,7 @@ schema_version = 1
 id = "xaos"
 kind = "art"
 title = "XaoS"
-description = "Fly into the Mandelbrot set in real time, drawn in ASCII art: hold a button to zoom smoothly towards any point, watch Julia sets change under the pointer, cycle the colours or let the autopilot find the way."
+description = "Fly into the Mandelbrot set in real time, in full colour in your terminal: hold a button to zoom smoothly towards any point, watch Julia sets change under the pointer, cycle the colours or let the autopilot find the way."
 year = 1996
 # XaoS GPL-2.0-or-later, AAlib LGPL-2.0-or-later, GSL GPL-3.0-or-later:
 # the binary, which links all three, is GPL-3.0-or-later
