@@ -7,7 +7,7 @@ year = 1996
 # XaoS GPL-2.0-or-later, AAlib LGPL-2.0-or-later, GSL GPL-3.0-or-later:
 # the binary, which links all three, is GPL-3.0-or-later
 license = "GPL-3.0-or-later"
-repo = "theasciiverse/xaos"
+repo = "theasciiverse/xaos-terminal"
 provenance = "Jan Hubicka and Thomas Marsh wrote XaoS in 1996, a fractal zoomer fast enough to fly through the set instead of waiting for each picture; Jan Hubicka's AAlib let it draw in plain text. The XaoS project has carried it on since."
 changes = "PATCHES.md"
 topics = ["fractal", "mandelbrot", "julia", "math", "explorer", "ascii art", "classic"]
@@ -18,7 +18,7 @@ url = "https://xaos-project.github.io"
 
 # release-3.7 (1709b93, 2019-05-11) with the AAlib text driver, carried on
 # as a terminal-only XaoS with ports from XaoS 4.x up to 4.3.8 (2026-12-06);
-# AAlib 1.4rc5 and Debian's patches in aalib/; PATCHES.md in theasciiverse/xaos
+# AAlib 1.4rc5 and Debian's patches in aalib/; PATCHES.md in theasciiverse/xaos-terminal
 [upstream]
 name = "The XaoS project"
 url = "https://github.com/xaos-project/XaoS"

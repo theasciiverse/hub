@@ -24,6 +24,7 @@ The built-in tutorials explain fractals as they play.
 - **Left mouse button**: hold to zoom in towards the pointer; drag to steer
 - **Right mouse button**: hold to zoom out
 - **Middle button** (or both): drag to move
+- **Mouse wheel**: zoom in or out at the pointer
 - **Arrow keys**: up and down for zoom speed, left and right for detail
 - **a**: autopilot
 - **m**: from the Mandelbrot set to the Julia set under the pointer, and back
@@ -34,8 +35,9 @@ The built-in tutorials explain fractals as they play.
 - **e**: filters; **u**: undo
 - **View > Blitter**: pixels, octants, sextants, quadrants, half blocks,
   braille or ASCII art
-- **Enter**, or the pointer on the top row: the menu bar; **h**: help, with
-  every key and menu explained
+- **Esc**, **F10** or **Enter**, or rest the pointer on the top row: the
+  menu bar, by keyboard or mouse; **h**: help, with every key and menu
+  explained
 - **q**: quit
 
 The Help menu's tutorials start with an introduction to fractals; try it
