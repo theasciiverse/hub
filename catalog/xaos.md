@@ -20,6 +20,9 @@ period colours each bulb by its cycle, smooth log brings out the deepest
 zooms), run the colour cycling, put on filters (edge
 detection, emboss, a 3D landscape, a starfield), or hand the controls to the autopilot and watch
 it hunt for the interesting edges.
+The Places menu flies you to the famous sights, from Seahorse Valley to
+the Burning Ship's masts, each in its own colours, and the Tour glides
+through them all until you press a key.
 The built-in tutorials explain fractals as they play.
 
 **Pick a spot on the edge. Hold the button.**
@@ -31,7 +34,8 @@ The built-in tutorials explain fractals as they play.
 - **Middle button** (or both): drag to move
 - **Mouse wheel**: zoom in or out at the pointer
 - **Arrow keys**: up and down for zoom speed, left and right for detail
-- **a**: autopilot
+- **a**: autopilot; **w**: the tour of the Places; **l**: where you are
+  (centre, zoom and iterations)
 - **m**: from the Mandelbrot set to the Julia set under the pointer, and back
 - **j**: fast Julia mode, a small Julia set for the point under the pointer
 - **1** to **0**: fractal types; **[** and **]**: bend the morphing
