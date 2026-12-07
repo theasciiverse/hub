@@ -1,0 +1,47 @@
+schema_version = 1
+id = "calm"
+kind = "art"
+title = "Calm"
+description = "Fly into 3D fractals in real time, in full colour in your terminal: drift down onto the Mandelbulb's bulbs, slip through the endless windows of the Menger sponge, wander the streets of the Mandelbox. XaoS's sister."
+year = 2026
+new = true
+# Calm, with menus and help lifted from XaoS (GPL-2.0-or-later), linked
+# with Notcurses (Apache-2.0): GPL-3.0-or-later
+license = "GPL-3.0-or-later"
+repo = "theasciiverse/calm"
+provenance = "Asciiverse made Calm in C in 2026 as the sister of XaoS, in 3D: the Mandelbulb of Daniel White and Paul Nylander (2009), Tom Lowe's Mandelbox (2010), Karl Menger's sponge (1926), quaternion Julia sets and Knighty's kaleidoscopic fractals, ray marched as you fly, with XaoS's menus, palettes and help."
+changes = "PATCHES.md"
+topics = ["fractal", "mandelbulb", "3d", "math", "explorer", "ray marching"]
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# the places and help are compiled in; calm (calm.exe) sits at the top of
+# the archive. Places it saves go to the folder it was started in, or the
+# home folder when that is the install folder
+[exec]
+game = "calm"
+
+# XaoS's menus and help, which no longer fit below about 60x20
+[min_terminal]
+cols = 60
+rows = 20
+
+# Notcurses: Kitty graphics or Sixel pixels where the terminal has them,
+# else octants, sextants, quadrants or half blocks in 24-bit colour;
+# View > Renderer > ASCII gives plain characters. The mouse looks and
+# flies, and the arrows, Shift+WASD and the menu bar work from the keyboard
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = true
+
+# 100x30, asciiverse/record-preview.py in theasciiverse/calm: the tour
+# (calm -tour) in half blocks, gliding through the places; about 30 s
+[media]
+cast = "asciiverse/calm.cast"
+thumbnail_at = 3.0
+
+[release]
+source = "github"
