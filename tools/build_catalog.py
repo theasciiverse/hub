@@ -21,14 +21,18 @@ previous catalog (--previous), so a GitHub hiccup never drops it. Manifests
 that do not parse, ids that do not match their file, and pages outside the
 Markdown subset fail the build.
 
-GitHub answers a conditional request that finds nothing changed with 304,
-which does not count against the API's hourly limit (checked 2026-12-07:
-five 304s left the remaining count where it was). With --cache, every API
-answer is kept with its ETag and asked for again with If-None-Match, and a
-SHA256SUMS file is kept by its asset id and upload time and never fetched
-twice, so a run where little changed costs a handful of requests instead
-of about three per title (the Actions token has 1,000 an hour, and four
-runs in one hour used to run it dry and drop newly added titles).
+Release lists come from GitHub's GraphQL API, forty repos a query, so a
+run makes about seven queries instead of two REST requests per repo (the
+Actions token has 1,000 REST requests an hour, and four runs in one hour
+used to run it dry and drop newly added titles). A repo the queries cannot
+answer whole (not found, or a release with over 100 assets) is read over
+REST as before.
+
+With --cache, a SHA256SUMS file is kept by its asset id and upload time and
+never fetched twice, and REST answers are kept with their ETags and asked
+for again with If-None-Match: a 304 does not count against the limit. That
+helps locally only: GitHub varies the ETag by token (checked 2026-12-07),
+and Actions mints a new token every run.
 
 Needs only Python 3.11 or newer. Set GITHUB_TOKEN (in Actions it is
 there; locally `GITHUB_TOKEN=$(gh auth token)`) for the GitHub API.
@@ -118,6 +122,9 @@ class Cache:
                     self.new[part].setdefault(k, v)
             self.path.write_text(json.dumps(self.new, separators=(",", ":")))
             print(f"api cache: {self.hits} unchanged (304, free), {self.misses} fetched", file=sys.stderr)
+        g = gql_stats
+        print(f"graphql: {g['repos']} repos in {g['queries']} queries, cost {g['cost']} points"
+              f" ({g['remaining']} left this hour); rest: {self.hits + self.misses} requests", file=sys.stderr)
 
 
 cache = Cache()
@@ -222,6 +229,69 @@ def cast_info(id_):
 _releases = {}
 
 
+def _order(rel, latest):
+    rel = [r for r in rel if not r.get("draft") and not r.get("prerelease")]
+    rel.sort(key=lambda r: r.get("published_at") or "", reverse=True)
+    rel.sort(key=lambda r: r.get("id") != latest)  # stable: the rest keep their order
+    return rel
+
+
+_GQL_REPO = """latestRelease { databaseId }
+releases(first: 30, orderBy: {field: CREATED_AT, direction: DESC}) {
+  nodes { databaseId tagName publishedAt description isDraft isPrerelease
+    releaseAssets(first: 100) { pageInfo { hasNextPage }
+      nodes { id name downloadUrl size updatedAt } } } }"""
+gql_stats = {"queries": 0, "cost": 0, "remaining": None, "repos": 0}
+
+
+def prefetch_releases(repos, per_query=40):
+    """Fill the release cache for many repos with a few GraphQL queries,
+    shaped as the REST answers releases() reads. Whatever is not answered
+    whole is left for releases() to read over REST."""
+    if not TOKEN:
+        return
+    repos = sorted(repos)
+    for i in range(0, len(repos), per_query):
+        chunk = repos[i:i + per_query]
+        q = "query {\n" + "".join(
+            f"r{j}: repository(owner: {json.dumps(r.split('/')[0])}, name: {json.dumps(r.split('/')[1])}) {{\n{_GQL_REPO}\n}}\n"
+            for j, r in enumerate(chunk)) + "rateLimit { cost remaining }\n}"
+        req = urllib.request.Request(f"{API}/graphql", data=json.dumps({"query": q}).encode(), headers={
+            "Content-Type": "application/json", "User-Agent": "asciiverse-hub",
+            "Authorization": f"Bearer {TOKEN}"})
+        try:
+            with _plain.open(req, timeout=120) as r:
+                resp = json.loads(r.read())
+        except Exception as e:
+            warn(f"GraphQL query for {len(chunk)} repos failed ({e}); read over REST")
+            continue
+        data = resp.get("data") or {}
+        if resp.get("errors") and not data:
+            warn(f"GraphQL query refused ({resp['errors'][0].get('message')}); read over REST")
+            continue
+        gql_stats["queries"] += 1
+        if rl := data.get("rateLimit"):
+            gql_stats["cost"] += rl.get("cost", 0)
+            gql_stats["remaining"] = rl.get("remaining")
+        for j, repo in enumerate(chunk):
+            node = data.get(f"r{j}")
+            if not node:
+                continue
+            nodes = node["releases"]["nodes"]
+            if any(n["releaseAssets"]["pageInfo"]["hasNextPage"] for n in nodes):
+                continue
+            rel = [{"id": n["databaseId"], "tag_name": n["tagName"], "published_at": n["publishedAt"],
+                    "body": n["description"], "draft": n["isDraft"], "prerelease": n["isPrerelease"],
+                    # an asset has no numeric id in GraphQL: its node id keys the
+                    # SHA256SUMS cache, and the public download costs no quota
+                    "assets": [{"id": a["id"], "name": a["name"], "url": a["downloadUrl"],
+                                "browser_download_url": a["downloadUrl"], "size": a["size"],
+                                "updated_at": a["updatedAt"]} for a in n["releaseAssets"]["nodes"]]}
+                   for n in nodes]
+            _releases[repo] = _order(rel, (node.get("latestRelease") or {}).get("databaseId"))
+            gql_stats["repos"] += 1
+
+
 def releases(repo):
     """The repo's published releases, newest first, except that the one
     GitHub marks Latest comes first: a release published again after a
@@ -229,14 +299,11 @@ def releases(repo):
     (cached: a collection's titles share one repo)."""
     if repo not in _releases:
         rel = api(f"repos/{repo}/releases?per_page=30")
-        rel = [r for r in rel if not r.get("draft") and not r.get("prerelease")]
-        rel.sort(key=lambda r: r.get("published_at") or "", reverse=True)
         try:
             latest = api(f"repos/{repo}/releases/latest").get("id")
         except urllib.error.HTTPError:
             latest = None
-        rel.sort(key=lambda r: r.get("id") != latest)  # stable: the rest keep their order
-        _releases[repo] = rel
+        _releases[repo] = _order(rel, latest)
     return _releases[repo]
 
 
@@ -472,6 +539,8 @@ def main():
     if args.only:
         titles = {k: v for k, v in titles.items() if k in args.only}
     previous = load_previous(args.previous)
+    prefetch_releases({t["repo"] for t in titles.values()
+                       if t.get("kind") != "mud" and t.get("release", {}).get("source") == "github"})
 
     with ThreadPoolExecutor(8) as pool:
         # titles of one repo run in the same worker order, so the cache helps
