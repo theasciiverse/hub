@@ -1,0 +1,51 @@
+schema_version = 1
+id = "terminal-ascii-city"
+kind = "art"
+title = "ASCII City"
+description = "Walk or fly a real city from OpenStreetMap in ASCII art: real buildings, streets with crossings and lamps, traffic that stops at the lights, and the real sun for that place and hour, with shadows, sunsets and lit windows after dark."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/terminal-ascii-city"
+provenance = "Christopher Davis made ASCII City 2 in August 2026, a revision of his ASCII City: a walk or flight through a real OpenStreetMap city or a procedural skyline, drawn in ASCII in a web page."
+changes = "PATCHES.md"
+topics = ["city", "openstreetmap", "3d", "ray tracing", "ascii", "walk", "fly", "traffic", "day and night"]
+
+[developer]
+name = "Christopher Davis"
+url = "https://github.com/tweakyourpc/ascii-city-2"
+
+[upstream]
+name = "Christopher Davis"
+url = "https://github.com/tweakyourpc/ascii-city-2"
+git = "https://github.com/tweakyourpc/ascii-city-2"
+
+# Midtown South Manhattan; the map is fetched from OpenStreetMap's Overpass
+# servers the first time and kept in the user's cache folder after that.
+# `procedural` needs no network. Runs until q, Esc or Ctrl+C
+[exec]
+game = "terminal-ascii-city"
+args = []
+
+# the status line and the help need about 60 columns
+[min_terminal]
+cols = 60
+rows = 20
+
+# plain ASCII by default; the map is braille and n switches to block
+# characters. RGB colour; the mouse looks round and picks places on the map
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = true
+glyphs = ["braille"]
+
+# 100x30, asciiverse/record-preview.sh in theasciiverse/terminal-ascii-city:
+# a walk down a street at midday, a turn, then up over the roofs while the
+# sun sets and the windows light up; 28 s capped at 20 fps
+[media]
+cast = "asciiverse/terminal-ascii-city.cast"
+thumbnail_at = 6.0
+
+[release]
+source = "github"

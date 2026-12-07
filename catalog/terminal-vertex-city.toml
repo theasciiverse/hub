@@ -1,0 +1,52 @@
+schema_version = 1
+id = "terminal-vertex-city"
+kind = "art"
+title = "Vertex City"
+description = "Fly a real city from OpenStreetMap, standing in a generated city that runs on past the edge of the map, in four views: a sunlit cityscape, a glowing wireframe, ASCII art and chunky graded pixels."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/terminal-vertex-city"
+provenance = "Christopher Davis made Vertex City in 2026 as the successor to his ASCII City 2: a real OpenStreetMap city drawn as light in a web page, in four views, with the map's surveyed streets standing in a generated city that shows where the survey ends."
+changes = "PATCHES.md"
+topics = ["city", "openstreetmap", "3d", "ray tracing", "wireframe", "ascii", "fly", "traffic", "day and night"]
+
+[developer]
+name = "Christopher Davis"
+url = "https://github.com/tweakyourpc/vertex-city"
+
+[upstream]
+name = "Christopher Davis"
+url = "https://github.com/tweakyourpc/vertex-city"
+git = "https://github.com/tweakyourpc/vertex-city"
+
+# Midtown South Manhattan; the map is fetched from OpenStreetMap's Overpass
+# servers the first time and kept in the user's cache folder after that.
+# `procedural` needs no network. Runs until q, Esc or Ctrl+C
+[exec]
+game = "terminal-vertex-city"
+args = []
+
+# the status line and the help need about 60 columns
+[min_terminal]
+cols = 60
+rows = 20
+
+# the cityscape picks octants, sextants or half blocks for the terminal, the
+# wireframe is braille, the ASCII view plain characters, the pixel view half
+# blocks. RGB colour; the mouse looks round and picks places on the map
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = true
+glyphs = ["braille", "octants", "sextants"]
+
+# 100x30, asciiverse/record-preview.sh in theasciiverse/terminal-vertex-city:
+# a flight up Manhattan in each view in turn (cityscape, wireframe in tron
+# then amber, ASCII, pixel); 28 s capped at 20 fps
+[media]
+cast = "asciiverse/terminal-vertex-city.cast"
+thumbnail_at = 12.0
+
+[release]
+source = "github"
