@@ -21,14 +21,23 @@ previous catalog (--previous), so a GitHub hiccup never drops it. Manifests
 that do not parse, ids that do not match their file, and pages outside the
 Markdown subset fail the build.
 
+GitHub answers a conditional request that finds nothing changed with 304,
+which does not count against the API's hourly limit (checked 2026-12-07:
+five 304s left the remaining count where it was). With --cache, every API
+answer is kept with its ETag and asked for again with If-None-Match, and a
+SHA256SUMS file is kept by its asset id and upload time and never fetched
+twice, so a run where little changed costs a handful of requests instead
+of about three per title (the Actions token has 1,000 an hour, and four
+runs in one hour used to run it dry and drop newly added titles).
+
 Needs only Python 3.11 or newer. Set GITHUB_TOKEN (in Actions it is
 there; locally `GITHUB_TOKEN=$(gh auth token)`) for the GitHub API.
 
   python3 tools/build_catalog.py --out site/data/catalog.json
   python3 tools/build_catalog.py --out public/data/catalog.json \\
-      --previous https://asciiverse.sh/data/catalog.json
+      --previous https://asciiverse.sh/data/catalog.json --cache .api-cache.json
 """
-import argparse, getpass, hashlib, json, os, pathlib, re, subprocess, sys, tomllib
+import argparse, getpass, hashlib, json, os, pathlib, re, subprocess, sys, threading, tomllib
 import urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -79,8 +88,78 @@ def fetch(url, accept="application/vnd.github+json", auth=True):
     raise RuntimeError(f"too many redirects for {url}")
 
 
+# ---------------------------------------------------------------- cache
+
+class Cache:
+    """API answers by URL with their ETags, and SHA256SUMS by asset, kept
+    between runs in one JSON file. Only what this run used is written back,
+    so entries for removed titles fall away."""
+
+    def __init__(self, path=None):
+        self.path = pathlib.Path(path) if path else None
+        self.old = {"etag": {}, "sums": {}}
+        if self.path and self.path.exists():
+            try:
+                self.old.update(json.loads(self.path.read_text()))
+            except (ValueError, OSError) as e:
+                warn(f"cache {self.path} unreadable ({e}), starting empty")
+        self.new = {"etag": {}, "sums": {}}
+        self.lock = threading.Lock()
+        self.hits = self.misses = 0
+
+    def save(self):
+        if self.path:
+            self.path.write_text(json.dumps(self.new, separators=(",", ":")))
+            print(f"api cache: {self.hits} unchanged (304, free), {self.misses} fetched", file=sys.stderr)
+
+
+cache = Cache()
+
+# what the builder reads of a release; everything else in GitHub's answer
+# (authors, reactions, every URL template) is dropped before it is kept
+_REL = ("id", "tag_name", "published_at", "body", "draft", "prerelease")
+_ASSET = ("id", "name", "url", "browser_download_url", "size", "updated_at")
+
+
+def _trim(data):
+    def rel(r):
+        out = {k: r.get(k) for k in _REL}
+        out["assets"] = [{k: a.get(k) for k in _ASSET} for a in r.get("assets", [])]
+        return out
+    if isinstance(data, list):
+        return [rel(r) if isinstance(r, dict) else r for r in data]
+    if isinstance(data, dict) and "tag_name" in data:
+        return rel(data)
+    return data
+
+
 def api(path):
-    return json.loads(fetch(f"{API}/{path}"))
+    """GET an API path as JSON, conditionally when the cache has its ETag."""
+    url = f"{API}/{path}"
+    with cache.lock:
+        old = cache.old["etag"].get(url) or cache.new["etag"].get(url)
+    req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "asciiverse-hub"})
+    if TOKEN:
+        req.add_header("Authorization", f"Bearer {TOKEN}")
+    if old:
+        req.add_header("If-None-Match", old[0])
+    try:
+        with _plain.open(req, timeout=60) as r:
+            body = r.read()
+            etag = r.headers.get("ETag")
+    except urllib.error.HTTPError as e:
+        if e.code == 304 and old:
+            with cache.lock:
+                cache.new["etag"][url] = old
+                cache.hits += 1
+            return old[1]
+        raise
+    data = _trim(json.loads(body))
+    with cache.lock:
+        cache.misses += 1
+        if etag:
+            cache.new["etag"][url] = [etag, data]
+    return data
 
 
 # ---------------------------------------------------------------- pages
@@ -158,6 +237,15 @@ _sums = {}
 
 
 def sha256sums(asset):
+    # an asset uploaded again (gh release upload --clobber) gets a new id
+    # and time, so this key never names stale sums
+    key = f'{asset["id"]}:{asset.get("updated_at", "")}'
+    with cache.lock:
+        kept = cache.old["sums"].get(key) or cache.new["sums"].get(key)
+    if kept is not None:
+        with cache.lock:
+            cache.new["sums"][key] = kept
+        return kept
     if asset["id"] not in _sums:
         body = fetch(asset["url"], accept="application/octet-stream").decode()
         sums = {}
@@ -166,6 +254,8 @@ def sha256sums(asset):
             if len(parts) == 2:
                 sums[parts[1].lstrip("*")] = parts[0].lower()
         _sums[asset["id"]] = sums
+    with cache.lock:
+        cache.new["sums"][key] = _sums[asset["id"]]
     return _sums[asset["id"]]
 
 
@@ -362,7 +452,10 @@ def main():
     ap.add_argument("--out", required=True, help="where to write catalog.json")
     ap.add_argument("--previous", help="the last published catalog.json, a path or URL")
     ap.add_argument("--only", nargs="*", help="build just these ids (for testing)")
+    ap.add_argument("--cache", help="a JSON file of API answers and checksums kept between runs")
     args = ap.parse_args()
+    global cache
+    cache = Cache(args.cache)
 
     titles, errors = load_manifests()
     if errors:
@@ -397,6 +490,7 @@ def main():
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(catalog, indent=1, ensure_ascii=False))
     print(f"{len(out)} titles of {len(titles)} written to {dest}, {len(warnings)} warnings")
+    cache.save()
 
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(summary, "a") as f:

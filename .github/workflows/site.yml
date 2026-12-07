@@ -57,13 +57,34 @@ jobs:
           sed -i "s#\"casts/av-demo.cast\"#\"casts/av-demo.cast?v=$r\"#" public/index.html
           grep -c "av-demo.cast?v=$r" public/index.html
 
+      # GitHub's answers with their ETags and every SHA256SUMS seen, kept
+      # between runs: asked again with If-None-Match, an unchanged answer is
+      # a 304, which does not count against the token's 1,000 requests an
+      # hour (a full run without it took about 840; four runs in one hour
+      # ran the token dry and left newly added titles out). A cache is never
+      # overwritten, so each run saves under its own key and the next one
+      # restores the newest
+      - name: Restore the API cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .api-cache.json
+          key: api-cache-${{ github.run_id }}
+          restore-keys: api-cache-
+
       - name: Build catalog.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 --version
           python3 tools/build_catalog.py --out public/data/catalog.json \
-            --previous https://asciiverse.sh/data/catalog.json
+            --previous https://asciiverse.sh/data/catalog.json --cache .api-cache.json
+
+      - name: Save the API cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .api-cache.json
+          key: api-cache-${{ github.run_id }}
 
       # link-preview pictures, one per title from its preview's still frame;
       # kept between runs by each cast's content stamp, so only new or
