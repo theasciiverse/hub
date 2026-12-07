@@ -1,0 +1,50 @@
+schema_version = 1
+id = "pelican-ride"
+kind = "art"
+title = "pelican.ride"
+description = "A pelican in a striped scarf pedals its bicycle down a winding road into the sunset. Toss it a fish and watch it gulp, ring the bell, make it squawk or hop, and swing the camera round the ride, all in plain ASCII ray traced as you watch."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/pelican-ride"
+provenance = "pelican.ride is by Chetas Lua, released in November 2026 as a single web page in which every pixel is a printable ASCII character: a pelican on a bicycle built from 3D distance fields and raymarched once per character."
+changes = "PATCHES.md"
+topics = ["pelican", "bicycle", "sunset", "ray marching", "3d", "ascii", "screensaver", "colour"]
+
+[developer]
+name = "Chetas Lua"
+url = "https://github.com/chetaslua/pelican-ride"
+
+[upstream]
+name = "Chetas Lua"
+url = "https://github.com/chetaslua/pelican-ride"
+git = "https://github.com/chetaslua/pelican-ride"
+
+# rides until q, Esc or Ctrl+C; space, w, s, f, b and r act, arrows and
+# +/- steer the camera and cadence
+[exec]
+game = "pelican-ride"
+args = []
+
+# drawn to fit any window and redrawn on resize; below about 60x20 the
+# pelican is only a few cells tall
+[min_terminal]
+cols = 60
+rows = 20
+
+# printable ASCII only; RGB colour, 256 colours when the terminal does not
+# report truecolor; the mouse orbits and clicks, everything also has a key
+[requires]
+utf8 = false
+color = "truecolor"
+mouse = true
+
+# 100x30, asciiverse/record-preview.sh in theasciiverse/pelican-ride: the
+# boot and reveal, then a fish tossed and gulped, a squawk, the bell, a hop
+# and a wave; 26 s capped at 20 fps
+[media]
+cast = "asciiverse/pelican-ride.cast"
+thumbnail_at = 9.5
+
+[release]
+source = "github"
