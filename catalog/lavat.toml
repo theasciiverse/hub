@@ -1,0 +1,50 @@
+schema_version = 1
+id = "lavat"
+kind = "art"
+title = "lavat"
+description = "Wax pools on the floor of the lamp, warms until it glows yellow-hot, then breaks loose and drifts up to merge, split and cool before sinking back. A lava lamp for your terminal, never the same twice."
+year = 2022
+license = "MIT"
+repo = "theasciiverse/lavat"
+provenance = "lavat is by Angel Jumbo, who released it in October 2022 crediting a JavaScript lava lamp from codeguppy, and has added to it ever since: live controls, party colours, gradients and, in 2026, gravity and buoyancy."
+changes = "PATCHES.md"
+topics = ["lava lamp", "metaballs", "screensaver", "calm", "retro", "colour"]
+
+[developer]
+name = "Angel Jumbo"
+url = "https://github.com/AngelJumbo/lavat"
+
+[upstream]
+name = "Angel Jumbo"
+url = "https://github.com/AngelJumbo/lavat"
+git = "https://github.com/AngelJumbo/lavat"
+
+# the warm gradient (deep red rim, yellow-hot core) with gravity and
+# buoyancy, rim 2, ten blobs, one step faster than the default; q, Esc or
+# Ctrl+C quits
+[exec]
+game = "lavat"
+args = ["-g", "-c", "FF2000", "-k", "FFEE00", "-R", "2", "-G", "-s", "6"]
+
+# fills any window and starts afresh on resize (resized down to 1x1 under
+# ASan, clean); below about 20x8 the blobs are only a few cells across
+[min_terminal]
+cols = 20
+rows = 8
+
+# half blocks; 24-bit colour when COLORTERM says so, otherwise the nearest
+# of the 256 colours; keyboard only
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# 100x30, the av start for 32 s (asciiverse/record-preview.sh): blobs
+# heating, rising, merging and sinking; frame chunks joined, 12 fps;
+# 22 s is a column of wax rising through the lamp
+[media]
+cast = "asciiverse/lavat.cast"
+thumbnail_at = 22.0
+
+[release]
+source = "github"
