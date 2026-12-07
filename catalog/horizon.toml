@@ -1,0 +1,50 @@
+schema_version = 1
+id = "horizon"
+kind = "art"
+title = "Horizon"
+description = "A black hole hangs in the dark, its accretion disk burning white at the rim and fading to deep red. Light bends round it so the disk's far side rises over the shadow. Fly round it, dive close, drop beneath it: every pixel is a photon traced through curved spacetime as you watch."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/horizon"
+provenance = "Horizon is by Corg-Labs, a Schwarzschild black hole ray traced in plain C, first drawn on stdout in 256 colours in May 2026 and later moved to an SDL window."
+changes = "PATCHES.md"
+topics = ["black hole", "space", "physics", "gravitational lensing", "ray tracing", "3d", "screensaver", "colour"]
+
+[developer]
+name = "Corg-Labs"
+url = "https://github.com/Corg-Labs/horizon"
+
+[upstream]
+name = "Corg-Labs"
+url = "https://github.com/Corg-Labs/horizon"
+git = "https://github.com/Corg-Labs/horizon"
+
+# orbits until q, Esc or Ctrl+C; arrows orbit and tilt, + and - zoom,
+# space pauses, d stops the disk turning
+[exec]
+game = "horizon"
+args = []
+
+# drawn to fit any window and redrawn on resize; below about 40x12 the
+# hole is only a few cells across
+[min_terminal]
+cols = 40
+rows = 12
+
+# half blocks, two pixels a cell; RGB colour, 256 colours when the
+# terminal does not report truecolor
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh in theasciiverse/horizon: the slow
+# orbit, then up over the disk, in close on the shadow, down beneath it
+# and back out; 19 s capped at 8 fps
+[media]
+cast = "asciiverse/horizon.cast"
+thumbnail_at = 9.0
+
+[release]
+source = "github"
