@@ -36,8 +36,8 @@ and help are XaoS's own, so the two sisters look and work alike.
 - **Mouse wheel** and **up and down arrows**: fly forward and back; you
   glide on when you let go, and slow down near the surface
 - **Shift+W, A, S, D**: fly like in a game
-- **f**: light your lantern for the deep caves, where the sun does not
-  reach
+- **f**: your torch, a beam of light for the deep caves, where the sun
+  does not reach
 - **[** and **]**: morph the fractal (the Mandelbulb's power, the
   Mandelbox's scale, the Julia set's constant, the kaleidoscope's twist)
 - **w**: the tour; **s**: save this place; **u**: undo; **l**: where you are
