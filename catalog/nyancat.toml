@@ -1,0 +1,47 @@
+schema_version = 1
+id = "nyancat"
+kind = "art"
+title = "nyancat"
+description = "A Pop-Tart cat flies through space on a rainbow, forever, while the clock counts every second you've nyaned"
+year = 2011
+license = "NCSA"
+repo = "theasciiverse/nyancat"
+provenance = "K. Lange wrote nyancat in November 2011, the year Christopher Torres's Pop-Tart cat flew around the world, and ran it as a telnet server anyone could dial into."
+changes = "PATCHES.md"
+topics = ["screensaver", "nyan-cat", "rainbow", "animation", "meme", "telnet", "classic"]
+
+[developer]
+name = "K. Lange"
+url = "https://github.com/klange/nyancat"
+
+[upstream]
+name = "K. Lange"
+url = "https://github.com/klange/nyancat"
+git = "https://github.com/klange/nyancat.git"
+
+# no arguments: the cat, the rainbow and the counter; any key quits
+[exec]
+game = "nyancat"
+args = []
+
+# it follows a resize and draws down to 1x1; below 40x16 there is more
+# rainbow than cat, and the counter needs about 31 columns
+[min_terminal]
+cols = 40
+rows = 16
+
+# coloured cells only, no special glyphs; 24-bit from COLORTERM, 256 from
+# a 256color TERM, 16 colours otherwise
+[requires]
+utf8 = false
+color = "256"
+mouse = false
+
+# 100x30, plain `nyancat` for 16 s in 24-bit colour
+# (asciiverse/record-preview.sh)
+[media]
+cast = "asciiverse/nyancat.cast"
+thumbnail_at = 6.0
+
+[release]
+source = "github"
