@@ -1,0 +1,50 @@
+schema_version = 1
+id = "csakura"
+kind = "art"
+title = "csakura"
+description = "A cherry tree in full bloom stands in your terminal, a new one every time, and its petals drift down on a wandering wind to settle in the grass."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/csakura"
+provenance = "csakura is by Kodi Alex (realstrawhat), a designer and developer in Berlin, who made it in 2026 as a cherry tree for the terminal in the spirit of cmatrix and cava."
+changes = "PATCHES.md"
+topics = ["sakura", "cherry blossom", "tree", "generative", "screensaver", "calm", "colour"]
+
+[developer]
+name = "Kodi Alex (realstrawhat)"
+url = "https://github.com/realstrawhat/csakura"
+
+[upstream]
+name = "Kodi Alex (realstrawhat)"
+url = "https://github.com/realstrawhat/csakura"
+git = "https://github.com/realstrawhat/csakura"
+
+# detail mode (the half-block tree with its branches), a random cherry form
+# on every start and every r; q, Esc or Ctrl+C quits
+[exec]
+game = "csakura"
+args = ["-d", "-s", "random"]
+
+# the tree keeps its proportions down to a 30x12 split and regrows on
+# resize (resized down to 1x1 under ASan, clean)
+[min_terminal]
+cols = 30
+rows = 12
+
+# blossom glyphs and half blocks; 256 colours for the shaded crown and
+# detail mode, an 8-colour terminal gets the flat cell tree; a for ASCII
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# 100x30, `csakura -d` for 30 s (asciiverse/record-preview.sh): the
+# yoshino, the bush, the weeping cherry, a regrow, the rose palette and a
+# rising wind, keys sent through tmux, 20 fps; 5 s is the yoshino in bloom
+[media]
+cast = "asciiverse/csakura.cast"
+thumbnail_at = 5.0
+
+[release]
+source = "github"

@@ -1,0 +1,52 @@
+schema_version = 1
+id = "astroterm"
+kind = "art"
+title = "astroterm"
+description = "Lie back under the night sky of any city on Earth. Stars rise in the east, Saturn and Jupiter wander among them, the constellations join up their dots, and with time running a thousand times fast a whole night wheels past in under a minute."
+year = 2025
+new = true
+license = "MIT"
+repo = "theasciiverse/astroterm"
+provenance = "Dalton Luce started astroterm in June 2023, under the working name cstar, as a star map in C that reads the Yale Bright Star Catalog and places every star, planet and the Moon for a given place and moment. It reached 1.0 in January 2025 and has since found its way into Arch, Fedora, Homebrew, Nix and Guix."
+changes = "PATCHES.md"
+topics = ["astronomy", "stars", "planets", "constellations", "moon", "planetarium", "night sky", "screensaver"]
+
+[developer]
+name = "Dalton Luce"
+url = "https://github.com/da-luce/astroterm"
+
+[upstream]
+name = "Dalton Luce"
+url = "https://github.com/da-luce/astroterm"
+git = "https://github.com/da-luce/astroterm"
+
+# the sky over Singapore in colour, constellation figures in braille, the
+# brightest stars and the planets named, time at a thousand times; q or
+# Esc quits
+[exec]
+game = "astroterm"
+args = ["-c", "-C", "-u", "-b", "-i", "Singapore", "-s", "1000"]
+
+# the sky is a disc as tall as the window; below about 40x20 the names
+# crowd it; resized down to 1x1 and back
+[min_terminal]
+cols = 40
+rows = 20
+
+# Unicode stars, planet symbols and braille lines, in the 8 basic colours;
+# keyboard only
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+glyphs = ["braille"]
+
+# 100x30, asciiverse/record-preview.sh in theasciiverse/astroterm: the av
+# start for 25 s, capped at 20 fps; at 22 s Mars and Jupiter have risen in
+# the east and Sirius and Canopus are high
+[media]
+cast = "asciiverse/astroterm.cast"
+thumbnail_at = 22.0
+
+[release]
+source = "github"
