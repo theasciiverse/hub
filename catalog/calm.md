@@ -30,7 +30,7 @@ and help are XaoS's own, so the two sisters look and work alike.
 
 - **Left mouse button**: drag to look around
 - **Ctrl with the left button**: drag to turn the fractal in your hands,
-  orbiting round whatever is straight ahead; **o** makes every left drag
+  orbiting round the middle of what you see; **o** makes every left drag
   orbit
 - **Right mouse button**: drag to slide sideways and up or down
 - **Mouse wheel** and **up and down arrows**: fly forward and back; you
