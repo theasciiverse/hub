@@ -38,7 +38,8 @@ color = "truecolor"
 mouse = true
 
 # 100x30, asciiverse/record-preview.py in theasciiverse/calm: the tour
-# (calm -tour) in half blocks, gliding through the places; about 30 s
+# five flights of the tour in half blocks: Mandelbulb, Mandelbox, Menger
+# sponge, quaternion Julia, Sierpinski tetrahedron; about 24 s at 15 fps
 [media]
 cast = "asciiverse/calm.cast"
 thumbnail_at = 3.0
