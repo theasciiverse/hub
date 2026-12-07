@@ -1,0 +1,50 @@
+schema_version = 1
+id = "globe"
+kind = "art"
+title = "globe"
+description = "The whole Earth turns in your terminal, lit by the sun where it really stands right now. Spin it a thousand times faster and watch night sweep across Asia as the cities light up, with clouds drifting over, the Moon in its true phase and the stars behind."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/globe"
+provenance = "DocAtPrompt released globe in May 2026, a Rust program that paints the Earth from NASA's Blue Marble, Black Marble and cloud maps, places the sun with NOAA's solar position formulas and the Moon with Jean Meeus's, and starts the view over wherever your clock says you are."
+changes = "PATCHES.md"
+topics = ["earth", "globe", "space", "sun", "moon", "day and night", "city lights", "3d", "screensaver", "colour"]
+
+[developer]
+name = "DocAtPrompt"
+url = "https://github.com/DocAtPrompt/globe"
+
+[upstream]
+name = "DocAtPrompt"
+url = "https://github.com/DocAtPrompt/globe"
+git = "https://github.com/DocAtPrompt/globe"
+
+# starts over your home, guessed from the time zone, turning at real speed
+# under the live sun; q, Esc or Ctrl+C quit
+[exec]
+game = "globe"
+args = []
+
+# the globe fits any window and follows a resize; below 20x10 it asks
+# for more room, and under about 40x15 it is only a few cells across
+[min_terminal]
+cols = 40
+rows = 15
+
+# half blocks, two pixels a cell; RGB colour, 256 colours when the
+# terminal does not report truecolor
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh in theasciiverse/globe: the globe
+# at home, closer in, then spun a thousand times fast into the night;
+# 26 s capped at 10 fps
+[media]
+cast = "asciiverse/globe.cast"
+thumbnail_at = 14.0
+
+[release]
+source = "github"
