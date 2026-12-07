@@ -1,0 +1,48 @@
+schema_version = 1
+id = "cacademo"
+kind = "art"
+title = "cacademo"
+description = "A demoscene reel in text: plasma boils, metaballs melt together, moire rings ripple and green code rains, each wiped away by a spinning star or a closing iris."
+year = 2006
+license = "WTFPL"
+repo = "theasciiverse/libcaca"
+provenance = "cacademo is the effects reel of libcaca, Sam Hocevar's Colour AsCii Art library. In January 2004 Jean-Yves Lamoureux's metaballs arrived, with a colour plasma after Michele Bini's SDL plasma of 1998 and a moire of Sam's own; in September 2006 he merged them into one show with a Matrix rain, and a rotozoom joined in 2007."
+changes = "PATCHES.md"
+topics = ["demoscene", "plasma", "metaballs", "moire", "matrix", "rotozoom", "screensaver", "ascii art", "libcaca"]
+
+[developer]
+name = "Sam Hocevar"
+url = "https://github.com/cacalabs/libcaca"
+
+[upstream]
+name = "Sam Hocevar and the libcaca developers"
+url = "https://github.com/cacalabs/libcaca"
+git = "https://github.com/cacalabs/libcaca.git"
+
+# the five effects dealt in a shuffled order, each for 10 to 20 seconds;
+# Space pauses, n, Tab or Enter moves on, any other key quits
+[exec]
+game = "cacademo"
+args = []
+
+# every effect follows the window, down to 1x1 (30 random sizes with an
+# effect change after each, under ASan, clean)
+[min_terminal]
+cols = 40
+rows = 12
+
+# plain ASCII in the 16 basic colours, through curses
+[requires]
+utf8 = false
+color = "basic"
+mouse = false
+
+# 100x30, `cacademo` for 38 s with n sent after 8 s and then every 6 s
+# through tmux (asciiverse/record-preview.sh), 12 fps: all five effects
+# and their wipes; 30 s is in the middle of the most colourful one
+[media]
+cast = "asciiverse/cacademo.cast"
+thumbnail_at = 30.0
+
+[release]
+source = "github"

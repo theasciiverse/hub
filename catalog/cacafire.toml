@@ -1,0 +1,46 @@
+schema_version = 1
+id = "cacafire"
+kind = "art"
+title = "cacafire"
+description = "Light the fire and watch it roar: flames of ASCII lick up from the bottom of your terminal, white-hot at the root and guttering to smoke at the tips."
+year = 2003
+license = "LGPL-2.1-or-later"
+repo = "theasciiverse/libcaca"
+provenance = "Jan Hubicka wrote aafire in 1998 as the fireplace of AAlib, the ASCII art library he had put out the year before with the BB demo. In December 2003 Sam Hocevar brought it over to his own libcaca, the Colour AsCii Art library, and gave the flames their colour."
+changes = "PATCHES.md"
+topics = ["fire", "flames", "demoscene", "screensaver", "ascii art", "classic", "libcaca"]
+
+[developer]
+name = "Sam Hocevar"
+url = "https://github.com/cacalabs/libcaca"
+
+[upstream]
+name = "Sam Hocevar and the libcaca developers"
+url = "https://github.com/cacalabs/libcaca"
+git = "https://github.com/cacalabs/libcaca.git"
+
+# the fire fills the window; Space pauses, any other key puts it out
+[exec]
+game = "cacafire"
+args = []
+
+# the fire is made again for every size, down to 1x1 (started and resized
+# there under ASan, clean); below about 40x12 there is little to watch
+[min_terminal]
+cols = 40
+rows = 12
+
+# plain ASCII in the 16 basic colours, through curses
+[requires]
+utf8 = false
+color = "basic"
+mouse = false
+
+# 100x30, `cacafire` for 24 s (asciiverse/record-preview.sh), 15 fps; at
+# 10 s the fire is up to full height
+[media]
+cast = "asciiverse/cacafire.cast"
+thumbnail_at = 10.0
+
+[release]
+source = "github"
