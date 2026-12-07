@@ -37,7 +37,7 @@ utf8 = true
 color = "truecolor"
 mouse = true
 
-# 100x30, asciiverse/record-preview.py in theasciiverse/calm: the tour
+# 100x30, asciiverse/record-preview.py in theasciiverse/calm:
 # five flights of the tour in half blocks: Mandelbulb, Mandelbox, Menger
 # sponge, quaternion Julia, Sierpinski tetrahedron; about 24 s at 15 fps
 [media]
