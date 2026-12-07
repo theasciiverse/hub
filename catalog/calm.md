@@ -29,6 +29,9 @@ and help are XaoS's own, so the two sisters look and work alike.
 ## Controls
 
 - **Left mouse button**: drag to look around
+- **Ctrl with the left button**: drag to turn the fractal in your hands,
+  orbiting round whatever is straight ahead; **o** makes every left drag
+  orbit
 - **Right mouse button**: drag to slide sideways and up or down
 - **Mouse wheel** and **up and down arrows**: fly forward and back; you
   glide on when you let go, and slow down near the surface
