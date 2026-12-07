@@ -92,8 +92,9 @@ def fetch(url, accept="application/vnd.github+json", auth=True):
 
 class Cache:
     """API answers by URL with their ETags, and SHA256SUMS by asset, kept
-    between runs in one JSON file. Only what this run used is written back,
-    so entries for removed titles fall away."""
+    between runs in one JSON file. Nothing is dropped: an answer read again
+    replaces the old one, the rest is kept (a removed title's few entries
+    cost nothing)."""
 
     def __init__(self, path=None):
         self.path = pathlib.Path(path) if path else None
@@ -109,6 +110,12 @@ class Cache:
 
     def save(self):
         if self.path:
+            # everything from before stays too: a run that was refused
+            # (rate limit, outage) must never save a cache emptier than the
+            # one it started from, and the next run restores the newest
+            for part in ("etag", "sums"):
+                for k, v in self.old[part].items():
+                    self.new[part].setdefault(k, v)
             self.path.write_text(json.dumps(self.new, separators=(",", ":")))
             print(f"api cache: {self.hits} unchanged (304, free), {self.misses} fetched", file=sys.stderr)
 
