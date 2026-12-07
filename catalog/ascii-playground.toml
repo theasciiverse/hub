@@ -1,0 +1,50 @@
+schema_version = 1
+id = "ascii-playground"
+kind = "art"
+title = "ASCII Playground"
+description = "Slime mould weaves a living net across a petri dish, letters swirl like stirred paint and fat CGA digits count in waves: twelve pieces from Andreas Gysin's ASCII Playground, where every character on screen runs its own little shader."
+year = 2020
+license = "Apache-2.0"
+repo = "theasciiverse/ascii-playground"
+provenance = "Andreas Gysin opened the ASCII Playground in 2020, a browser page for live-coding text art in which one function is called for every character, thirty times a second; the pieces here are his and those of zspotter, Raurir and nkint, written for it."
+changes = "PATCHES.md"
+topics = ["generative", "shader", "creative coding", "slime mould", "sdf", "colour", "screensaver", "ascii"]
+
+[developer]
+name = "Andreas Gysin and contributors"
+url = "https://play.ertdfgcvb.xyz"
+
+[upstream]
+name = "Andreas Gysin and contributors"
+url = "https://play.ertdfgcvb.xyz"
+git = "https://github.com/ertdfgcvb/play.core"
+
+# plays the twelve programs in turn, 20 s each; left/right or n/p choose,
+# space pauses, q, Esc or Ctrl+C quit
+[exec]
+game = "ascii-playground"
+args = []
+
+# every program fills any window and follows a resize; Box fun needs
+# about 30x12 for its first window
+[min_terminal]
+cols = 40
+rows = 15
+
+# box drawing, block and Latin-1 glyphs; RGB colour, 256 colours when the
+# terminal does not report truecolor; the mouse is the cursor, the keys
+# move it too
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = true
+
+# 100x30, asciiverse/record-preview.sh in theasciiverse/ascii-playground: the
+# slime dish (magnified for a moment), then Chroma Spiral, Numbers, Wobbly,
+# Box fun, Stacked sin waves, oeö, Balls, Sin Sin and Dyna; 36 s at 15 fps
+[media]
+cast = "asciiverse/ascii-playground.cast"
+thumbnail_at = 12.0
+
+[release]
+source = "github"
