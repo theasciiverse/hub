@@ -27,6 +27,10 @@ while you watch.
 The Places menu flies you to the famous sights, from Seahorse Valley to
 the Burning Ship's masts, each in its own colours, and the Tour glides
 through them all until you press a key.
+And the Mandelbrot set has no floor: zoom past where other zoomers turn
+to blocks and XaoS keeps going, in real time, to magnifications hundreds
+of digits long. The Deep Dive flies you down to a tiny copy of the set
+magnified five times ten to the fifty-seventh.
 The built-in tutorials explain fractals as they play.
 
 **Pick a spot on the edge. Hold the button.**
