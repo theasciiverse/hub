@@ -25,11 +25,11 @@ They will try. Red creatures take one gem, green ones two, blue ones three, and 
 
 Its working title was The Last Crusade, and Scott Miller meant it. He wrote it in the autumn of 1989 to close the second trilogy, the one he had called "probably final", and filled it with everything he had left: boulders you push so creatures can't reach you, walls that shock you for a gem, and more hiding than any other episode, with stairs, rocks and gems that will not show themselves until you have earned it. Chamber thirteen is called *triskaidekaphobia*. On chamber twenty-one the floor says *the bones of scott miller rest here*. On twenty-four, *too hot*.
 
-At the end the screen asks THE END OF GEMWHIP? with a question mark, and it means it: you drink from the Fountain, feel young again, and on the way home notice what might be a new tunnel. The same ending promised another game by New Year's Day 1990. That was The Lost Adventures. This edition is his Turbo Pascal translated line for line, PC speaker and all.
+At the end the screen asks THE END OF KROZ? with a question mark, and it means it: you drink from the Fountain, feel young again, and on the way home notice what might be a new tunnel. The same ending promised another game by New Year's Day 1990. That was The Lost Adventures. This edition is his Turbo Pascal translated line for line, PC speaker and all.
 
 ## Credits
 
 - Game: Scott Miller, Apogee Software, 1990
-- Part of the Gemwhip collection with Gemwhip: The Lost Adventures, Return to Gemwhip and Temple of Gemwhip
+- Part of the Kroz collection with The Lost Adventures of Kroz, Return to Kroz and Temple of Kroz
 - Port: Asciiverse
 - License: GPL-2.0-or-later

@@ -1,6 +1,6 @@
 **YOU MUST CROSS THE LAVA, ADVENTURER, TO OBTAIN THE HOLY GRAIL!**
 
-A message deep in Gemwhip says the Holy Grail waits somewhere below, so down you go again, whip in hand. This is the bizarre side of Gemwhip, where nothing is what it seems: creatures that wait until something wakes them, crumbled walls that kill any creature that touches them, doors you must step through diagonally to gather the letters G, E, M and S, and a chest that dares you to go below it.
+A message deep in Kroz says the Holy Grail waits somewhere below, so down you go again, whip in hand. This is the bizarre side of Kroz, where nothing is what it seems: creatures that wait until something wakes them, crumbled walls that kill any creature that touches them, doors you must step through diagonally to gather the letters G, E, M and S, and a chest that dares you to go below it.
 
 Red creatures take one gem from your pouch, green ones two, blue ones three, and with no gems left they take your life. Touch anything new and the bottom line of the screen tells you a little about it:
 
@@ -22,13 +22,13 @@ Red creatures take one gem from your pouch, green ones two, blue ones three, and
 
 ## History
 
-Scott Miller began Temple of Gemwhip on the last day of August 1989, barely a month after Return, and it is the strange middle child of his second trilogy: in his own words, the bizarre side, where nothing is what it seems. Walls explode when you brush the wrong thing. The creature spells of Return became spells over time itself, to slow it, hurry it or stop it dead. Keys you pick up on the seventh level are needed six chambers further down, the nineteenth level tells you your teleport scrolls won't take you south, and its floor spells out, helpfully, *you will not succeed*.
+Scott Miller began Temple of Kroz on the last day of August 1989, barely a month after Return, and it is the strange middle child of his second trilogy: in his own words, the bizarre side, where nothing is what it seems. Walls explode when you brush the wrong thing. The creature spells of Return became spells over time itself, to slow it, hurry it or stop it dead. Keys you pick up on the seventh level are needed six chambers further down, the nineteenth level tells you your teleport scrolls won't take you south, and its floor spells out, helpfully, *you will not succeed*.
 
 He did, naturally. He finished it on Advanced, he reported, with over 160 gems and 70 whips to spare. This edition is his Turbo Pascal translated line for line, PC speaker and all.
 
 ## Credits
 
 - Game: Scott Miller, Apogee Software, 1989
-- Part of the Gemwhip collection with Gemwhip: The Lost Adventures, Return to Gemwhip and Gemwhip: The Final Crusade
+- Part of the Kroz collection with The Lost Adventures of Kroz, Return to Kroz and The Final Crusade of Kroz
 - Port: Asciiverse
 - License: GPL-2.0-or-later
