@@ -5,8 +5,10 @@ You start on the sand beside a pond, under a wide cyan sky, with lily pads on th
 Thing Shooter 3D is a first-person shooter drawn entirely in your terminal. Walls, sand, sky and every creature are coloured characters, rendered in real 3D by a ray-casting engine its author wrote himself. Ten levels wait in a row, each opened by winning the one before:
 
 - **The Pond**, then **Entrance**, a cave mouth in the dunes with a goblin and a bat waiting inside
-- **Gobstopper** and **Halls**, whose walls spell out the game's name in big letters, with bats in the halls and green arrows of health to run into
-- **Columns** and **All Sides**: goblins among the pillars, then goblins and frogs on every side, and goblins are a touch faster than you are
+- **Gobstopper**: three goblins, and walls that spell out the game's name in big letters
+- **Columns**: goblins and bats among the pillars, and goblins are a touch faster than you are
+- **Halls**: eight bats in the corridors, and green arrows of health to run into
+- **All Sides**: goblins and frogs on every side
 - **Dance Off** and **Double Trouble**: demons that hurl flaming skulls, and when one falls, its own skull comes for you
 - **Ensemble**: frogs, goblins, bats and demons, all at once
 - **Medley**: a giant eye that backs away as it spits frogs at you. Bring it down and it comes back changed, spitting bats, then goblins, then demons, and each time it changes it showers you with health
@@ -23,7 +25,7 @@ Your bullets are slow, so lead your shots, or shoot theirs out of the air. And y
 
 ## History
 
-Jude Melton-Houghton began Thing Shooter 3D in May 2019, in C, and wrote nearly everything it stands on himself: the 3D renderer, the JSON parser that reads its levels, even the test framework. "In making this game, I set out not to make a game, but to design a system," he wrote in its About screen. So every texture is a text file in which each character is a pixel, and every creature, level and menu is plain data anyone can open and change. The first full release came that November, and he went on polishing it for three more years, until October 2022.
+Jude Melton-Houghton began Thing Shooter 3D in May 2019, in C, and wrote nearly everything it stands on himself: the 3D renderer, the JSON parser that reads its levels, even the test framework. "In making this game, I set out not to make a game, but to design a system," he wrote in its About screen. So every texture is a text file in which each character is a pixel, and every creature, level and menu is plain data anyone can open and change. The About screen scrolls, and he admits why it runs so long: "I tried to make this text pretty long so that I could admire my implementation of scrolling the text across the screen." The first full release came that November, and he went on polishing it for three more years, until October 2022.
 
 ## Credits
 

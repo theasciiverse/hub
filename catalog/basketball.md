@@ -19,9 +19,9 @@ And the other bench is watching you. Lean on the layup and they'll zone up. Live
 
 ## History
 
-Charles Bacheller wrote the basketball game at Dartmouth College in May 1967, the college where BASIC itself was born, and revised it the next spring. In his version you coached Dartmouth, calling a numbered shot on offence and a defence when the other side had the ball. It went out to DEC's users through DECUS and into David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978). The coaching is the same; now you can see the court.
+Charles Bacheller wrote the basketball game at Dartmouth College in May 1967, the college where BASIC itself was born, and revised it the next spring. In his version you were Dartmouth's captain and playmaker against an opponent of your choice, calling every shot by number and the defence by number too, 6.5 for man-to-man, 7.5 for none at all. The book's sample game went to Cornell, 45 to 42, and its notes cheered "Hooray for the Big Red!" It went out to DEC's users through DECUS and into David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978). The coaching is the same; now you can see the court.
 
 ## Credits
 
 - After the basketball game by Charles Bacheller (Dartmouth College, 1967) in David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

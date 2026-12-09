@@ -1,6 +1,6 @@
 **EVERY LOCK IN THE CITY HAS A FLAW. FIND IT. THEN HIDE YOURS.**
 
-By ruthlessly guarded secret arrangement, the council's agents can pick any lock in the city. The locks come from a secret guild: apparently secure, every one of them with a fatal hidden flaw. And you? You are a candidate for the guild.
+By ruthlessly guarded secret arrangement, the council's agents can pick any lock in the city. The locks come from a secret guild: apparently secure, every one of them with a fatal hidden flaw. And you? Suddenly your locked room is full of hooded figures. "Gently abducted, now wordlessly released into this dingy hole": a disused dungeon, a honeycomb of cells behind sturdy gates, with light filtering in from the far end. The gates are merely locked, and they neglected to take your lockpicks. "Lucky, and odd..."
 
 A lock is a little machine on a hex grid: blocks held by springs, pivots with arms, loose balls, and a bolt sitting stubbornly in its hole. You work two tools at once. The hook turns and pushes; the wrench, once it gets going, keeps going. Every turn the springs shove and tug back. Nudge the right block, swing the right arm, and the whole contraption shifts, and the bolt slides clear. Then the lock is open, and you know its secret.
 
@@ -18,8 +18,8 @@ Pass your initiation, and the real game begins. Take a three-letter codename. Pu
 - **h**, **l**, **y**, **u**, **b**, **n**: move the hook along the six hex
   directions; **j** and **k** turn it
 - **H**, **L**, **Y**, **U**, **B**, **N**: move the wrench
-- **x** switches tools, and **a**, **e**, **q**, **w**, **s**, **d** (or
-  the number pad) move the one selected; **Space**: wait a turn
+- **x** or **Tab** switches tools, and **a**, **e**, **q**, **w**, **s**, **d** (or
+  the number pad) move the one selected, **z** and **c** turn it; **Space**: wait a turn
 - **O**: open the lock once the bolt is clear
 - **Backspace** or **X**: undo; **M**: mark a position, **'**: jump back
   to it
@@ -39,7 +39,7 @@ competitive puzzle-design": not just puzzles to solve, but puzzles that
 players make to beat each other. He worked out its physics of springs,
 pivots and forces by long experiment and simplification, and testers,
 among them Jason Rohrer and Linley Henzell, helped shape it along the way.
-Over the years it gained a single-player initiation, a gentler tutorial
+Over the years it gained a single-player initiation, the dungeon of locked cells added in 2020, a gentler tutorial
 and new locks, and the guild still meets on his server, where players set
 and pick each other's locks to this day.
 

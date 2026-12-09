@@ -10,7 +10,7 @@ Listen as you go. Somewhere below you may hear faint music, *larilon, larila*: t
 - **No grinding**: twice on the way down you simply feel different, and come away with an aptitude such as good ears, scales, fast legs or the earth throwing your foes back
 - **Weapons with a trick each**: the hopeful sword that hits harder the more you bleed, the vampiric dagger, the defender flail, the final blade that kills anything below half health
 - **Rods and potions** for every tight spot: fireballs, lightning, digging, swapping, sleep, walls, shadows, dreams
-- **A coffee break long**, every dungeon new, and every game kept as a replay to watch back
+- **A coffee break long**, every dungeon new, and your last game kept as a replay to watch back
 
 ## Controls
 

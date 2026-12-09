@@ -3,7 +3,7 @@ id = "bb"
 kind = "art"
 title = "BB"
 featured = 6             # place in the website's carousel, 1 first
-description = "The AA project's 1997 demo, drawn in nothing but letters: flying titles, fire, plasma, a 3D torus, a fractal zoom and four deadpan life stories, to its own tracker music."
+description = "Two giant letter Bs fly in, fire and plasma roar, a torus spins and a fractal swallows the screen, all to tracker music: four Czech friends' 1997 demo, made of nothing but letters."
 year = 1997
 # BB GPL-2.0-or-later; AAlib and libmikmod, linked in, LGPL-2.0-or-later
 license = "GPL-2.0-or-later"

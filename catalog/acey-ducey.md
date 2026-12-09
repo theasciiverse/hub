@@ -2,7 +2,7 @@
 
 You sit down with $100. Two cards come up, aces high. Now bet any amount you like, or pass, that the next card falls strictly between them. Match either one and it's on the edge, which is not between: you lose.
 
-A two and an ace? Push your chips in. A nine and a jack? Only the tens can save you. The table shows exactly how many cards left in the deck would win, and the rest is your nerve. Ride a hot streak, chase a loss, or know when to stand up and walk away with your winnings. Because sooner or later, the table has the last of your money.
+A two and an ace? Push your chips in. A nine and a jack? Only the tens can save you. The table tells you what share of the cards left in the deck would win, and the rest is your nerve. Ride a hot streak, chase a loss, or know when to stand up and walk away with your winnings. Because sooner or later, the table has the last of your money.
 
 - **A ruler of ranks** that lights up every card that would win
 - **The odds on the table:** the share of the cards still in the deck that win, before you bet
@@ -22,4 +22,4 @@ Bill Palmby, a student at Adlai E. Stevenson High School in Prairie View, Illino
 ## Credits
 
 - After *Acey Ducey* by Bill Palmby (Adlai E. Stevenson High School, Prairie View, Illinois) in David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

@@ -31,16 +31,19 @@ So scavenge. Eat, drink and sleep; bandage wounds and set broken bones; read boo
 
 ## History
 
-Whales began Cataclysm in 2010 and built it in the open at a furious pace,
-often several new versions in a single day, taking players' requests and
-folding them in within days. Players could even share one world on a
-public SSH server. Whales' last change came in January 2013, titled
-"Last commit before I wipe my hard drive". That same year the game's players picked
-it up and carried it on as Cataclysm: Dark Days Ahead, which is still
-growing today (and in 2020 branched again into Cataclysm: Bright
-Nights; both are in the catalog), and Whales went on to start a ground-up sequel,
-Cataclysm II. This is where it all began: the first Cataclysm, as Whales
-last left it, playable again.
+Whales began Cataclysm in 2010 and built it in the open at a furious pace.
+His README explained that "there are no formal version numbers, as a new
+version is released every day, often several a day." Send him a feature
+request, it went on, and "there is a good chance that it will appear in
+the game within a few days." Players who could not run it at home could
+ssh into a public server and share one world with everyone else. In
+January 2013 came a commit titled "Last commit before I wipe my hard
+drive". That same year the game's players picked it up and carried it on
+as Cataclysm: Dark Days Ahead, which is still growing today (and in 2020
+branched again into Cataclysm: Bright Nights; both are in the catalog),
+and Whales went on to start a ground-up sequel, Cataclysm II. This is
+where it all began: the first Cataclysm, as Whales last left it, playable
+again.
 
 ## Credits
 

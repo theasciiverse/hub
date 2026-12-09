@@ -9,7 +9,7 @@ Across the net waits Carl Van Court, the computer, who never gets tired. Or a fr
 - **Three strokes**: the plain drive, the **topspin** that loops high and drops in, and the **smash** that goes like a bullet
 - **Every call made**: *net!*, *out!*, *fault!*, *volley!*, and the bitter *did not catch the ball*, then the umpire points to the winner and the crowd applauds
 
-Then take it on tour. Pick your venue on a map of the world where night is really falling: red clay in Paris with rain in the air, ryegrass in a London drizzle, a hard court in New York under thick fog, Melbourne, Kitzbühel, Beijing, or a tiny club with thirty seats on the edge of the Atlantic in the Hebrides. Play a city after dark and the match is lit by floodlights. Matches go to best of five sets, six games by two or seven, deuce and advantage in every game; best of three or a single set when time is short.
+Then take it on tour. Pick your venue on a map of the world where night is really falling: red clay in Paris with a little rain in the air, ryegrass in London under heavy rain and mist, a hard court in New York under thick fog, Melbourne, Kitzbühel, Beijing, or a tiny club in the Hebrides with thirty seats and no umpire at all. Play a city after dark and the match is lit by floodlights. Matches go to best of five sets, six games by two or seven, deuce and advantage in every game; best of three or a single set when time is short.
 
 ## Controls
 
@@ -30,12 +30,12 @@ In terminals that report key releases you hold and let go; in the others, tap th
 
 ## History
 
-Thomas Perl wrote Tennix! in 2003, a little tennis game at 320 by 200. On the 10th of May 2007 he ported it to SDL at twice the size, and then he kept going: an umpire in the chair, rain, fog and floodlit night matches in 2008, and in February 2009 the power bar and a world map of the four great tournaments, with night falling on it as it falls on the real cities. Tennix ran on Linux, Windows, Mac OS X and Nokia's Maemo internet tablets, learned to play against Python robots, and in 2011 became the Classic Championship Tour. It moved to SDL2 in 2023, and in August 2026, twenty-three years after the first serve, he was still out on court with it.
+Thomas Perl wrote Tennix! in 2003, a little tennis game at 320 by 200, with pseudo-advertisements of its own. On the 10th of May 2007 he ported it to SDL at twice the size, leaving the adverts out, and then he kept going: an umpire in the chair that September, and on a single day in October 2008, rain, fog and floodlit night matches. Version 0.7.0 of February 2009 was called "Deine Eltern sind auf einem Tennixturnier", your parents are at a Tennix tournament, and the next day he added the power bar and a world map of the tour, with night falling on it as it falls on the real cities. Tennix ran on Linux, Windows, Mac OS X and Nokia's Maemo internet tablets, learned to play against Python robots, and in 2011 became the Classic Championship Tour. In August 2026, twenty-three years after the first serve, he was still out on court with it.
 
 ## Credits
 
 - Tennix!: Thomas Perl, code, graphics, sounds and idea
 - Some sound effects based on data from the Freesound Project
-- World map outline from Vardion's public domain BlankMap-World
-- Terminal edition: Asciiverse
+- World map outline from Vardion's BlankMap-World
+- Asciiverse edition: Asciiverse
 - License: GPL-2.0-or-later

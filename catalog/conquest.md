@@ -4,7 +4,7 @@ Four empires share one universe, and none of them is sharing nicely. Fly for the
 
 Kills are only half the war. Orbit an enemy planet, bombard it until its armies are gone, then beam your own troops down and it is yours. Take every core planet and your team conquers the universe: your name goes up in lights, your last words go out to every captain in the game, and a new universe begins.
 
-You are never alone out there. The robots fly for every team nobody is playing: M-5 for the Federation, Colossus for the Romulans, Guardian for the Klingons and HAL 9000 for the Orions, and they talk back if you message them. Somewhere a doomsday machine is eating planets.
+You are never alone out there. The robots fly for every team nobody is playing: M-5 for the Federation, Colossus for the Romulans, Guardian for the Klingons and HAL 9000 for the Orions, and they talk back if you message them ("Use the force, Luke." "Mooooo!" "M-5. This unit must survive."). Somewhere a doomsday machine is eating planets.
 
 - **Play here**: a universe of your own, with the robots for company
 - **Host**: open it to your local network; friends see your address and join
@@ -24,7 +24,7 @@ You are never alone out there. The robots fly for every team nobody is playing: 
 
 ## History
 
-Jef Poskanzer and Craig Leres wrote Conquest in Ratfor for VAX/VMS in 1983, and it ran wild through university terminal labs; years later Michael Erskine put it this way: "We were playing xtrek before there was X." Jon Trulson was one of those students. In the early to mid 1990s, with a multi-user Unixware system at home, he ported it to C, adding colour, keypad steering and macros while keeping the original's mechanics and balance. He split it into a server and clients that meet over the network, and he still works on it today. When version 9 went to OpenGL, the terminal client was retired. This edition brings it back, for today's servers.
+Jef Poskanzer and Craig Leres started Conquest in Ratfor on a VAX in the summer of 1982, and kept a news file as they went. On 3 July: "The first interplanetary voyage took place today: Commander Saavik piloted the Romulan flagship to Sirius. The ship was incinerated upon arrival." She tried the edge of the galaxy next, and burned up there too. "Score: galaxy 2, Saavik 0." The first DECUS distribution was mailed in September 1983, and it ran wild through university terminal labs; years later Michael Erskine put it this way: "We were playing xtrek before there was X." Jon Trulson was one of those students. In the early to mid 1990s, with a multi-user Unixware system at home, he ported it to C, adding colour and function-key macros, split it into a server and clients that meet over the network, and he still works on it today. In version 9 he retired the curses client in favour of the OpenGL one; this edition brings the terminal client back.
 
 ## Credits
 

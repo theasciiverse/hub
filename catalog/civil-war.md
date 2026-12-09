@@ -15,9 +15,9 @@ History's result stands, unless you fight clearly better than history did. Outnu
 ## Controls
 
 - **Enter**: go on
-- **Tab** and **↑ ↓**: move between food, pay and ammunition and change them; typing replaces a number
-- **1** to **4**, **↑ ↓** or a click: choose a plan
-- **M**: sound on or off; **Esc**: quit
+- **Tab** or **← →**: move between food, pay and ammunition; **↑ ↓**: change the amount; typing replaces a number
+- **1** to **4**, or **↑ ↓** and **Enter**, or a click: choose a plan
+- **M**: sound on or off; **Esc** or **q**: quit
 
 ## Options
 
@@ -25,10 +25,10 @@ History's result stands, unless you fight clearly better than history did. Outnu
 
 ## History
 
-In 1968, at Lexington High School in Massachusetts, L. Cram, L. Goodie and D. Hibbard wrote *Civil War*: real battles, real numbers, and a question every history class asks, what if it had gone the other way? G. Paul and R. Hess of TIES made it a game for two, and David H. Ahl printed it in *BASIC Computer Games* (1978). It is rebuilt here with fourteen battles and their figures checked one by one against the record.
+In 1968, at Lexington High School in Massachusetts, L. Cram, L. Goodie and D. Hibbard wrote *Civil War*: real battles, real numbers, and a question every history class asks, what if it had gone the other way? David H. Ahl printed it in *101 BASIC Computer Games* (1973) with a dare to its players: "you can frequently outperform the Civil War generals, particularly in cases where they did not have good enemy intelligence and consequently followed a poor course of action." G. Paul and R. Hess of TIES in St. Paul, Minnesota, made it a game for two, and that version appeared in *BASIC Computer Games* (1978).
 
 ## Credits
 
-- After *Civil War* by L. Cram, L. Goodie and D. Hibbard (Lexington High School, 1968), made a two-player game by G. Paul and R. Hess (TIES), in David H. Ahl's *BASIC Computer Games* (1978)
+- After *Civil War* by L. Cram, L. Goodie and D. Hibbard (Lexington High School, 1968), in David H. Ahl's *101 BASIC Computer Games* (1973); the two-player version by G. Paul and R. Hess (TIES) in *BASIC Computer Games* (1978)
 - Battle figures: men engaged, casualties and results from each battle's Wikipedia article (listed in the repository's asciiverse/specs/civil-war.md)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

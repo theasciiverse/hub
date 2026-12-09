@@ -22,9 +22,10 @@ The game starts by playing itself until you press a key.
 
 ## History
 
-Mikolaj Konarski began Allure of the Stars in 2011 as the science fiction game on his LambdaHack engine, a library for turn-based roguelikes written in Haskell. It has grown ever since into a squad tactics game with a long main crawl and a set of short adventures that flash back to how the crew came aboard. It also plays in a web browser at his site.
+LambdaHack began in January 2008, when Andres Loeh started a roguelike in Haskell; his first commit reads "added curses libs from hmp3, thanks to dons". Mikolaj Konarski joined him in the autumn of 2010, and in July 2011 he took a copy of the game, turned it towards the stars and renamed it Allure. He has kept building both ever since, LambdaHack as the engine anyone can make a roguelike with and Allure as the game it was made for, until a squad of salvagers had a whole ship to loot and a long main crawl, with short adventures that fill in how the crew came aboard. If you do get off alive, the game sends you home with this: "It's your personal space cruiser, after all, with a world of its own, inside."
 
 ## Credits
 
-- Allure of the Stars and the LambdaHack engine: [Mikolaj Konarski](https://allureofthestars.com) ([itch.io](https://man-of-letters.itch.io/allureofthestars), [source](https://github.com/AllureOfTheStars/Allure))
+- Allure of the Stars: [Mikolaj Konarski](https://allureofthestars.com) ([itch.io](https://man-of-letters.itch.io/allureofthestars), [source](https://github.com/AllureOfTheStars/Allure))
+- LambdaHack engine: Andres Loeh, Mikolaj Konarski and others
 - License: AGPL-3.0-or-later

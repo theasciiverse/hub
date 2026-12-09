@@ -6,8 +6,8 @@ back.
 
 Now it is your turn. The tower stands among plains and trees, and there
 might be a princess sleeping on its last floor. The only way to her is up,
-floor after floor, through doors and dark rooms and brambles that scratch
-you as you push through. Pick up daggers, swords, axes, maces and, if you
+eight floors of rooms and doors and dense brambles ("Ouch! You injure
+yourself on a thorn."). Pick up daggers, swords, axes, maces and, if you
 are lucky, an epic greatsword; shields, helmets and tempered armour; health
 and mana potions; golden coins. Meet the other heroes who had the same
 idea, dwarven knights and halfling explorers, one of whom sighs: "I used
@@ -19,8 +19,9 @@ trees and minotaur warriors, and every fight with them is played as the
 **Game of Thorns**: a square board of coloured thorns where you clear runs
 of one colour. Green runs are your sword, blue ones your spells; red and
 yellow belong to your enemy, and they strike when you clear them too. A
-sword of power or a shield of magical domination tips the board your
-way, so dress for the fight you want.
+sword of power or a shield of magical domination grows more thorns of your
+colour; a helmet of treachery grows more of theirs. Dress for the fight you
+want.
 
 And on the last floor, where she sleeps, the heroes who got there first
 keep watch and have only one rule: **no kissing!**
@@ -32,7 +33,8 @@ keep watch and have only one rule: **no kissing!**
   tempered, some with a power of their own
 - **A kiss for everyone**: you may try to kiss any creature gently to wake
   it up. None of them is amused
-- **And a lutefisk.** Eat it and you feel weird
+- **And a lutefisk.** Eat it and you feel weird: every wound closes, and
+  every drop of your mana is gone
 
 ## Controls
 
@@ -48,13 +50,15 @@ keep watch and have only one rule: **no kissing!**
 
 ## History
 
-Ondřej Žára, the author of rot.js, made Sleeping Beauty in seven days for
-the Seven Day Roguelike Challenge in March 2017, from the fairy tale
-Charles Perrault wrote down, as its title page likes to remind you along
-with a fresh fun fact every time ("This game can be won!", "This game can
-be lost!"). His twist was to make every fight a puzzle on a board of
-thorns. It now climbs its tower in the terminal, the game's own scripts
-exactly as he wrote them.
+Ondřej Žára, the author of rot.js, made Sleeping Beauty for the Seven Day
+Roguelike Challenge, from 4 to 10 March 2017. The first day's commits read
+"achievement unlocked: moving @"; the second brought "combat!", and his
+twist on the fairy tale Charles Perrault wrote down: every fight a puzzle
+on a board of thorns. The brambles and the lutefisk both arrived on the
+sixth day. The title page still greets you with a fresh fun fact every
+time ("This game can be won!", "This game can be lost!", "Eating a
+lutefisk might be dangerous"), and the game's own scripts climb the tower
+here exactly as he wrote them.
 
 ## Credits
 

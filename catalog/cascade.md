@@ -8,7 +8,7 @@ Nine songs are waiting the first time you start, so you can play straight away: 
 
 Then bring your own. Press **I** on the song list, hand it an MP3, FLAC, Ogg or WAV, and Cascade finds the tempo and the beat itself and builds Easy, Medium, Hard and Expert, each with a star rating.
 
-When a song starts to own you, fight back. Practice mode loops the one stretch you keep fumbling, slowed to a quarter speed if you need it, until it lives in your fingers. Every run is recorded, so your best one can ride beside you as a ghost on the highway. Turn on Hidden, Flashlight, Sudden Death or Perfect Only when you want to suffer properly. And after every song the results tell you why it went the way it did: whether you rush or drag, and which lane keeps getting away from you.
+When a song starts to own you, fight back. Practice mode loops the one stretch you keep fumbling, slowed to a quarter speed if you need it, until it lives in your fingers. Every run is recorded, so you can take on any of them again with the old run riding the highway beside you as a ghost. Turn on Hidden, Flashlight, Sudden Death or Perfect Only when you want to suffer properly. And after every song the results tell you why it went the way it did: whether you rush or drag, and which lane keeps getting away from you.
 
 ## Controls
 

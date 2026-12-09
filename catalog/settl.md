@@ -2,7 +2,7 @@
 
 "I haven't forgotten turn 7."
 
-That is the Grudge Holder talking, and it means it. Across the table sit three rivals, and every one of them is a small language model running right there on your own machine, with a personality you pick for it. The Aggressive one drives a hard bargain: "Everything has a price." The Builder builds and builds. The Chaos Agent does whatever seems funniest at the time: "Why not?" And the Grudge Holder remembers every stolen card, every blocked road, and exactly who put the robber on its wheat.
+That is the Grudge Holder talking, and it means it. Across the table sit three rivals, and every one of them is a small language model running right there on your own machine, with a personality you pick for it. The Aggressive one drives a hard bargain: "Everything has a price." The Builder builds and builds. The Chaos Agent puts the robber where nobody expects it and makes the odd bad move just to keep everyone guessing: "I just think it's funny." And the Grudge Holder remembers every stolen card, every blocked road, and exactly who put the robber on its wheat.
 
 The island is a sweep of hexes, five resources and a robber lurking in the desert. Plant your first settlements and roads, then roll: every hex that comes up pays the settlements around it in wood, brick, sheep, wheat or ore. Push your roads to new ground, raise settlements on the corners and cities on the best of them, and buy development cards for knights, monopolies and hidden points. Wheel and deal across the table. First to ten points wins.
 

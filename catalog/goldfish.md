@@ -11,9 +11,10 @@ Lutefisk. Then the fisherman throws you back into the water, and a promise
 is a promise.
 
 So you swim. Down through the underwater tunnels into caverns of seaweed
-and rising bubbles, where everything bites back: crabs, starfish, piranhas,
-water snakes, jellyfish that sting anything alive, and an octopus nobody
-wants to mess with. Watch your breath, because a goldfish down there runs
+and rising bubbles, where the starfish lie still and nearly everything else
+bites back: crabs, piranhas, rainbow fish, water snakes and large snakes,
+jellyfish that sting anything alive, and an octopus nobody wants to mess
+with. Watch your breath, because a goldfish down there runs
 out of air. Grow stronger with every fin, jaw and scale you find, carry
 each wish home to the fisherman who made it, and grant all twelve. Then you
 are, officially, the best goldfish ever.
@@ -32,7 +33,8 @@ are, officially, the best goldfish ever.
 
 - **Arrows**, **numpad**, **1 to 9** or **vim keys** (hjkl yubn): swim in
   eight directions; swim into a creature to bite it
-- **Enter**: enter a tunnel, pick up an item, talk
+- **Enter**: enter a tunnel or pick up an item; swim into the seahorse to
+  talk
 - **i**: your inventory (fins, scales and what you carry)
 - **q**: the quests, every wish so far
 - **?** or **,**: help
@@ -43,19 +45,21 @@ are, officially, the best goldfish ever.
 
 Ondřej Žára, the author of rot.js, the JavaScript roguelike toolkit, made
 Goldfish for the Seven Day Roguelike Challenge in
-March 2014. His diary of the week is short and sweet: the lake and its caves
-on Sunday evening, oxygen on Monday, items on Tuesday, fishermen, their rods
-and their wishes on Wednesday, the creatures' brains on Thursday, and on
-Friday the help, the intro, the balancing and the release. He called it
-"making the world a better place, one wish/fish at a time". It was drawn in
-characters from the very first day, and now it swims in the terminal, its
-scripts exactly as he wrote them.
+March 2014. His diary of the week is short and sweet: the level shapes and what a fish
+can see on Sunday evening, oxygen on Monday, items on Tuesday, fishermen,
+their rods and their wishes on Wednesday, the creatures' brains on
+Thursday, and on Friday the help, the intro, the balancing and the release.
+Into the wish list went some old friends from other dungeons, the Amulet of
+Yendor, a Scroll of chaos resistance and an Amulet of life saving, beside a
+Hiccup cure and an Apple iPhone 17q. He called the whole thing "Making the
+world a better place, one wish/fish at a time".
 
 ## Credits
 
 - Goldfish: Ondřej Žára (Seven Day Roguelike Challenge 2014), design, code
   and art; [github.com/ondras/goldfish](https://github.com/ondras/goldfish)
 - Built with rot.js, Ondřej Žára's ROguelike Toolkit (BSD-3-Clause)
-- Terminal edition: Asciiverse, on rotty and QuickJS-ng (Fabrice Bellard,
-  Charlie Gordon and the QuickJS-ng authors, MIT)
+- Asciiverse edition: Asciiverse
+- QuickJS-ng: Fabrice Bellard, Charlie Gordon and the QuickJS-ng authors
+  (MIT)
 - In Asciiverse by the author's permission

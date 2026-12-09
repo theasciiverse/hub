@@ -28,9 +28,9 @@ shambles your way is a zombie lutefisk. Hold out as long as you can, until the z
 
 ## Controls
 
-- **Arrows** or **vim keys** (hjkl yubn, for the diagonals too): move;
-  walk into a zombie to hit it
-- **.** or **Space**: wait a turn
+- **Arrows**, the **number pad** or **vim keys** (hjkl yubn): move, the
+  last two for the diagonals too; walk into a zombie to hit it
+- **.**, **Space** or **5** on the number pad: wait a turn
 - **1** to **8**: use an item, then pick a direction
 - **I**: the item shop; **S**: start the invasion; **?**: help
 - **Space**: more of the log, when it asks; **Escape**: cancel
@@ -43,14 +43,15 @@ in 2011. For the Seven Day Roguelike Challenge in March 2024 he threw all of
 its code away and wrote it again from scratch, keeping the same core loop of
 buy, build and survive. His diary of the week is measured in drinks: coffee
 on Sunday, then ice tea, rooibos, earl grey, gunpowder and raspberry
-tea, and on the seventh day, the explosions, the electric shock, the release
-and a beer. It now plays in the terminal, the game's own script exactly as
-he wrote it.
+tea, and on the seventh day, the explosion effects, the shock item, the
+release and a beer. The welcome screen still warns you that it "may
+contain bugs, surprising UI/UX and possibly even a lutefisk".
 
 ## Credits
 
 - Rogue Zombies: Ondřej Žára (Seven Day Roguelike Challenge 2024), design
-  and code; MIT licence;
+  and code;
   [github.com/ondras/roguezombies](https://github.com/ondras/roguezombies)
-- Terminal edition: Asciiverse, on rotty and QuickJS-ng (Fabrice Bellard,
-  Charlie Gordon and the QuickJS-ng authors, MIT)
+- QuickJS-ng: Fabrice Bellard, Charlie Gordon and the QuickJS-ng authors
+- Asciiverse edition: Asciiverse
+- License: MIT

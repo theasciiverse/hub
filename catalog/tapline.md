@@ -4,13 +4,13 @@ Notes come falling down the lanes, you hit each one as it crosses the line, and 
 
 Eight songs from Bellbeat come with it, turned into keysound charts. *Hello, World* chimes on a bell, *Segfault March* stomps along in two, *Waltz for a Spinning Disk* turns in three, *Null Pointer Samba* plucks and sways, *Carriage Return* and *Escape Sequence* drive hard, and then *Kernel Panic* and, at 172 beats a minute, *SIGTERM*. Every song has two charts: on **4 keys** you play the notes on the beat and the band fills in the rest, and on **7 keys** the whole melody is yours, spread across the keyboard the way it climbs and falls.
 
-Then there are tapline's own eight charts, from *First Steps* to *Final Cascade* at 175 beats a minute, where streams, jacks and staircases come at you on all seven keys.
+Then there are tapline's own eight charts on four, five and seven lanes, from *First Steps* at 100 beats a minute, for learning where the lanes are, to the endgame, *Final Cascade* at 175, all streams, jacks and staircases.
 
 Every note is judged, PERFECT, GREAT, GOOD or MISS, while a combo counts up and a gauge decides your fate: it has to stand at 80% when the music stops, or the song isn't cleared. Long notes want holding, and letting go on time where your terminal reports key releases. Your best score, accuracy and combo wait on every chart, ready to be beaten. And when the sixteen charts aren't enough, bring more: drop BMS and bmson charts into tapline's songs folder, with their keysounds, background music and pictures, and they play too, from four keys to nine-button and double-play charts.
 
 ## Controls
 
-- **S D F Space J K L**: the seven lanes; **S D K L** on four lanes
+- **S D F Space J K L**: the seven lanes; **S D K L** on four lanes, and on five the middle lane takes **F** or **J**, whichever finger is closer
 - **Esc** or **Q**: stop playing
 - In the selector: **↑ ↓** (or **j k**) move, **/** search, **l** number of lanes, **c** clear, **Enter** play, **Esc** quit
 
@@ -18,6 +18,8 @@ Every note is judged, PERFECT, GREAT, GOOD or MISS, while a combo counts up and 
 
 - `--autoplay`: watch a chart play itself
 - `--auto-ks` and `--audio-lead-ms MS`: keep the sound in step on slow audio systems
+- `--modifier random` or `--modifier mirror`: shuffle the lanes, or flip them
+- `--scroll-speed N`: notes falling faster or slower, from 0.25 to 4 times
 - `--no-audio`: play silently
 
 ## History

@@ -29,6 +29,5 @@ MarcusBilo wrote Blackjack in Go with Charm's Bubble Tea and dealt the first han
 - blackjack-tui: MarcusBilo
   ([github.com/MarcusBilo/blackjack-tui](https://github.com/MarcusBilo/blackjack-tui)),
   2025 on, written in Go with Charm's Bubble Tea
-- Asciiverse edition: starts from any folder, saves in your own state
-  folder, straight to the table; written to be offered back upstream
+- Asciiverse edition: Asciiverse
 - License: BSD-3-Clause

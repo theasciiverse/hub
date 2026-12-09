@@ -17,7 +17,7 @@ Eleven levels, each a plain page of text. Roll past the game's own name in lette
 
 ## History
 
-The whole game is 64 lines of C, and every one of them is still here as written. Claire Wolf once told Raffael Himmelreich that C64 programmers wrote games like her *Power Ballon* in under a hundred lines, and that on a modern Unix it would take twice that. Raffael wrote this one in 97 lines to prove otherwise. Claire sent it back almost at once, squeezed to 64. They put it out in 2004, six versions between January and April, with an open invitation: design new levels, add nifty features, as long as the code stays at 64 lines or fewer. The file's last line still says it: "Yup - This are 64 lines of C code. ;-)"
+The whole game is 64 lines of C, and every one of them is still here as written. Claire Wolf once told Raffael Himmelreich about the old C64 days, when she wrote a game called *Power Ballon* in under a hundred lines, and said that on a modern Unix it would probably take twice that. A few days later Raffael wrote this one, after *Power Ballon*, in 97 lines to prove her wrong. Claire sent it back almost at once, squeezed to 64. They put it out in 2004, versions 0.1 and 0.2 on the same day in January and six in all by April, with an open invitation: design new levels, add nifty features, as long as the code stays at 64 lines or fewer. The file's last line still says it: "Yup - This are 64 lines of C code. ;-)"
 
 ## Credits
 

@@ -29,7 +29,7 @@ Press **b** and a browser opens. **termweb** has tabs, bookmarks and a search pa
 
 ## History
 
-snipedbywifi started Terminactory on 10 November 2026 and showed it to the world four days and some two hundred commits later: an idle factory meant to sit in a terminal pane beside your work and earn while you look away. It grew fast, from copper and coal to steam, floors and assemblers, then silicon and oil, but the part that grew most was the browser. What began on the third day as a recipe book became a town, its newspaper, its companies, five forums and the plants' own message boards, written page by page across forty years of an invented calendar.
+snipedbywifi made Terminactory in November 2026 as an idle factory game "meant to be played alongside your agents": it sits in a terminal pane while they work, and they can send a telegram straight into your save. Its history opens on 10 November with a baseline of nearly ten thousand lines, and in the five days that followed more than two hundred commits went in: waste and molten metal in pipes on the first night, a ladder of assemblers before midnight, silicon on the third day. But the part that grew most was the browser. On the third day the recipe book became a wiki browser in a floating window; on the fourth came "five forums, 69 threads, 88 profiles"; and from there a whole town, its newspaper, its companies and the plants' own message boards, written page by page across decades of an invented calendar.
 
 ## Credits
 

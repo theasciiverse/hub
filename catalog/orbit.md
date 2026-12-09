@@ -24,4 +24,4 @@ Jeff Lederer wrote it as *Space War* at Project SOLO in Pittsburgh. The hidden s
 ## Credits
 
 - After *Space War* by Jeff Lederer (Project SOLO, Pittsburgh), published as *Orbit* in David H. Ahl's *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

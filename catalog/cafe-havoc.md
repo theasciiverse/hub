@@ -2,7 +2,7 @@
 
 This is it, your grand day, the first day in a new job. You stand in front
 of a large door labelled **Café Havoc**, and working in this big café is
-going to be exciting. Jenkins, the chief steward, pins a badge on you and
+going to be exciting. Jenkins, the chief steward, hands you a badge and
 explains: Café Havoc is a big business and a big brand, and its guests
 expect top-level service. Do your best for three days (and three nights),
 and your performance will be assessed afterwards.
@@ -54,14 +54,17 @@ during the day.
 Ondřej Žára, the author of rot.js, made Café Havoc in seven days for the
 Seven Day Roguelike Challenge in March 2016: a roguelike where the dungeon
 is a café, the treasure is somebody's cappuccino, and the monsters are the
-customers, but only after dark. It now plays in the terminal, its scripts
-exactly as he wrote them.
+customers, but only after dark. The badges were among the last things in:
+the Badge of peace and the Badge of dumbness went in on 10 March, and on
+the morning of 11 March, with the week nearly out, he added one more job
+to the guest list: copywriter.
 
 ## Credits
 
 - Café Havoc: Ondřej Žára (Seven Day Roguelike Challenge 2016), design,
   code and art; [github.com/ondras/cafe-havoc](https://github.com/ondras/cafe-havoc)
 - Built with rot.js, Ondřej Žára's ROguelike Toolkit (BSD-3-Clause)
-- Terminal edition: Asciiverse, on rotty and QuickJS-ng (Fabrice Bellard,
-  Charlie Gordon and the QuickJS-ng authors, MIT)
+- Asciiverse edition: Asciiverse
+- QuickJS-ng: Fabrice Bellard, Charlie Gordon and the QuickJS-ng authors
+  (MIT)
 - In Asciiverse by the author's permission

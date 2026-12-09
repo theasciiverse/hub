@@ -2,7 +2,7 @@
 
 You start with nothing but a name. Choose four clansmen from nine races
 and eleven classes, a Dwarf sorcerer, an Elf healer, a Halfling assassin
-who strikes before anyone else moves, and send them down into the mines
+quick enough to strike first, and send them down into the mines
 to fight goblins, werewolves, ogres and worse. Every swing earns
 experience, and every battle won draws followers who want to march
 under your banner.
@@ -10,8 +10,8 @@ under your banner.
 Then the real game begins. Train your clan, buy arms in the market, run
 for the town hall and set the taxes. Raise an army from your followers,
 build an empire, form alliances, and break them when the moment is
-right. Twenty quests wait beyond the village, from The Orcs and the
-Caravan to Drakuul's Legacy, the Wyvern Lord and the Dark One.
+right. Twenty quests wait beyond the village, from The Orcs, Caravan
+and The Minstrel to Drakuul's Legacy, The Wyvern Lord and The Dark One.
 
 The Clans was a BBS door: on a dial-up board in the late 1990s you got a
 handful of fights a day, and the whole village played against each other

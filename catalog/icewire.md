@@ -1,7 +1,6 @@
 **NOBODY ON CONAMARA STATION IS SUPPOSED TO BE RACING THE WORK ROVERS. EVERYBODY IS.**
 
-Under the ice of Europa, with Jupiter filling the long window on the
-upper deck, the night shift has a league. You get a Mule: a squat
+On Europa, with Jupiter filling the long window on the upper deck, the night shift has a league. You get a Mule: a squat
 ice-crawler with two drive tracks, a gyro, eight sensor slots, two weapon
 mounts and a logic board. You do not drive it. You wire it. Sensors feel the world, logic decides, the
 tracks move, and then you let go and watch what you built try its best.
@@ -26,11 +25,11 @@ turret flashing as it fires.
 ## The night league
 
 On your first night, Ines, who runs the league from a paper notebook,
-pushes a rover into your hands. Seven nights later you are under the dome
+pushes a rover into your hands. On the seventh night you are under the dome
 at midnight, facing a matte black rover nobody will admit to wiring. In
-between come Hana and her stopwatch, Oskar who is always faster, Sami and
+between come Hana and her stopwatch, Oskar who swears his was faster, Sami and
 the meltwater, and Ruben from comms, who fights in the boiler room and
-sends his daughter forty-minute messages about it.
+tells his daughter all about it, forty minutes there and forty back.
 
 - **Ring Hall Run**: one lap of the lower deck, past the laundry and the
   pump columns, eight checkpoints in order. Homer, waiting in your

@@ -51,8 +51,8 @@ online. On the development blog Whales sketched what it should become:
 coal, iron and copper to bring up and sell, ladders, supports, dynamite
 and crossbow bolts to buy, and enemies from the humble cockroach to worms
 building their own tunnels, termites eating your ladders and goblins
-racing you for the ore. The blog post ended simply: "It is pretty fun
-though!" Twenty-eight commits in, Whales went back to the bigger game.
+racing you for the ore. "It's just a small one-off side project," he
+wrote. "It is pretty fun though!" Twenty-eight commits in, Whales went back to the bigger game.
 
 In 2026 the Asciiverse picked up the pickaxe and built the rest of that
 list: the deep layers and their gems, health and its dangers, the rope,
@@ -61,5 +61,6 @@ bottom to give every dive somewhere to go.
 
 ## Credits
 
-MineRL by Whales; finished by the Asciiverse from Whales' own plan.
-GNU General Public License, version 2.
+- MineRL: Whales
+- Asciiverse edition: Asciiverse, finished from Whales' own plan
+- License: GPL-2.0-only

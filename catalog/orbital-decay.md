@@ -6,7 +6,7 @@ The crew is still aboard. They're just not alive any more. So you shoot your way
 
 Every weapon has its damage and its penetration, every one of the dead its health and armour. A round that punches through one of them keeps flying into the next, and if it reaches the wall, it can breach the hull. Then a red light comes on, and the air roars out towards the stars, dragging you, your loot and the dead along with it. When the light turns blue, the vacuum has set in, and your oxygen starts counting down.
 
-So you pick your gun for the room. The trusty rifle, the shotgun, a railgun that goes through nearly anything, a chainsaw for close work. Or the strange ones: a gaus cannon that cooks the crew and spares the hull, an oxidiser that turns the dead into air you can breathe, a life stealer that turns them into health. Credits lying about the station buy the upgrades you find, like a strong back to carry a third gun, or a careful aim that halves your chance of breaching.
+So you pick your gun for the room. The rifle ("general all-rounder. Boring."), the shotgun, a railgun that goes through nearly anything, a chainsaw for close work. Or the strange ones: a gaus cannon that cooks the crew and spares the hull, an oxidiser that turns the dead into air you can breathe, a life stealer that turns the recently deceased into health "like some kind of creepy vampire". Credit chips lying about the station buy upgrades at the stores you find, like a strong back to carry a third gun, or a careful aim that halves your chance of breaching.
 
 Find the map of each floor if you can. And when you reach the bottom, there is a twist waiting, and a great deal of paperwork.
 
@@ -25,10 +25,10 @@ Find the map of each floor if you can. And when you reach the bottom, there is a
 
 ## History
 
-Stephen Sherratt built Orbital Decay in seven days for the 7DRL Challenge of March 2021, and then refused to stop. Over the next two years he kept polishing it, and made the same game run three ways from one code base: in a window, in a web browser drawn as real text, and in a terminal. This is the terminal one, at home at last.
+Stephen Sherratt started Orbital Decay on the morning of 6 March 2021, the first day of that year's Seven Day Roguelike Challenge, from the code of his entry the year before, slime99. His commit log reads like a diary of the week: terrain and graphics on the first day, then "Space kills you", vacuum and oxygen, upgrades, "Life stealer and oxidiser work", "Gamepad support!" and "Space gradient!", and on the last day maps, balance, and more balance. Then he refused to stop, and kept polishing it for two more years.
 
 ## Credits
 
 - Orbital Decay: Stephen Sherratt (gridbugs)
-- Terminal edition: Asciiverse
+- Asciiverse edition: Asciiverse
 - License: MIT

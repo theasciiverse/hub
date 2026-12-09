@@ -7,7 +7,7 @@ Termablo is a Diablo-like for the terminal, and its light is real. Every torch, 
 - **Emberhold**, to come home to: Hadrik's forge for steel and a gamble on unidentified gear, Mirela's Remedies for potions and patching up, a fountain, and townsfolk who remember you
 - **Talk to anyone** by walking into them: highlighted words become topics you can ask the whole town about, and what people say changes as the bosses fall. Come back bleeding, broke, or wearing the Bone King's crown, and they notice
 - **One story, six quests**: the Bone King on his throne of ribs, the Buried Captain still standing watch in his barrow, the Drowned Oracle in her pool under Blackmarsh, Hadrik's stolen coal and the Cinder Prior under the town's own graveyard, and at the bottom of the Burning Abyss the Last Wanderer, who puts out every light near him, your torch included
-- **Loot that glows** in the dark: magic, rare and unique, from Kingsbane, Voss's father's axe, to the Last Lantern, which burns when all else is dark
+- **Loot that glows** in the dark: magic, rare and unique, from Kingsbane, Voss's father's axe ("Seven crowns have rolled beneath it"), to the Last Lantern, a shield that burns when all else is dark
 - **Fighter or caster**: spend your points on Strength, Dexterity, Vitality or Energy, and swing a war hammer or burn and freeze everything with Firebolt and Frost Nova
 - **Shareable worlds**: start with `-seed 42` and the world is the same every time. Share the seed, race a friend
 - **Seven languages**: English, Deutsch, Français, Italiano, Русский, العربية and 简体中文, picked on the title screen
@@ -20,7 +20,7 @@ Termablo is a Diablo-like for the terminal, and its light is real. Every torch, 
 - **g**: pick up; **o**: explore automatically; **.** or **5**: wait
 - **i**: inventory; **c**: character sheet, **1** to **4** spend points; **m**: map; **J**: quest journal
 - **Mouse**: hover over anything on the map to see what it is
-- **?**: help; **Q**: quit
+- **?**: help; **Q**: quit; **N**: a new game, after you die
 
 ## Options
 
@@ -30,7 +30,7 @@ Termablo is a Diablo-like for the terminal, and its light is real. Every torch, 
 
 ## History
 
-Anton Medvedev, who made the terminal JSON viewer fx and Google's zx, released Termablo on 29 September 2026: a Diablo-like in which light is cast ray by ray, in colour, from every flame. Within a week it could be played over SSH from his own server, and two scripted heroes, a fighter and a caster, were playing it to the end over and over, so that the numbers could be balanced from their runs instead of by hand. Then came the Last Wanderer and the story of the Stolen Ember, seven languages, conversations in which every highlighted word is something to ask about, and on 10 October the Cinder Sanctum under the graveyard, with the Gravewardens' Barrow out in the south fields.
+Anton Medvedev, who made the terminal JSON viewer fx and Google's zx, released Termablo on 29 September 2026: a Diablo-like in which light is cast ray by ray, in colour, from every flame. The next day he handed the balancing to the game itself. "Nobody tuned the numbers by hand." Two scripted heroes, a fighter and a caster, play it to the end over seed after seed, and every number in its formulas is a knob a balance pass may turn. In the days after came the Last Wanderer and the story of the Stolen Ember, seven languages, conversations "the Morrowind way" in which every highlighted word is something to ask about, and on 10 October the Cinder Sanctum under the graveyard, with the Gravewardens' Barrow out in the south fields.
 
 ## Credits
 

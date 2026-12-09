@@ -19,9 +19,9 @@ Work your way round Mill Pond, Long Meadow, Dogleg Left and the dreaded Island G
 
 ## History
 
-A golf game in which you choose the club and how hard to swing was printed in David H. Ahl's *101 BASIC Computer Games* (1973) and again in *BASIC Computer Games* (1978), a whole round played out in words and numbers. This one keeps the club and the swing and lays out the course for you to see, nine holes of our own drawn from above.
+A golf game in which you choose the club and how hard to swing was printed in David H. Ahl's *101 BASIC Computer Games* (1973) and again in *BASIC Computer Games* (1978), a whole round played out in words and numbers. Nobody knows who first wrote it; Steve North of Creative Computing reworked it. It asked for your handicap, up to 30, handed you a bag of 29 clubs plus a putter, and then it was you against the course: rough, trees, sand traps and water, the hook, the slice and out of bounds. This Golf keeps the club and the swing and lays the course out for you to see, nine holes of our own.
 
 ## Credits
 
 - After the golf game in David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

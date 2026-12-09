@@ -20,9 +20,9 @@ Knockdowns bring the count. Three in a round and the referee waves it off. Go th
 
 ## History
 
-A three-round Olympic boxing match was printed in David H. Ahl's *101 BASIC Computer Games* (1973), and again in *BASIC Computer Games* (1978): two boxers, each with a best punch and a weak spot, and a player choosing the punches one by one. Its idea of hidden strengths, found out blow by blow, is the heart of this one too, now with a referee, a count and three judges.
+Jesse Lynch of St. Paul, Minnesota wrote a three-round Olympic boxing match that David H. Ahl printed in *101 BASIC Computer Games* (1973), and again in *BASIC Computer Games* (1978). The computer coached one boxer and you the other; you gave your man his best punch and his vulnerability, and then it was about seven punches a round, best of three rounds. Its idea of hidden strengths, found out blow by blow, is the heart of this one too, now with a referee, a count and three judges.
 
 ## Credits
 
-- After the three-round Olympic boxing match in David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- After Jesse Lynch's three-round Olympic boxing match in David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978)
+- This game: Asciiverse

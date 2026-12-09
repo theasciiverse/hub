@@ -6,7 +6,7 @@ Line up four and you forge a **flame gem** that blows up everything around it wh
 
 - **Classic**: play until there are no moves left, then watch the board explode
 - **Zen**: the board always finds you another move, so you can play as long as you like
-- **A chiptune soundtrack** of about twenty minutes, with its own songs for the menu, Classic and Zen
+- **A chiptune soundtrack** written for the game, with its own music for the menu, Classic and Zen
 - **Saves as you go**: leave in the middle of a game and pick up where you left off
 
 ## Controls
@@ -23,7 +23,7 @@ Line up four and you forge a **flame gem** that blows up everything around it wh
 
 ## History
 
-pastthepixels began cmdjewel in Python at the end of 2023, then rebuilt it from the ground up in Rust in 2024. Its chiptune soundtrack is a tracker module that plays right inside the game.
+pastthepixels made the first commit of cmdjewel on 17 December 2023: a few hundred lines of Python and curses, a terminal homage to Bejeweled. By February 2024 the board ended each level in a warp, and the commit says where it came from: "Change warp animation to that from Bejeweled 3". In August 2024 the Python files went and the game started over in Rust. Hypercubes came on 22 August and flame gems a day later. Zen, the board that never runs out of moves, took weeks, and the log tells it: "Zen mode attempt", "give up and brute force it", "Why won't this work", and at last "Fix infinite generation (finally!!!)". On 8 October came "Write some original (and fitting) music".
 
 ## Credits
 

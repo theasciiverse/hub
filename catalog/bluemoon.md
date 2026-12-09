@@ -1,8 +1,8 @@
 **EVERY CARD FACE UP. NOWHERE TO HIDE.**
 
-No stock, no hidden pile, no luck of the turn. All fifty-two cards are dealt face up in four rows of thirteen, and the four aces slide to the left end of their rows, leaving four gaps. That's where it starts. A gap takes one card only: the next card of the same suit as its left-hand neighbour. Fill it, and the card you moved leaves a gap of its own, and the chain runs on.
+No stock, no hidden pile, no luck of the turn. All fifty-two cards are dealt face up in four rows of thirteen, and the four aces step out to the head of a row each, leaving four gaps where they lay. That's where it starts. A gap takes one card only: the next card of the same suit as its left-hand neighbour. Fill it, and the card you moved leaves a gap of its own, and the chain runs on.
 
-Then the trap. A king closes its row, and nothing may ever sit to its right. Fill the gaps in the wrong order and they die behind the kings, one by one, until nothing can move. Then every card not yet in sequence is swept up and dealt again, and you try once more. Put all four suits in order, ace to king, in as few deals as you can. One to three is good. Eight or more? The deck beat you.
+Then the trap. A king closes its row, and nothing may ever sit to its right. Fill the gaps in the wrong order and they die behind the kings, one by one, until nothing can move. Then every card not yet in sequence is swept up and dealt again, and you try once more. Put all four suits in order, ace to king, in as few deals as you can. Do it in one and the game calls it excellent; up to three is good. Eight or more, and it says the word you were dreading: poor.
 
 - **One key a move:** every card that can move wears a letter; press it. When only one move is left, the game plays it for you
 - **Kings close a row,** so the order you fill the gaps in decides the deal

@@ -4,10 +4,12 @@ Shaedra was caught by the Dayoriah Clan while trying to win back a stolen magic 
 
 Every guard, dog and mage has a cone of view, and you can see exactly where it falls. Lamps throw pools of light you will want to skirt; your footsteps make noise; doors close behind you and block sight. Duck into dense foliage, slip under tables, crouch in barrels, squeeze through holes in the walls. When someone does spot you, jump off a wall to spring clear, or step into their blind corner, because monsters never look behind them diagonally.
 
+Reach the eighth floor and open the cell, and Shaedra is waiting: "Oh, it's you, Syu! Let's flee with Marevor's magara!" A monolith portal flickers open, and the mage Marevor Helith appears beside it: "And what about the mission? Take that magara!" "Pff, don't be reckless!" says Shaedra, and the two of them are gone. Now it is up to you: step through the portal and go home, or climb down three more floors for the stolen Gem Portal Artifact. Find it, and Marevor is back: "Great! Let's escape and find some bones to celebrate!" "Sorry, but I prefer bananas!"
+
 - **Magaras**: magical tools with a few precious charges each, from levitation, digging and teleportation to fog, shadows, disguise and swapping places
-- **Magical stones** set into the floors: teleport stones, night stones, tree stones, seal stones and more, to shake off a pursuer or reveal the map
+- **Magical stones** set into the floors: teleport stones, night stones, tree stones, barrel stones and more, each one a way to shake off a pursuer that also gives away part of the floor: the barrels, the trees and bananas, the next magara
 - **Underground creatures** with their own habits: blinking frogs, haze cats, satowalga plants, tree mushrooms, vampires, earth dragons
-- **Lore** scattered through the tunnels: diaries, ballads and poems written for the game
+- **Lore** scattered through the tunnels: diaries, ballads and poems written for the game, like the poem signed Wergal: "If flowers are gone, / I'll seed them again, / If darkness has won / I'll fight it again."
 - **Coffee-break length**: a whole run is short, every dungeon is new, and each game is saved as a replay you can watch back
 
 ## Controls
@@ -31,7 +33,7 @@ Every guard, dog and mage has a cone of view, and you can see exactly where it f
 
 ## History
 
-anaseto (Yon) began Harmonist in 2019, growing it out of the code of Boohu, his earlier roguelike set in the same world. The diaries, ballads and poems in its tunnels were written by kaoseto, author of the Ciclo de Shaedra novels, where Syu and Shaedra come from. After seven years of play and polish it reached version 1.0 in 2026.
+anaseto (Yon) began Harmonist in 2019, growing it out of the code of Boohu, his first roguelike, set in the same Underground; the two still share their dense foliage, their doors and their satowalga plants. Boohu was about fighting your way out, Harmonist about never fighting at all: the cones of view come from stealth tactics games like Commandos and Shadow Tactics, hiding inside barrels from Ghost of a Tale. The world is the one of El Ciclo de Shaedra, kaoseto's fantasy saga, and kaoseto wrote the diaries, ballads and poems in its tunnels, and new creatures for it too: milfids, nadres, mad nixes. Yon shared the game's progress on r/roguelikedev, and the ideas travelled: Oathbreaker, also here, credits Harmonist for its windows, and its drains come from Harmonist's barrel stones.
 
 ## Credits
 

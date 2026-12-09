@@ -2,8 +2,8 @@
 
 "Word is there's a train fixin' to roll through our humble little town. But
 this ain't no ordinary iron horse, no sir. This one's belly's stuffed to the
-brim with glitterin' gold." Why let all that glitter roll on by, when it
-could be jinglin' sweet in your own pockets?
+brim with glitterin' gold. Why let all that glitter roll on by, fat and
+happy, when it could be jinglin' sweet in our own pockets?"
 
 You are the brains of this outfit, and the brains do not ride. In the
 saloon you hire your gang from the townsfolk, and their names tell you what
@@ -55,14 +55,15 @@ days for the Seven Day Roguelike Challenge in March 2026, on his own display
 and entity libraries, rl-display and FACE. Its manual is refreshingly
 honest about it: "Strange, finished in a hurry, not user-friendly." What it
 is, is a roguelike turned on its head: you never move a single character,
-you only write the plan and watch it come true or fall apart. It came to the
-terminal the same year, the game's own script exactly as he wrote it.
+you only write the plan and watch it come true or fall apart.
 
 ## Credits
 
 - The Great Train Robbery: Ondřej Žára (Seven Day Roguelike Challenge
-  2026), design and code; MIT licence;
+  2026), design and code;
   [github.com/ondras/great-train-robbery](https://github.com/ondras/great-train-robbery)
 - Built with Ondřej Žára's rl-display and FACE
-- Terminal edition: Asciiverse, on rotty and QuickJS-ng (Fabrice Bellard,
-  Charlie Gordon and the QuickJS-ng authors, MIT)
+- Runs on QuickJS-ng: Fabrice Bellard, Charlie Gordon and the QuickJS-ng
+  authors
+- Asciiverse edition: Asciiverse
+- License: MIT

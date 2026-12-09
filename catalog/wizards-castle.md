@@ -1,4 +1,4 @@
-**ALL RIGHT, BOLD ONE. AS OF NOW, *NONE* HAS EVER EMERGED VICTORIOUSLY. BEWARE!!**
+**AS OF NOW, *NONE* HAS EVER EMERGED VICTORIOUSLY! BEWARE!!**
 
 Many cycles ago, in the Kingdom of N'Dic, the gnomic wizard Zot forged his great Orb of Power and vanished, leaving behind his vast subterranean castle: eight levels of rooms, every one dark until you walk into it, filled with esurient monsters, fabulous treasures and, somewhere, the incredible Orb of Zot. Many a bold youth has gone in after it. You are next.
 
@@ -28,13 +28,13 @@ Step into the wrong empty room and a curse is yours for good: **Lethargy**, **th
 
 ## History
 
-In 1975 Joseph R. Power, a freshman at Michigan State, went to Windycon in Chicago and found printing terminals running a fantasy game called HOBBIT. He got hold of its listing, rewrote it on a TRS-80 at a Radio Shack, and, a Dungeons & Dragons player wanting more than wander, kill and loot, started again from scratch. He typed the new game into the Exidy Sorcerer demo machine at New Dimensions in Computing, a store in East Lansing (the Kingdom of N'Dic is his nod to it), and squeezed it until it fit, hiding the castle in the Sorcerer's character memory. A deal with Kilobaud's software arm fell through, so he sent it to Recreational Computing, which printed Wizard's Castle in its July-August 1980 Fantasy Games issue: some 340 lines of BASIC for readers to type in by hand. It spread to the TRS-80, the Apple II, CP/M machines and far beyond, one of the very first role-playing games on home computers.
+In 1975 Joseph R. Power, a freshman at Michigan State, went to Windycon in Chicago and found printing terminals running a fantasy game called HOBBIT. He got hold of its listing, rewrote it on a TRS-80 at a Radio Shack, and, a Dungeons & Dragons player wanting more than wander, kill and loot, started again from scratch. He typed the new game into the Exidy Sorcerer demo machine at New Dimensions in Computing, a store in East Lansing (the Kingdom of N'Dic is his nod to it), and squeezed it until it fit, throwing out every comment and hiding the castle itself in the Sorcerer's user-definable character memory. A steady stream of people came into the store to play it, and at least two Sorcerers were sold, he remembered, "because kids who'd been playing it dragged their parents in!" A deal with Kilobaud's new software division fell through, so he sent it to Recreational Computing, which printed Wizard's Castle in its July-August 1980 issue: some 340 lines of BASIC for readers to type in by hand. Power and others carried it to machine after machine from there, one of the very first role-playing games on home computers.
 
-Brian "Beej Jorgensen" Hall, of Beej's Guide to Network Programming, has probably played it more than any other game. He wrote down its rules in a detailed spec, rebuilt it as a Rust library in 2018, and in 2019 gave it a full-screen face with the map always in view.
+Brian "Beej Jorgensen" Hall, of Beej's Guide to Network Programming, says he has "probably played it more times than any other game". He wrote down its rules in a detailed spec, rebuilt it as a Rust library in 2018 as a way to learn the language, and in 2019 gave it a full-screen face with the map always in view.
 
 ## Credits
 
 - Wizard's Castle: Joseph R. Power (1980)
 - Rust edition: Brian "Beej Jorgensen" Hall
-- Ratatui edition: Asciiverse
+- Asciiverse edition: Asciiverse
 - License: MIT

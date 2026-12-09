@@ -25,7 +25,7 @@ quiet pond, where the lily pads sink under you, a goldfish offers a wish
 that goes pop, and a princess keeps hopping away. She turns out to be a toad too. He kisses her, and nothing happens.
 He is still a toad. She is still a toad. It is perfect.
 
-- **Twenty-two crossings, twenty-two kisses**, from Mill Lane and Market
+- **Twenty-three crossings, twenty-three kisses**, from Mill Lane and Market
   Road to Moon Puddle, Crow Field and the Dragon's Doorstep, each ending in
   a short, silly scene
 - **Four boss roads**, several screens tall, the view rolling up as he
@@ -35,8 +35,9 @@ He is still a toad. She is still a toad. It is perfect.
   reach it
 - **Friends from all over Asciiverse** in the traffic: Westering's wagons,
   Panzer's toy tanks, Sleighride's sleighs, uXo's bombs, Hammurabi's rats,
-  a Lunar Descent lander in the night sky and the Saalis plane over the
-  village
+  Marble Recovery's marbles, the 1D-Pong ball, a Lunar Descent lander in
+  the night sky and Saalis's ship, the Tiira, flying over the
+  highway
 - **The endless road** when the story is done, harder with every crossing,
   with trains, rain, fog and flies to snack on
 - **Today's road**, a new one every day, the same for everyone who plays it
@@ -73,7 +74,9 @@ croak for every hop, never quite the same twice in a row.
 
 ## Credits
 
-Story by David Sandquist. Made by Asciiverse, MIT licence. Cameos from
-Westering, Panzer, Sleighride, Saalis, Lunar Descent, Marble Recovery, uXo,
-Hammurabi (BCG Games) and 1D-Pong, and the goldfish, after Ondřej Žára's
-Goldfish.
+- Story: David Sandquist
+- Game: Asciiverse
+- Cameos from Westering, Panzer, Sleighride, Saalis, Lunar Descent, Marble
+  Recovery, uXo, Hammurabi (BCG Games) and 1D-Pong, and the goldfish, after
+  Ondřej Žára's Goldfish
+- License: MIT

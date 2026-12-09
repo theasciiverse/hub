@@ -4,7 +4,7 @@ Three days ago the mining robots of the Cinder Reach stopped answering the guild
 
 Take your mining ship down through the tunnels, and remember that down is only a suggestion: you fly in six degrees of freedom, turning, rolling and sliding through shafts that go every way at once. Drones hunt you through dark rock, wasps come in swarms, brutes soak up everything short of a missile, and blasting charges fly straight at you and go off. Under it all waits the Foreman, the rig that ran the deep works and has stopped taking orders from anyone.
 
-Five levels from the upper workings to the deep works, through a gold seam, moss caves and a smelter where the floor is molten rock. Find the reactor that powers each one, destroy it, pick up the miners still trapped below, and get out before the whole place goes up.
+Five levels from the upper workings to the deep works, through a gold seam, moss caves and a smelter where the floor is molten rock. Find the reactor that powers each one, destroy it, fly into the miners still trapped below to take them aboard, and get out before the whole place goes up. In the last there is no reactor, only the Foreman, big, well armoured, and when it is hurt it cloaks and jumps to another part of the mine.
 
 It is drawn in your terminal, two pixels to a character in full colour (or sextants, or Braille), with your shields, energy and weapons on a status line of real text, and menus and briefings you can read at a glance.
 

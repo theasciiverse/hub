@@ -1,10 +1,10 @@
 **THE GROUND IS STILL SHAKING. SOMETHING CAME UP WITH IT.**
 
-Four runes hold the gate shut: the Rune of Blood, the Rune of Bone, the Rune of Mind and the Rune of Soul. Someone has scattered them across worlds that should never have been joined, and every one of those worlds has woken up.
+Four runes open the last gate: the Rune of Blood, the Rune of Bone, the Rune of Mind and the Rune of Soul. Each one waits at the end of its own world, worlds that should never have been joined, and every rune you carry out makes the gate hum louder. "Whatever waits behind it has noticed you."
 
-You start in a hall of gates and walk into the dark. Through one: a sunken base where Chosen soldiers patrol the catwalks and Cyberhunters hum behind blast doors. Through another: a feudal castle where Carcosan Knights wait in the courtyard and Moon Rats leap from the rafters. Further on are flooded caves where Spine Eels circle in black water, Greek ruins split open, a reactor running too hot, a forest made of steel and a citadel of copper with something roaming its halls. Deathless Cultists shamble out of the crypts, Biohell Warriors charge, the Hollow lumber out of the deep, and the Servants of Nyarlathotep send their fire after you around corners.
+You start in a hall of gates and walk into the dark. Through one, Rats Behind Bars: fifty-odd Chosen with guns and Grave Hounds that bowl you over. Through another, The Feudal Anomaly, where Carcosan Knights hold the halls and Messengers shoot from the air. Moon Rats leap at you on Dismal Shores, Spine Eels nibble in the flooded depths of Dirge of the Depths, Cyberhunters mow down anything that moves in the Rampant Reactor Rage, and Bog Faces swarm through the Will of the Machine. Further on are the Ghastly Greek Gorge, a Steel Forest and a Copper Citadel where eleven Hollows roam the halls. Deathless Cultists pelt you, Biohell Warriors charge, Barrel Fangs lob their grenades, and the Servants of Nyarlathotep send their seeking fire after you around corners. In the Raging Core Cthulhi hurls balls of lava at you, and behind the last gate waits Shoggoth.
 
-Five episodes and close to thirty levels, every one with its doors, lifts, buttons, traps and secrets. Eight weapons, from a shotgun to a lightning gun. Thirteen arenas besides.
+Five episodes and twenty-eight levels, every one with its doors, lifts, buttons, traps and secrets. Eight weapons, from the axe by way of the Spike Cannon to the Lightning Gun. Thirteen arenas besides.
 
 It is all drawn in your terminal, two pixels to a character in full colour, at whatever size your window is. Your health, armour and ammunition sit on a status line of real text, and the menus, messages and console are text too, so you can read them at a glance at 80 by 24.
 
@@ -12,13 +12,13 @@ It is all drawn in your terminal, two pixels to a character in full colour, at w
 
 ## Controls
 
-- **Arrow keys** or **W A S D**: walk and turn; **,** and **.** step sideways
+- **Arrow keys**: walk and turn; **W A S D**: walk and step sideways, as do **,** and **.**
 - **Ctrl**, **F** or **Enter**: fire; **Space**: jump, swim up
 - **Shift**: walk slowly (you always run)
 - **Page Up** and **Page Down**: look up and down; **End** or **V** looks ahead again
-- **1** to **8**: weapons; **Q**, **[** and **]**: next and previous
+- **1** to **8**: weapons; **Q** or **]**: the next, **[**: the one before
 - **Tab**: kills, secrets and time; **P**: pause
-- **F6** and **F9**: quick save and load; **Esc**: menu; **F10**: quit
+- **F6** and **F9**: quick save and load; **Esc**: menu; **F10** or **Ctrl+Q**: quit
 
 Your shots find what you face, so there is little need to aim up or down. It plays best in a terminal that reports key releases, such as Ghostty, kitty, WezTerm or foot.
 

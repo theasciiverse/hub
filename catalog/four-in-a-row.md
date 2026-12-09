@@ -33,7 +33,7 @@ It looks simple. It is not. Make three with both ends open and nothing can stop 
 
 ## History
 
-Dropping discs into an upright grid has been a family game since the 1970s, and a deeper one than it looks. In 1988 James Dow Allen and Victor Allis, working separately, each proved that on the classic board the player who goes first can always force a win, with perfect play, starting in the middle column. Nobody plays perfectly, and that is the whole fun. Asciiverse made this Four in a Row in 2026 for the terminal, with every clack, fanfare and groan built from square and triangle waves, the sound of the old home computers.
+Dropping discs into an upright grid has been a family game since the 1970s, and a deeper one than it looks. In 1988 James Dow Allen and Victor Allis, working separately, each proved that on the classic board the player who goes first can always force a win, with perfect play, starting in the middle column. Nobody plays perfectly, and that is the whole fun. Asciiverse made this Four in a Row in 2026 for the terminal, with every clack, fanfare and groan made as it plays from square and triangle waves and a pinch of noise, the sound of the old home computers.
 
 ## Credits
 

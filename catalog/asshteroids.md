@@ -8,7 +8,7 @@ This is Asteroids with company. The field wraps around on itself, far bigger tha
 - **Ships**: 1000, whoever is flying them
 - **Three lives**, three seconds of blinking safety after each, and your best score kept between games
 
-The computer pilots are named for asteroids, Vesta, Pallas, Juno, Hygiea, Eros, Ida, Gaspra and Psyche, and they fly by the same keys you do: they pick the rock most likely to hit them, lead their shots, back off from a rock too close, and now and then come looking for you. And the moment the game starts, the field is open to your local network: the start screen shows the line, and a friend at another computer flies in with nothing but `ssh -p 2222` and your address. Their ship appears next to yours, name and all, and press **C** to talk.
+The computer pilots are named for asteroids, Vesta, Pallas, Juno, Hygiea, Eros, Ida, Gaspra and Psyche, and they fly by the same keys you do: they pick the rock most likely to hit them, lead their shots, back off from a rock too close, and now and then come looking for you. And the moment the game starts, the field is open to your local network: the start screen shows the line, and a friend at another computer flies in with nothing but `ssh -p 2222` and your address. Their ship drops into the field with their name on it, a new dot on the map, and **C** opens the chat.
 
 **Clear the field. Then clear the board.**
 

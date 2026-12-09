@@ -4,9 +4,9 @@ Seven cards each, four colours, one pile. Match the colour, the number or the sy
 
 Ada, Bo and Cyd are already at the table, and they play dirty in exactly the right way: they hoard their skips and draw twos until somebody gets close, then let them fly. First to an empty hand wins, and everyone else is ranked by the cards they're still holding.
 
-- **Up to nine computer players,** who save their worst for whoever is about to go out
+- **Up to nine computer players,** who sit on their action cards until someone is two cards from going out
 - **The full deck:** numbers, skips, reverses, draw twos, wilds and wild draw fours
-- **Two to ten at the table,** four to start, and a new deal the moment a game ends
+- **Two to ten at the table,** four to start, and the next deal one keypress away
 
 **WHO'S DOWN TO ONE?**
 
@@ -26,8 +26,6 @@ Pieczasz began tty.cards in April 2026 with one bold idea: type `ssh tty.cards` 
 
 - tty.cards: Pieczasz
   ([github.com/Pieczasz/tty-cards](https://github.com/Pieczasz/tty-cards)),
-  2026, written in Go with Charm's Bubble Tea and Wish
-- Asciiverse edition: computer players for every game and a table on your
-  own machine, with no server or account; the computer players are written
-  to be offered back upstream
+  2026
+- Asciiverse edition: Asciiverse
 - License: MIT

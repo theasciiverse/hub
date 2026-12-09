@@ -9,7 +9,7 @@ new = false
 license = "MIT"
 repo = "theasciiverse/bcg-games"
 collection = "bcg-games"
-provenance = "A three-round Olympic boxing match, where each boxer has a best punch and a weak spot, was printed in David H. Ahl's 101 BASIC Computer Games (1973) and BASIC Computer Games (1978). Asciiverse rebuilt it from its rules in 2026."
+provenance = "Jesse Lynch of St. Paul, Minnesota wrote a three-round Olympic boxing match, where each boxer has a best punch and a weak spot, printed in David H. Ahl's 101 BASIC Computer Games (1973) and BASIC Computer Games (1978). Asciiverse rebuilt it from its rules in 2026."
 topics = ["sports", "boxing", "turn-based", "basic-computer-games", "classic"]
 genre = "sports"
 

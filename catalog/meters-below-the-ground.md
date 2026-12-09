@@ -16,10 +16,10 @@ Your answers are meters too. A quadgun that fires four ways at once. A railgun t
 
 ## History
 
-This is where it all started. In March 2018 Stephen Sherratt took on the 7DRL Challenge, a whole roguelike in seven days, and made Meters Below the Ground on prototty, the Rust library for drawing games in characters that later grew into his chargrid. It was the first of the seven-day games he went on to make almost every year after: slime99, Orbital Decay, Rain Forest, Boat Journey, Electric Organ and Road Closed. All seven are here.
+The 7DRL Challenge asks for a whole roguelike in seven days. Stephen Sherratt first answered it in 2017 with Apocalypse Post, a mail van running between survivor camps, and in March 2018 he came back with one idea: "A roguelike where all mechanics are expressed via progress meters." He built it on prototty, his Rust library for drawing games in characters, which later grew into chargrid. It is the oldest of his seven-day games gathered here, before slime99, Orbital Decay, Rain Forest, Boat Journey, Electric Organ and Road Closed.
 
 ## Credits
 
 - Meters Below the Ground: Stephen Sherratt (gridbugs)
-- Terminal edition: Asciiverse
+- Asciiverse edition: Asciiverse
 - License: MIT

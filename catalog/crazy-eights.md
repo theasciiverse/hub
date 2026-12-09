@@ -20,13 +20,11 @@ Ada, Bo and Cyd are already shuffling. They follow the suit they hold most of an
 
 ## History
 
-Pieczasz began tty.cards in April 2026 with one bold idea: type `ssh tty.cards` and you are sitting at a card table, with no download, no browser and no sign-up form, your SSH key your only ticket in. Over seven months and more than eight hundred commits it grew five games, lobbies, a turn clock and rated tables. Asciiverse dealt each of the five out as a title of its own and filled every table with computer players, so a game is on whenever you are.
+Pieczasz began tty.cards in April 2026 with one bold idea: type `ssh tty.cards` and you are sitting at a card table, with no download, no browser and no sign-up form, your SSH key your only ticket in. Crazy Eights was the game he started with: on his first day, 9 April, it already had a folder of its own, and while he built the room around it, the lobbies, the deck and the game engine, it waited. On 8 June the commit log reads "implemented suit picking for crazyeights", and within the hour the opponents' cards were showing on screen. The table kept being polished all summer: the discard pile reshuffles when the stock runs dry, a board with nothing left to draw no longer stalls, and on 2 August the suit picker was made wider and lost its pink.
+
 ## Credits
 
 - tty.cards: Pieczasz
-  ([github.com/Pieczasz/tty-cards](https://github.com/Pieczasz/tty-cards)),
-  2026, written in Go with Charm's Bubble Tea and Wish
-- Asciiverse edition: computer players for every game and a table on your
-  own machine, with no server or account; the computer players are written
-  to be offered back upstream
+  ([github.com/Pieczasz/tty-cards](https://github.com/Pieczasz/tty-cards))
+- Asciiverse edition: Asciiverse
 - License: MIT

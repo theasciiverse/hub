@@ -2,12 +2,12 @@
 
 Forget the little board where every game ends in a draw. This is a cube: four levels, each four by four, sixty-four cells in all. Place your X, the computer places its O, and the first to get four in a line wins.
 
-A line can run along a level, straight down through all four levels, diagonally across a level or down a slice, or from corner to corner right through the heart of the cube. Seventy-six lines, and you have to watch every one of them at once. The computer will. On hard it sets traps of its own: two lines of three in a single move, and you can only block one.
+A line can run along a level, straight down through all four levels, diagonally across a level or down a slice, or from corner to corner right through the heart of the cube. Seventy-six lines, and you have to watch every one of them at once. The computer will. Above easy it sets traps of its own: two lines of three in a single move, and the side panel reads "It has two lines of three. Block what you can!" You can only block one.
 
 So set your own. Build quietly on level two while it's busy on level four, then spring the double threat. When the winning line lights up across all four levels, you'll know you saw the cube in three dimensions.
 
-- **All four levels side by side,** with the winning line lit up across them
-- **Three strengths:** easy forgets to block now and then, hard plots forks against you
+- **All four levels on one screen,** two by two, with the winning line lit up across them and a running count of the threes each of you holds
+- **Three strengths:** easy forgets to block now and then and never lays a trap; fair and hard spring forks on you, and hard leaves almost nothing to chance
 - **Turns to start alternate,** since the first move is worth a lot
 - **Your record** of wins, losses and draws at every strength
 
@@ -15,8 +15,8 @@ So set your own. Build quietly on level two while it's busy on level four, then 
 
 - **← → ↑ ↓**: move on a level; **PgUp** and **PgDn** (or **[** and **]**): change level; **1** to **4**: jump to a level
 - **Enter**, **Space** or a click: place your X
-- **L**: the computer's strength for the next game; **N**: a new game; **Tab**: the rules
-- **M**: sound on or off; **Esc**: quit
+- **L**: the computer's strength for the next game; **N**: a new game
+- **Tab** or **?**: the rules; **M**: sound on or off; **Esc** or **q**: quit
 
 ## History
 
@@ -25,4 +25,4 @@ Parker Brothers sold four-by-four-by-four tic-tac-toe as a board game called Qub
 ## Credits
 
 - After *Qubic*, author unknown (a General Electric time-sharing system, 1968), in David H. Ahl's *101 BASIC Computer Games* (1973) and *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

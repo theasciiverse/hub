@@ -24,4 +24,4 @@ In March 1962 Martin Gardner showed the readers of *Scientific American* how to 
 ## Credits
 
 - After Martin Gardner's Hexapawn (*Scientific American*, March 1962) and the program by R. A. Kaapke, Jeff Dalton and Steve North in David H. Ahl's *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

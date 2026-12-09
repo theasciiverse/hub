@@ -2,12 +2,12 @@ schema_version = 1
 id = "pedigree"
 kind = "game"
 title = "Pedigree"
-description = "A six-degrees-of-freedom mine shooter in your terminal: fly a mining ship down tunnels that go every way at once, where the robots have stopped taking orders and started shooting."
+description = "Your grandmother flew the first survey of the Cinder Reach. Now its mining robots have started shooting, and the guild called you first: fly down through tunnels that go every way at once."
 year = 2026
 new = true
 license = "GPL-3.0-or-later AND LicenseRef-Free-Noncommercial"
 repo = "theasciiverse/pedigree"
-provenance = "Pedigree runs on DXX-Rebirth, the engine the DXX-Rebirth team has kept flying since 2006, with a world of its own built for the terminal in 2026: the Cinder Reach, its robots, its miners and its levels."
+provenance = "Pedigree runs on DXX-Rebirth, the engine the DXX-Rebirth team has kept flying since 2005, with a world of its own built for the terminal in 2026: the Cinder Reach, its robots, its miners and its levels."
 topics = ["shooter", "6dof", "3d", "mines", "robots", "music"]
 genre = "action"
 

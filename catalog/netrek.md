@@ -43,16 +43,22 @@ Netrek alive for decades.
 
 ## History
 
-In 1986 Chris Guthrie and Ed James wrote Xtrek, a space battle game. In
-1988 Kevin Smith and Scott Silvey made it Netrek, "a
-distributed TCP/IP based xtrek with tons of features", with a server of
-its own that players reached over the network. It grew leagues, with
-strategies still being invented after years of league play, and players
-who have flown it for nearly as long as it has existed.
+In 1986 Chris Guthrie began carrying trek83, a Berkeley student game,
+over to the X Window System, and with Ed James at the Experimental
+Computing Facility it became Xtrek. In the spring of 1988 Scott Silvey
+and Kevin Smith gave it a client and server of its own, and with
+Terence Chang it grew into Netrek, "a distributed TCP/IP based xtrek
+with tons of features", as their README put it: the first team game of
+the Internet. It was probably the first game to speak both TCP and UDP, and it
+pioneered the metaserver, the server list players still open today.
 
-James Cameron keeps both the COW client and the Vanilla server today,
-and new releases still come out. Here they are in the terminal, every
-window of the game drawn in characters, with robots ready to play.
+In the spring of 1991 UC Berkeley played Carnegie Mellon, the first game
+between schools, and in January 1992 the International Netrek League
+began. After more than six years of league play, strategies were still being
+invented. James Cameron keeps both the COW client and the Vanilla
+server today, and new releases still come out. Here they are in the
+terminal, every window of the game drawn in characters, with robots
+ready to play.
 
 ## Credits
 

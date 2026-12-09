@@ -19,9 +19,9 @@ The other coach is reading you too. He kicks the field goal inside your 38, goes
 
 ## History
 
-In 1965 Dartmouth beat Princeton in an upset, and on the Sunday after, John G. Kemeny, one of the two men who created BASIC, sat down and wrote a football game: *FTBALL*, where you call numbered plays and the bounce of the ball decides the rest. David H. Ahl printed it in *BASIC Computer Games* (1978), beside other football games. This one is built fresh from the idea: you call the plays, and the computer calls its own.
+In 1965 Dartmouth beat a heavily favoured Princeton, and on the Sunday after, a football game appeared on Dartmouth's time-sharing system: *FTBALL*, where you call numbered plays and chance decides the rest. John G. Kemeny, one of the two men who created BASIC, never quite took credit for it, but he remembered that it "was written on Sunday after a certain Dartmouth-Princeton game in 1965 when Dartmouth won the Lambert trophy. It's sort of a commemorative program". David H. Ahl printed it under Kemeny's name in *BASIC Computer Games* (1978), beside a second football game for two players, with a note that some people would rather play computerized football than watch a game on television. This Football keeps the idea: you call the plays, and the computer calls its own.
 
 ## Credits
 
 - After the football games of David H. Ahl's *BASIC Computer Games* (1978), among them John G. Kemeny's *FTBALL* (Dartmouth, 1965)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

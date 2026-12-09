@@ -14,7 +14,7 @@ Ada, Bo and Cyd make it hard. They pass you their most dangerous cards, duck und
 
 ## Controls
 
-- **Left** / **Right**: choose a card
+- **Left** / **Right** (or **h** / **l**): choose a card
 - **Space**: mark a card to pass; **Enter**: pass the three marked
 - **Enter**: play a card
 - **Enter**: deal the next hand, when it's yours to deal
@@ -23,14 +23,12 @@ Ada, Bo and Cyd make it hard. They pass you their most dangerous cards, duck und
 
 ## History
 
-Pieczasz began tty.cards in April 2026 with one bold idea: type `ssh tty.cards` and you are sitting at a card table, with no download, no browser and no sign-up form, your SSH key your only ticket in. Over seven months and more than eight hundred commits it grew five games, lobbies, a turn clock and rated tables. Asciiverse dealt each of the five out as a title of its own and filled every table with computer players, so a game is on whenever you are. Hearts always seats four: you and three rivals.
+Pieczasz began tty.cards in April 2026: type `ssh tty.cards` and you sit down at a card table, your SSH key your only ticket in. Hearts joined the room on 8 August, in the same pull request as Uno and Gin Rummy, and for six weeks it had a quiet flaw: the space bar never reached the table, so nobody could mark their three cards by hand, and the 45-second clock passed them for you. His fix on 19 September says so in a comment: the engine's auto-pass "was the only way out of it." Four days later he made a player who runs out of time give up their most dangerous cards instead of their lowest, and that same pass is the one Ada, Bo and Cyd make when they send theirs to you.
 
 ## Credits
 
 - tty.cards: Pieczasz
   ([github.com/Pieczasz/tty-cards](https://github.com/Pieczasz/tty-cards)),
-  2026, written in Go with Charm's Bubble Tea and Wish
-- Asciiverse edition: computer players for every game and a table on your
-  own machine, with no server or account; the computer players are written
-  to be offered back upstream
+  2026
+- Asciiverse edition: Asciiverse
 - License: MIT

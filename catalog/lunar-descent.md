@@ -2,7 +2,7 @@
 
 Your landing craft is falling toward the Moon, and between you and the dust there is one engine, one throttle and 16,500 pounds of fuel. Burn anything from nothing to 200 pounds a second. Below 8 the engine won't even light.
 
-Brake too early and the tanks run dry miles above the ground, and you fall the rest of the way. Brake too late and you dig a fresh crater. Somewhere in between is the landing every pilot is after: *A perfect landing! The crew steps out onto the dust.*
+Brake too early and the tanks run dry miles above the ground, and you fall the rest of the way. Brake too late and you dig a fresh crater. Somewhere in between is the landing every pilot is after: *A perfect landing at 0.90 mph! The crew steps out onto the dust.*
 
 High up, time races. As the ground comes up it slows, until the last half mile plays out second by second, with the flame under you and your finger on the burn.
 
@@ -26,4 +26,4 @@ In the summer of 1969 the world watched Apollo 11 land on the Moon. That autumn 
 ## Credits
 
 - After Jim Storer's *Lunar* (Lexington High School, 1969) and David H. Ahl's versions in *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

@@ -2,14 +2,14 @@ schema_version = 1
 id = "king"
 kind = "game"
 title = "King"
-description = "Govern the island of Pellora for eight years while foreign factories bid for your land: feed the people, plant the fields, keep the air clean, and face the voters at the end."
+description = "Foreign factories want your island's land and pay well; your people want to eat and breathe. Eight years as premier of Pellora, then the voters decide: cheering crowds, or out of office."
 year = 1970
 old = true
 new = false
 license = "MIT"
 repo = "theasciiverse/bcg-games"
 collection = "bcg-games"
-provenance = "James A. Storer, who also wrote the lunar landing game, turned Hamurabi toward pollution as the Pollution Game around 1970, as a student at Lexington High School, Massachusetts; David H. Ahl printed it as King in 101 BASIC Computer Games. Asciiverse rebuilt it from its rules in 2026."
+provenance = "James A. Storer, who also wrote the lunar landing game, turned Hamurabi toward pollution as the Pollution Game around 1970, as a student at Lexington High School, Massachusetts; it went out through DECUS, and David H. Ahl printed it as King in 101 BASIC Computer Games (1973). Asciiverse rebuilt it from its rules in 2026."
 topics = ["strategy", "government", "economy", "environment", "turn-based", "basic-computer-games", "classic"]
 genre = "strategy"
 

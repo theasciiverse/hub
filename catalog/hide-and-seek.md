@@ -21,9 +21,9 @@ Stuck? Press **H** and every spot that still fits the clues is shaded in. Watch 
 
 ## History
 
-In 1973 the People's Computer Company in Menlo Park, California, printed games in its newspaper for anyone with a terminal. *Mugwump* came from a hide-and-seek program by Bud Valenti's students at Project SOLO in Pittsburgh; *Hurkle*, credited to Bob Albrecht, took its creature's name from Theodore Sturgeon's story "The Hurkle Is a Happy Beast". A year later Dana Noftle sank *Depth Charge* into the very first issue of *Creative Computing*. David H. Ahl gathered all three into *BASIC Computer Games* (1978), and here they are together, one hunt after another.
+In 1973 the People's Computer Company in Menlo Park, California, printed games in its newspaper for anyone with a terminal. *Mugwump* came from a hide-and-seek program by Bud Valenti's students at Project SOLO in Pittsburgh, and the PCC newspaper ran it that spring; *Hurkle*, credited to Bob Albrecht, took its creature's name from Theodore Sturgeon's story "The Hurkle Is a Happy Beast". Grid hunts like these were everywhere, so many that Gregory Yob, tired of grids, wrote *Hunt the Wumpus* on a dodecahedron instead. In 1974 Dana Noftle, eighteen and at Acton High School in Massachusetts, sent the destroyer USS Digital after a submarine in *Depth Charge*, in the very first issue of *Creative Computing*. David H. Ahl gathered all three into *BASIC Computer Games* (1978), and here they are together, one hunt after another.
 
 ## Credits
 
 - After *Hurkle* and *Mugwump* from the People's Computer Company (Bob Albrecht, 1973), Mugwump after Project SOLO's *Hide and Seek*, and *Depth Charge* by Dana Noftle (*Creative Computing*, 1974), in David H. Ahl's *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

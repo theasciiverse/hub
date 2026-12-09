@@ -49,15 +49,17 @@ Ondřej Žára, the author of rot.js, made Warden's Duty in seven days for the
 Seven Day Roguelike Challenge in March 2015, and turned the genre inside
 out: no corridors, no exploring, just one cell after another and the
 arithmetic of survival, every creature drawn as a single glyph blown up
-large. One of the letters' rumours says it plainly: "He created this game
-in seven days." It now plays in the terminal, its scripts exactly as he
-wrote them.
+large. The letters' rumours keep him company: one says it plainly, "He
+created this game in seven days", and another nods to the game he made the
+year before, "captured goldfish may give you a wish".
 
 ## Credits
 
 - Warden's Duty: Ondřej Žára (Seven Day Roguelike Challenge 2015),
-  design, code and art; ISC licence;
+  design, code and art;
   [github.com/ondras/wardens-duty](https://github.com/ondras/wardens-duty)
 - Built with rot.js, Ondřej Žára's ROguelike Toolkit (BSD-3-Clause)
-- Terminal edition: Asciiverse, on rotty and QuickJS-ng (Fabrice Bellard,
-  Charlie Gordon and the QuickJS-ng authors, MIT)
+- Asciiverse edition: Asciiverse
+- QuickJS-ng: Fabrice Bellard, Charlie Gordon and the QuickJS-ng authors
+  (MIT)
+- License: ISC

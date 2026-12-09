@@ -1,10 +1,10 @@
-**THE YEAR IS 1850. YOU HAVE A SMALL JUNK, $1500 AND 200 DAYS.**
+**THE FAR EAST, THE 1850s. YOU HAVE A SMALL JUNK, $1500 AND 200 DAYS.**
 
 Hong Kong harbour, the first morning of the voyage. Shanghai grows its own tea and sells it cheap. Nagasaki, where the kilns are, sells porcelain below anyone else, and Manila its spices. Between them lie storms and typhoons, reefs, uncharted islands with buried chests, and pirates who want your hold. Buy where it is cheap, sell where it is dear, and when day 200 comes, retire a Captain, or an Admiral.
 
 Sea Trader is a trading voyage played one passage at a time. Every port has its own market, every fourteen days the prices move, and every thirty the season turns: tea climbs in winter, porcelain in summer, spices fall when the cold comes. Your crew brings you merchant tips in each market, and the better your name on the waterfront, the better the tips.
 
-- **Five ports**: Hong Kong and Singapore, the busy trading hubs; Shanghai, the big market; Nagasaki; and little Manila, where prices run high and wild
+- **Five ports**: Hong Kong and Singapore, the busy trading hubs; Shanghai, the big market; Nagasaki; and little Manila, where prices run high
 - **The passage**: every voyage between ports takes days, and the sea decides what happens on the way. Push through a winter storm and win your crew's respect, or shelter and pay for it; follow a veteran sailor's secret route; host a banquet for a foreign trade delegation and watch tea and porcelain soar
 - **Pirates**: attack, flee or bribe them. Win, and there may be treasure in their hold; lose, and they take part of yours
 - **The shipyard**: your junk sails at 8 knots with room for 120 picul. Buy speed up to 20 knots, a stouter hull, a hold for 650 picul, and guard ships that take the blows for you, for a daily upkeep
@@ -18,7 +18,6 @@ Sea Trader is a trading voyage played one passage at a time. Every port has its 
 - **Esc**: back; on the main menu it asks whether to quit
 - **PgUp** and **PgDn**, or the mouse wheel: scroll a long screen
 - On the start screen: **H** how to play, **M** classic or extended voyage, **A** text animations on or off
-
 
 ## History
 

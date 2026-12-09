@@ -24,4 +24,4 @@ Arthur Luehrmann wrote *Animal* at Dartmouth College, the home of BASIC, as a sm
 ## Credits
 
 - After *Animal* by Arthur Luehrmann (Dartmouth College), shortened by Nathan Teichholtz (DEC) and Steve North (Creative Computing), in David H. Ahl's *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

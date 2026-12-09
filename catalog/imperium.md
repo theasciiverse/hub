@@ -51,14 +51,16 @@ Type commands at the `Command:` prompt. A few to start with:
 
 ## History
 
-In 1990 David Wright set out to build the game Amiga Empire players had
-been asking for. Chris Gray's Empire had shown how good a shared galaxy
-could be; Imperium was Wright's answer to as many of its players' wishes
-as he could fit in. In 1994 he put version 3.4.21 on the Linux archives
-"as-is" and asked for someone to carry it on. Marisa Giancarla did, and
-has looked after it ever since: the code went on GitHub in 2014, and she
-still runs the public game at EmpireDirectory.net, where the galaxy is
-still turning.
+David Wright began Imperium around 1990 for the players of Chris Gray's
+Amiga Empire; its own documentation says it "was designed to try and fill
+as many of the requests for new features in Amiga Empire as possible." By
+1994 it was version 3.4.21, and he put it on the Linux archives with a
+note: "I have been working on this for like 4+ years, on and off. Recently
+it has been more 'off' than 'on', and rather than let Imperium die a slow
+death I thought I would just release it 'as-is'. Let me know if you want
+to 'officially' maintain it." Marisa Giancarla took it up: the code went
+on GitHub in 2014, she still looks after it, and she runs the public game
+at EmpireDirectory.net, where the galaxy is still turning.
 
 ## Credits
 

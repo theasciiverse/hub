@@ -13,37 +13,41 @@ so to hit another ship ye have to bring her broadside round. Some islands
 have a weaponsmith for cannonballs, some fix yer deck, and some have the
 coconut ye be after, always shown as yer target.
 
-Ye are not alone out there. Merchants ply between the islands, and
-corsairs come lookin' for a fight. Sink one and ye salvage its gold from
-the wreck. Collect yer coconuts, earn the middle-sized ship with more
-firepower, and then the biggest boat that ever sailed these seas, and loot
-as much gold as ye can before the fourth coconut ends yer career. Or hear
-the words no pirate wants to hear: "Scurvy! Yer ship been sent to Davy Jones' locker!"
+Ye are not alone out there. Merchants ply from island to island, and
+corsairs pick fights with anything that floats. Put a ball into a merchant
+and like as not she turns and fights back. Sink a ship and ye salvage gold
+from the wreck, or cannonballs if she still had some aboard. Collect yer
+coconuts, earn the middle-sized ship with more firepower, and then "the
+biggest boat that there sailed these seas", and loot as much gold as ye can
+before the fourth coconut ends yer career. Or hear the words no pirate
+wants to hear: "Scurvy! Yer ship been sent to Davy Jones' locker!"
 
-- **Three seas and three ships**, each bigger and better armed than the last
-- **Broadsides**: every cannon is numbered, and ye fire them one by one
-- **Islands with names** worthy of a pirate chart, from Lonely Shores to
-  Sandy Hideout
-- **Corsairs and merchants** with minds of their own, and gold in their
-  holds
-- **A tutorial** for landlubbers, and a nontrivial amount of piratey talk
+The log talks like a pirate the whole way. "Ya 'earr a cannon shootin' in the
+distance." "Ye collect a tasty coconut." "Shiver me timbers! There be no
+space for turnin' that way." And the islands on the chart read Captain's Tears,
+Rock of Despair, Sunken Graves and, once in a while, Monkey's Lutefisk.
 
 ## Controls
 
 - **Arrows**, **A W D** or **H K L**: turn the ship and sail
 - **Space**, **Enter** or **.**: wait a turn
-- The other keys are shown in the game as you need them
+- **1**, **2**, **3** ...: fire that cannon; each one shows on yer ship as
+  its number
 - **+** and **-**: zoom the sea in and out
 - **Ctrl+Q** or **Ctrl+C**: quit
 
 ## History
 
-Ondřej Žára, the author of rot.js, made Rogue Sea in seven days for the
-Seven Day Roguelike Challenge in March 2021, "created in a hurry during a
-pandemic lockdown", as the title page says, a few experimental ideas stitched
-together with late-night coding and gruesome amounts of coffee: square
-bitmap tiles, a zoomable sea, and ships several tiles long. It now
-sails in the terminal, the game's own script exactly as he wrote it.
+Ondřej Žára, the author of rot.js, made Rogue Sea for the Seven Day
+Roguelike Challenge in March 2021. The title page tells it straight: "a
+7-day roguelike game, created in a hurry during a pandemic lockdown. Just a
+few experimental ideas (square bitmaps, spatial audio) stitched together
+with late-night coding and gruesome coffee amounts." The pirate talk had
+help: the credits thank "all the lovely folks in #rgrd-ot@freenode", the
+roguelike developers' off-topic channel, for the language. Near the end
+of the week his commits read "balancing", "balancing", then "vimkeys,
+balancing", so that ye can steer with H, K and L "if ye be that kind of
+pirate".
 
 ## Credits
 
@@ -51,6 +55,7 @@ sails in the terminal, the game's own script exactly as he wrote it.
   code and art; [github.com/ondras/rogue-sea](https://github.com/ondras/rogue-sea)
 - Built with fastiles, Ondřej Žára's tile renderer; raster fonts from
   REXPaint (gumix, Josh Ge)
-- Terminal edition: Asciiverse, on rotty and QuickJS-ng (Fabrice Bellard,
-  Charlie Gordon and the QuickJS-ng authors, MIT)
+- Pirate talk: with thanks to the folks in #rgrd-ot
+- Asciiverse edition: Asciiverse, on QuickJS-ng (Fabrice Bellard, Charlie
+  Gordon and the QuickJS-ng authors)
 - In Asciiverse by the author's permission

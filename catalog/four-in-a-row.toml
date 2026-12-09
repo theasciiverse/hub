@@ -7,7 +7,7 @@ year = 2026
 new = true
 license = "MIT"
 repo = "theasciiverse/four-in-a-row"
-provenance = "Asciiverse made Four in a Row in Rust in 2026, after the vertical disc-dropping game families have played since the 1970s, with every sound built from square and triangle waves."
+provenance = "Asciiverse made Four in a Row in 2026, after the upright disc-dropping game families have played since the 1970s."
 topics = ["board", "four-in-a-row", "vs-computer", "two-players", "family", "classic", "gamepad"]
 genre = "board"
 

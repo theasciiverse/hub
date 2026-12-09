@@ -1,8 +1,8 @@
 **THE WHOLE GAME FITS ON ONE SCREEN.**
 
-Not the playing field: the program. Conor Taylor squeezed an entire falling-blocks game into 80 columns by 23 lines of C++, and shaped those lines into the game's own name. What comes out when you run it is a clean, quick, honest little game.
+Not the playing field: the program. Conor Taylor squeezed an entire falling-blocks game into 80 columns by 23 lines of C++, with TETRIS in big block letters across the top five. What comes out when you run it is a clean, quick, honest little game.
 
-Seven shapes drop into a well ten wide and twenty deep, one after another, in seven colours. Turn them, slide them, and slam them down. Fill a row from wall to wall and it vanishes, and the stack above drops into its place. There is no next-piece box, no hold, no levels to hide behind: just the shape in front of you, the gaps below it, and a steady beat that never lets up. Let the stack touch the top and it's over.
+Seven shapes drop into a well ten wide and twenty deep, one after another, in seven colours, and each one turns up wherever it likes: any column, already turned any way. Turn it, slide it, and slam it down. Fill a row from wall to wall and it vanishes, and the stack above drops into its place. There is no next-piece box, no hold, no levels to hide behind: just the shape in front of you, the gaps below it, and a steady beat that never lets up. Let the stack touch the top and it's over.
 
 - **Pure and fast:** one drop key sends the piece straight to the floor, so every placement is a decision
 - **Seven shapes in seven colours,** each one turned and slotted by hand
@@ -22,7 +22,7 @@ Seven shapes drop into a well ten wide and twenty deep, one after another, in se
 
 ## History
 
-Conor Taylor wrote tinytetris in 2019: a complete falling-blocks game in C++ and curses, minified until it fit in a single 80x23 terminal screen, with its lines arranged to spell out its own name. Beside it he put a commented copy of the same program, so anyone could see how it ticks. Programmers loved it, and it has gathered thousands of stars since.
+Conor Taylor put tinytetris on GitHub at the end of March 2019 with a one-line description, "80x23 terminal tetris!": a complete falling-blocks game in C++ and curses, minified until it fit in a single 80x23 terminal screen, his name signed in a comment at the very end of the last line. Beside it he put a commented copy of the same program, "almost identical", he wrote, "but it's still tricky to read in certain parts". Programmers loved it: within days strangers were sending him a Makefile and a fix to a comment, and it has gathered more than three thousand stars since.
 
 ## Credits
 

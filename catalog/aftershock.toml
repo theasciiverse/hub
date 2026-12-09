@@ -3,7 +3,7 @@ id = "aftershock"
 kind = "game"
 title = "Aftershock"
 featured = 1             # place in the website's carousel, 1 first
-description = "A first-person shooter in your terminal: the 1996 shooter's engine and a whole free world of cultists, knights and things from beyond, in full colour, with a status line you can read at a glance."
+description = "Four runes, and a gate that hums louder with every one you carry out: fight Carcosan Knights, Moon Rats and the Servants of Nyarlathotep through five episodes of worlds never meant to be joined."
 year = 2026
 new = true
 # GPL-3.0-or-later with chafa linked in, as the release builds are; the

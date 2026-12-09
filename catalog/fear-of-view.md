@@ -4,7 +4,7 @@ Fear of View is played on a tiny board, five cells by five, walled in by box lin
 
 That is the whole fight. You have no sword. You win by managing what you see: keep a threat in view to know where it stands, look away to let the board forget it, and turn a blocked room into an open one by glancing elsewhere at the right moment. A wall you see is a wall you can trust; a wall you do not is a guess.
 
-Each level hides a way out on its border, held shut by a seal. Find the exit and break the seal, and everything after gets harder, while the walls close in the longer a round goes on. Four kinds of monster hunt you, the calm one, the ghost, the clever one that keeps out of your sight, and the fast one, each with a stronger form. Gather treasure for score, gems that grant powers, and tools that bend vision your way:
+Each level hides a way out on its border, held shut by a seal. "You must break the seal, despite the consequences," says the hint, and it means it: break it and everything after gets harder, while the longer a round goes on, the more you feel the walls closing in. Four kinds of monster hunt you, each with a stronger form: the calm one, whose touch hurts least; the ghost, that walks through walls; the clever one, that plans its route and only ever steps where you can see it; and the fast one, that gets two moves to your one. Gather treasure for score, gems that grant powers, and tools that bend vision your way:
 
 - **A camera** you set down to keep one corner watched while you walk away
 - **An orb** that rolls off and sees for you, an **umbrella** and a **tent** that put up walls of your own, a **flash** that lights every cell at once, a **balloon**, a **cloak**, **spray paint**
@@ -33,7 +33,7 @@ A run is a handful of tense minutes. Seven lives, rounds of lettered levels, a h
 
 ## History
 
-Martin Bays, the maker of Intricacy, released Fear of View in August 2025 and reworked it a year later with four kinds of monster, each with a stronger form, a new model of vision and a fairer climb in difficulty. Players also reach it by ssh on his sshgames server.
+Martin Bays, the maker of the puzzle-design game Intricacy, released Fear of View in August 2025, a little game "about manipulating vision", and anyone can play it on his sshgames server with `ssh fov@sshgames.thegonz.net` and the password `fov`. Two days after the first release a fix came in for newer Haskell compilers ("Thanks Francesco Ariis") and for the WASD keys. A year later he reworked it: four monster types, each with an upgrade, walls you see independently of the cells, difficulty that rises when you break an exit's seal rather than when you leave, seven lives, an Undo that works even after death, and more box-drawing characters "for prettiness".
 
 ## Credits
 

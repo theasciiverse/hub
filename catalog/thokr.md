@@ -28,6 +28,16 @@ Then **n** for a fresh set, or **r** to take the same words again and beat yours
 - `--pace WPM`: race a ghost caret
 - `-d`: death mode
 
+## History
+
+Colby Thomas made the first commit on 9 March 2022, and the next day it
+already measured words per minute and accuracy and drew the graph. A week
+later came the standard deviation, the measure of how steady you are, and
+a ready-made tweet of your results. He named monkeytype, tui-rs and ttyper as
+the projects that inspired it. In 2026 he came back to it and gave it the
+ghost caret that races you, and Hindrix added death mode and timed tests
+that keep streaming words until the clock stops.
+
 ## Credits
 
 - thokr: [Colby Thomas](https://github.com/jrnxf/thokr) and contributors

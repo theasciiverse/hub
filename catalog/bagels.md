@@ -6,7 +6,7 @@ The computer is hiding three digits, no digit used twice. You guess, and it answ
 - **Pico:** a right digit in the wrong place
 - **Bagels:** not one of your digits is in it
 
-"Pico Fermi" and you are close. "Fermi Fermi Fermi" and you have cracked it. A flat "Bagels" is the best bad news in the game: three digits gone in one go. You have twenty guesses; play it like a codebreaker and eight is plenty. Can you do it in five?
+"Fermi Pico" and you are close. "Fermi Fermi Fermi" and you have cracked it. A flat "Bagels" is the best bad news in the game: three digits gone in one go. You have twenty guesses; play it like a codebreaker and eight is plenty. Can you do it in five?
 
 - **A digit pad** that greys out every digit a Bagels has ruled out
 - **The count of numbers still possible,** after every clue, so you can watch your logic squeeze the answer out
@@ -25,4 +25,4 @@ D. Resek and P. Rowe wrote *Bagels* at the Lawrence Hall of Science in Berkeley,
 ## Credits
 
 - After *Bagels* by D. Resek and P. Rowe (Lawrence Hall of Science) in David H. Ahl's *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room)
+- This game: Asciiverse

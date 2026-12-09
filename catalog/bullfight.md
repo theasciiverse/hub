@@ -24,4 +24,4 @@ David Sweet wrote the bullfight game at Dartmouth, and Walter J. Koetke's studen
 ## Credits
 
 - After *Bull* by David Sweet (Dartmouth), put into BASIC by Walter J. Koetke's students at Lexington High School, in David H. Ahl's *101 BASIC Computer Games* (1973), and *Bullfight*, modified by Steve North, in *BASIC Computer Games* (1978)
-- This game: Asciiverse, written from the rules (clean room), bloodless as in Portugal and California's Portuguese festivals
+- This game: Asciiverse, bloodless as in Portugal and California's Portuguese festivals

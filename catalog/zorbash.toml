@@ -7,7 +7,7 @@ year = 2018
 # GPL-3.0 code; art, music and sounds credited in the page and README
 license = "GPL-3.0-only"
 repo = "theasciiverse/zorbash"
-provenance = "Neil McGill (goblinhack) began Zorbash in 2018, a roguelike in C++ with a pixel-art face and an ascii one, and filled its depths with more than a hundred creatures, each with a warning attached."
+provenance = "Neil McGill (goblinhack) began Zorbash in 2018, a roguelike in C++ with a pixel-art face and an ascii one, and filled its depths with more than a hundred creatures, most of them with a warning attached."
 changes = "PATCHES.md"
 topics = ["roguelike", "dungeon", "fantasy", "turn-based", "robot", "seeds", "music", "mouse"]
 genre = "roguelike"

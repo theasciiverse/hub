@@ -9,7 +9,7 @@ year = 2014
 # asciiverse/permission/); rotty, the terminal runtime, is MIT
 license = "LicenseRef-Author-Permission"
 repo = "theasciiverse/goldfish"
-provenance = "Ondřej Žára, the author of rot.js, made Goldfish in seven days for the 2014 Seven Day Roguelike Challenge, drawn in characters from the first day, to make the world a better place one wish/fish at a time."
+provenance = "Ondřej Žára, the author of rot.js, made Goldfish in one week of March 2014 for the Seven Day Roguelike Challenge, \"making the world a better place, one wish/fish at a time\"."
 changes = "PATCHES.md"
 topics = ["roguelike", "7drl", "underwater", "quests", "humour", "rot.js", "javascript"]
 genre = "roguelike"
