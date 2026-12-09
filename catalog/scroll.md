@@ -15,7 +15,7 @@ The letters you swallow are also your magic. Swallow the right ones, type the sp
 
 And the scrolls are the real thing, three of them, back to back:
 
-- **Easy**: a tutorial in the voice of the scroll itself, running into the full GPL, the game's own licence, with Coleridge on the back
+- **Easy**: a tutorial that talks you through your first crawl, running into the full GPL, the game's own licence, with Coleridge on the back
 - **Medium**: Coleridge's Rime of the Ancient Mariner and Kubla Khan, the lines of Xanadu shuffled, with Beowulf behind them
 - **Hard**: Beowulf in John Lesslie Hall's translation, its lines cut loose into an endless saga, backed by the end of Joyce's Ulysses, Molly Bloom's great unpunctuated last sentence, which the scroll keeps spinning out, and on, and on, yes
 
@@ -41,7 +41,7 @@ To choose a scroll, crawl into the one you want on the first screen and press **
 
 ## History
 
-In March 2015 Joey Hess, best known for git-annex and years of work on Debian, set out to write his first roguelike in seven days for the 7DRL challenge. He began on a Saturday night with Haskell and ncurses, and blogged every evening: the scroll's level generation on day two, owing something to Nick Montfort and to Samuel Taylor Coleridge, movement at last on day three, a whole spell system on day five. On day six he put the game up on a telnet server for playtesters, fixed what they found overnight, and on the Friday evening added the victory dance and the level choice and declared the week a success with six hours to spare. No monsters were needed: "the scroll (and whoever is reading it) is the antagonist." One player wrote back that after ten minutes of it, reading on a Kindle, "you start thinking you're a worm looking for holes."
+In March 2015 Joey Hess, best known for git-annex and years of work on Debian, set out to write his first roguelike in seven days for the 7DRL challenge, teasing it as "a playable roguelike pun, set in a filesystem near you." He started just after midnight with Haskell and ncurses and blogged the week as he went: the scroll's level generation owing something to Nick Montfort and to Samuel Taylor Coleridge, a day whose strangest line of code was `import GPL`, a whole spell system by day five. That night he put the game up on a telnet server for playtesters and fixed what they found. On the last day the victory dance went in by lunch, the level choice after it, and he called the week a success with six hours to spare. No monsters were needed: "the scroll (and whoever is reading it) is the antagonist." One player wrote back that after ten minutes of it, reading on a Kindle, "you start thinking you're a worm looking for holes."
 
 ## Credits
 

@@ -18,8 +18,9 @@ name = "Asciiverse"
 url = "https://asciiverse.sh"
 
 # the places and help are compiled in; calm (calm.exe) sits at the top of
-# the archive. Places it saves go to the folder it was started in, or the
-# home folder when that is the install folder
+# the archive. Places it saves go to ~/.local/share/calm/places
+# (%APPDATA%\calm\places on Windows); images it saves go to the folder it
+# was started in, or the home folder when that is the install folder
 [exec]
 game = "calm"
 

@@ -6,16 +6,17 @@ the land is green and bright; at the edge of the light, dawn and dusk melt
 into each other, and beyond them lies the night side, dark but for the
 glow of its cities.
 
-Speed it up and a day goes by in a minute and a half. The line between
-night and day slides across the continents, Europe fades out, and Delhi,
-Shanghai and Tokyo light up one after another. Clouds drift over the
-oceans a little faster than the ground below them, the atmosphere glows
-gold on the day side and blue on the night side, and the Moon goes round
-beside the planet, showing tonight's real phase.
+Spin it faster, a thousand times, a million, and the whole planet wheels
+past you as it stands this very minute: the bright face where it is
+daytime, the thin band of dawn and dusk where people are waking up or
+heading home, then the night side rolling into view with its cities
+already burning, strung like embers along the coasts and rivers. Clouds drift over the oceans a little faster than the ground below
+them, the atmosphere glows gold on the day side and blue on the night
+side, and the Moon goes round beside the planet in tonight's real phase.
 
 Freeze time and drag the sun around by hand, jump to the point where it is
 directly overhead, or fly in close until only one coast fills the screen
-and the smaller towns come out.
+and the smaller towns switch on among the big cities.
 
 **It's later than you think somewhere.**
 
@@ -27,7 +28,8 @@ and the smaller towns come out.
 - **space**: stop or start the turning; **,** and **.** slow it or speed
   it up, up to a million times
 - **f**: freeze the Earth and Moon and move the sun yourself
-- **h**: back home; **s**: to the point under the sun
+- **h**: back home; **s**: to the point under the sun; **r**: everything
+  back as it was, staying where you are
 - **c**: clouds; **e**: the equator; **g**: the Greenwich meridian
 - **m**: half blocks, coloured ASCII or plain ASCII
 - **(** and **)**: make the sphere rounder if your font is tall or short
@@ -38,5 +40,5 @@ and the smaller towns come out.
 
 - globe: [DocAtPrompt](https://github.com/DocAtPrompt/globe)
 - Maps: NASA Blue Marble, Black Marble and cloud composites
-- Asciiverse edition: 24-bit colour, for Linux, macOS and Windows
+- Asciiverse edition: Asciiverse
 - License: MIT

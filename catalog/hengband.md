@@ -20,9 +20,9 @@ Hengband is a roguelike in the Angband line: turn-based, one life, every level m
 
 ## History
 
-Angband grew out of Moria at the start of the 1990s. In 1994 Topi Ylinen, bored with monsters he could beat, made Zangband: Angband set in Roger Zelazny's Amber, with a magic system inspired by Master of Magic and new terrors such as Death swords, Cyberdemons and Great wyrms of power. Robert Ruehlmann and the Zangband DevTeam carried it on, and Mitsuhiro Itakura translated it into Japanese.
+Angband grew out of Moria at the start of the 1990s. In 1994 Topi Ylinen, who found the standard monsters too easy, began the line that became Zangband: Angband set in Roger Zelazny's Amber, full of new terrors such as Death swords, Cyberdemons and Great wyrms of power, and later given a magic system inspired by Master of Magic and a wilderness to roam. Robert Ruehlmann and the Zangband DevTeam carried it on, Mitsuhiro Itakura translated it into Japanese, and players still call the Ancient and Foul Curse "the Curse of Topi Ylinen", after the man who first created it.
 
-From that Japanese Zangband, Mr.Hoge and many others made Hengband, first released in June 2000. They added riding, two-weapon fighting, a great wilderness and its dungeons, and class after class; an English edition followed in December 2001. Hengband became the root of a family of its own, from PosChengband to FrogComposband and FroxComposband. Today the Hengband development team develops it in the open, rewritten in modern C++, with new betas through the year.
+From that Japanese Zangband, Mr.Hoge and many others made Hengband in the spring of 2000, beginning with weapon skills, dual wielding and two-handed grips, and released it in June. Riding came almost at once, then dungeon after dungeon spread across the wilderness, with Hell at depth 666 and Heaven at 555, and class after class; an English edition followed in December 2001. Hengband became the root of a family of its own, from PosChengband to FrogComposband and FroxComposband. Today the Hengband development team develops it in the open, rewritten in modern C++, with new betas through the year.
 
 ## Credits
 

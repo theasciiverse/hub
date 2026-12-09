@@ -12,10 +12,10 @@ to arch across the top of the black hole and wrap beneath it, the way it
 did in *Interstellar*. Rise above the plane and the arch opens into rings;
 drop below it and the disk hangs over you like a ceiling of fire.
 
-None of it is painted on. Every pixel is a photon traced backwards from
-your eye, step by step through curved spacetime, until it falls in, hits
-the gas or escapes to the stars, which are lensed and smeared round the
-edge of the shadow too.
+None of it is painted on. For every pixel, photons are traced backwards
+from your eye, step by step through curved spacetime, every frame, until
+they fall in, hit the gas or escape to the stars, which are lensed and
+smeared round the edge of the shadow too.
 
 **Go closer. It doesn't mind.**
 
@@ -23,13 +23,12 @@ edge of the shadow too.
 
 - **arrows**: orbit round the hole, rise above the disk or sink below it
 - **+/-**: fly in closer or pull back
-- **space**: pause
+- **space**: stop or start the slow drift round the hole
 - **d**: stop or start the disk turning
-- **q** or **Esc**: quit
+- **q**, **Esc** or **Ctrl+C**: quit
 
 ## Credits
 
-- Horizon: [Corg-Labs](https://github.com/Corg-Labs/horizon)
-- Asciiverse edition: the SDL renderer turned into a terminal program,
-  with exact photon paths and a turning disk, for Linux, macOS and Windows
+- Horizon: Anurag Singh and 0xOval of [Corg-Labs](https://github.com/Corg-Labs/horizon)
+- Asciiverse edition: Asciiverse
 - License: MIT

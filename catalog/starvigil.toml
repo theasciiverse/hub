@@ -2,12 +2,12 @@ schema_version = 1
 id = "starvigil"
 kind = "game"
 title = "Starvigil"
-description = "A first-person space fight: the Shoal's fleets are closing on your starbases, so jump across the galactic chart and meet them from the cockpit, with shields, a tracking computer and damage to repair."
+description = "The Shoal is coming. Its fleets are closing on your last starbases, and there is one ship to stop them: yours. Jump across the galaxy, drop out of hyperspace on top of them and hold the line from the cockpit."
 year = 2026
 new = true
 license = "MIT"
 repo = "theasciiverse/starvigil"
-provenance = "Asciiverse made Starvigil in Rust in 2026, a cockpit space fight in the tradition of the starfield games of 1979, with its own enemy, ships and galaxy."
+provenance = "Asciiverse made Starvigil in Rust in 2026, a cockpit space fight in the tradition of the cockpit starfield games of around 1980, with its own enemy, ships and galaxy."
 topics = ["space", "shooter", "3d", "cockpit", "strategy", "braille", "gamepad"]
 genre = "shooter"
 

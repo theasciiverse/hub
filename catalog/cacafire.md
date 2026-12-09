@@ -3,7 +3,7 @@
 It starts as a few sparks along the bottom of the screen. Then the heat
 catches, and the flames climb: white at the root where it burns hottest,
 yellow through the body, orange and red as they reach, and up at the tips
-a dark smoke of dots and commas that flickers out into the night. No two
+dark blue embers of dots and commas that flicker out into the night. No two
 seconds of it are the same. Tongues of fire lick up, lean, fall back and
 leap again, the way a real fire never quite holds still.
 
@@ -28,5 +28,5 @@ sliver and it keeps burning.
 
 - aafire: Jan Hubicka, from [AAlib](https://aa-project.sourceforge.net/aalib/)
 - cacafire: [Sam Hocevar and the libcaca developers](https://github.com/cacalabs/libcaca)
-- Asciiverse edition: one program for Linux, macOS and Windows
+- Asciiverse edition: Asciiverse
 - License: LGPL-2.1-or-later

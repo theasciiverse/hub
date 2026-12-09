@@ -1,6 +1,6 @@
 **THE SHOAL IS COMING. YOU ARE ALL THAT STANDS BETWEEN IT AND THE STARBASES.**
 
-Four starbases hang in the dark: Halden, Ostra, Kerrow and Amsel. Out across the galactic chart, fleet after fleet of the Shoal is creeping toward them, a sector at a time, and there is one ship to stop them. Yours. Pick a fleet on the chart, punch into hyperspace while the stars stretch into lines, and drop out right on top of it with the shields up and the tracking computer hunting for a target.
+Four starbases hang in the dark: Halden, Ostra, Kerrow and Amsel (on Ace, Amsel is already gone). Out across the galactic chart, fleet after fleet of the Shoal is creeping toward them, a sector at a time, and there is one ship to stop them. Yours. Pick a fleet on the chart, punch into hyperspace while the stars stretch into lines, and drop out right on top of it with the shields up and the tracking computer hunting for a target.
 
 The Shoal flies three kinds of ship, and you will learn to know them by their shapes:
 
@@ -33,7 +33,7 @@ Clear every fleet and the Shoal is broken. Four levels, from Cadet to Ace, and a
 
 ## History
 
-Starvigil is a cockpit space fight in the tradition the home computers of 1979 made famous: a view out of the front window, a chart of sectors with enemy fleets closing on your bases, and a hyperdrive to get you there in time. Asciiverse built it in Rust in 2026 with its own enemy, the Shoal, its own ships and its own galaxy, and drew it all in characters: half-block 3D for the ships and Braille for the stars.
+Around 1980 the home computers learned to put you in a cockpit: a view out of the front window, stars streaming past, a chart of sectors with enemy fleets closing on your bases, and a hyperdrive to get you there before they did. Starvigil, made by Asciiverse in 2026, flies in that tradition with an enemy all its own. The Shoal is a swarm that grows as it feeds: a fleet that takes a starbase gains another Darter, and the radio crackles "Starbase Kerrow has fallen to the Shoal." Every ship is a small 3D model drawn in half blocks, and the stars are Braille dots, so the cockpit fits in any terminal.
 
 ## Credits
 

@@ -2,7 +2,7 @@ schema_version = 1
 id = "horizon"
 kind = "art"
 title = "Horizon"
-description = "A black hole hangs in the dark, its accretion disk burning white at the rim and fading to deep red. Light bends round it so the disk's far side rises over the shadow. Fly round it, dive close, drop beneath it: every pixel is a photon traced through curved spacetime as you watch."
+description = "Fly round a black hole. Its disk of burning gas wheels white-hot to deep red, and gravity bends the light from behind it up over the top, a halo of fire round a hole of pure black. Every pixel traced through curved spacetime, live."
 year = 2026
 new = true
 license = "MIT"
@@ -21,7 +21,7 @@ url = "https://github.com/Corg-Labs/horizon"
 git = "https://github.com/Corg-Labs/horizon"
 
 # orbits until q, Esc or Ctrl+C; arrows orbit and tilt, + and - zoom,
-# space pauses, d stops the disk turning
+# space stops the camera's drift round the hole, d stops the disk turning
 [exec]
 game = "horizon"
 args = []

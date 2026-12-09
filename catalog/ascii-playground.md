@@ -8,12 +8,13 @@ colour. Nothing else. From that one rule come living things.
 In a petri dish fifteen hundred slime-mould agents sniff out each other's
 trails, and in a few seconds a glistening net of `@` and `0` spreads across
 the glass; hold the button down and a magnifying glass swoops in. Letters
-swirl through deep pink, red and orange like paint stirred in a pot. Fat
-CGA digits zoom in and out of the screen, counting in waves. Rings of
+swirl through deep pink, red and orange like paint stirred in a pot. Chunky
+digits in the colours of the old CGA palette zoom in and out of the
+screen, counting in waves. Rings of
 donuts twist in orange and royal blue, a wall of little windows bobs and
 drifts spelling out Jenny Holzer's REPETITION IS THE BEST WAY TO LEARN,
 and a triangle of *e* and a square of *o* slide across each other and
-meet as *ö*, after Ernst Jandl's 1964 poem. Paul Haeberli's Dynadraw, a
+meet as *ö*, after the poet Ernst Jandl. Paul Haeberli's Dynadraw, a
 heavy pen on a spring, paints soft strokes wherever your mouse leads it,
 and when you let go of the mouse the cursor wanders off and keeps drawing
 by itself.
@@ -34,7 +35,7 @@ waves, oeö, Balls, Sin Sin, Dyna, Circle and Mod Xor.
 - **up/down**, **shift+left/right** or **h j k l**: move the cursor from
   the keyboard; **enter** or **x** presses it
 - **i**: the playground's info window, dragged by its title bar
-- **q** or **Esc**: quit
+- **q**, **Esc** or **Ctrl+C**: quit
 
 ## Options
 
@@ -51,14 +52,14 @@ give" and as a homage to the artists, poets and designers who use text as
 their medium. Anyone can write a program there and share it by permalink,
 and people did: Slime Dish is by zspotter, after Sage Jenson's physarum
 studies, Stacked sin waves by Raurir and oeö by nkint. In November 2026
-Gysin rebuilt the runner from the ground up, and this edition carries it,
-with the pieces, out of the browser and into the terminal.
+Gysin rebuilt the runner from the ground up and wrote that terminal
+renderers were planned. This edition is one: the runner and the pieces,
+out of the browser and into the terminal.
 
 ## Credits
 
 - ASCII Playground and play.core: [Andreas Gysin](https://play.ertdfgcvb.xyz)
   ([source](https://github.com/ertdfgcvb/play.core))
 - Slime Dish: zspotter; Stacked sin waves: Raurir; oeö: nkint
-- Asciiverse edition: the runner and the twelve pieces ported to the
-  terminal, one program for Linux, macOS and Windows
+- Asciiverse edition: Asciiverse
 - License: Apache-2.0

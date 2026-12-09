@@ -2,10 +2,11 @@
 
 That is what the little plane's banner says as it putters across the sky, and it is the whole plan. Flying saucers are pouring in over the village, and one small helicopter stands in their way: yours. Its rotor chops, its gun goes *piu-piu*, and every saucer you knock out of the sky might drop a heart, a box of ammo or a gun upgrade, until your helicopter is spraying five streams of fire at once. Get careless and a saucer slams into your nose.
 
-Bring down a hundred of them and the mothership rolls in. It hunts you up and down the sky, spits out fresh saucers and fires the moment it is level with you, while its health bar drains along the bottom of the screen. Beat it and the game has only started its story: the wreck is full of Martian dust, the invaders came from Mars, and a starship is waiting on the launch pad.
+Bring down a hundred of them and the mothership rolls in. It hunts you up and down the sky, spits out fresh saucers and fires the moment it is level with you, while its health bar drains along the bottom of the screen. Beat it and the great ship tips, falls, explodes and bounces along the ground, and the game has only started its story: the wreck is full of Martian dust, the invaders came from Mars, and a starship is waiting on the launch pad.
 
 - **A whole world scrolling past**: the sun, birds, three layers of clouds, houses, a church, trees and the grass rolling by below, every bit of it drawn by a bash script
-- **Days to remember**: the banner plane wishes you a happy new year on New Year's Eve, reminds you it is Groundhog Day on Groundhog Day, and on Halloween the saucers turn into pumpkins
+- **Days to remember**: the banner plane wishes you a happy new year on New Year's Eve, reminds you it is Groundhog Day on Groundhog Day, cheers "Sysadmins will save us all!" on Sysadmin Day and warns that all work and no play makes Jack a dull boy every Friday; on the first of December winter is coming, and on Halloween the saucers turn into pumpkins
+- **The seasons turn**: the trees and clouds change colour with the month you play in
 - **Paint your helicopter**: pick its colour and the sign on its side, a star, a heart, a skull, a flower and twenty-six more
 - **Bring a friend**: fly side by side against the invasion, or turn on each other in a duel while the banner plane drops crates of goodies between you
 

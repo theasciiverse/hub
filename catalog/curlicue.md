@@ -19,7 +19,7 @@ Play first to ten points a rival, or pick your own target, and win by two. Two t
 - **Gamepad**: d-pad, shoulder buttons or stick; **A** joins on the setup screen
 - **Space**: pause; **Esc**: menu; **?**: how to play
 
-In kitty, WezTerm, foot, Ghostty and any Windows terminal a line turns while you hold its key. Elsewhere you steer by taps: tap left and the line curls left until you tap right, which straightens it.
+In kitty, WezTerm, foot, Ghostty, recent Alacritty and iTerm2, and any Windows terminal, a line turns while you hold its key. Elsewhere you steer by taps: tap left and the line curls left until you tap right, which straightens it.
 
 ## Options
 
@@ -31,7 +31,7 @@ In kitty, WezTerm, foot, Ghostty and any Windows terminal a line turns while you
 
 ## History
 
-In 1995 two Czech programmers wrote a game for one keyboard and up to six friends, made for crowding round: two keys each, everyone elbow to elbow, while their lines curled across the screen until only one was left. Curlicue brings that crowd to the terminal, where a line of Braille dots curls as smoothly as a pen on paper. It is named for the loops you draw when you are trying very hard not to hit anything.
+In September 1993 Vladimír Chvátil of Brno put out a DOS game called Červi, Worms: lines crawling across the screen, one per player, until only one was left. Two more programmers from Brno, Filip Oščádal and Kamil Doležal, took the idea and added the one thing it was missing, the gaps: suddenly every trail had doors in it, and every chase could end with someone slipping through. Their version came out on the Amiga in 1993 and for DOS in 1995, free, for two to six players elbow to elbow at one keyboard, and it went on to fill LAN parties for years. Curlicue brings that crowd to the terminal, where a line of Braille dots curls as smoothly as a pen on paper. It is named for the loops you draw when you are trying very hard not to hit anything.
 
 ## Credits
 

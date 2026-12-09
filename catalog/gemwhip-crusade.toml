@@ -3,13 +3,13 @@ id = "gemwhip-crusade"
 kind = "game"
 title = "Gemwhip: The Final Crusade"
 description = "One last descent, for the most fantastic treasure of all: the Fountain of Youth, twenty-five chambers down, at the end of Scott Miller's Super Gemwhip Trilogy."
-year = 1990
+year = 1989
 old = true
 # every source file: GPL version 2 or (at your option) any later version
 license = "GPL-2.0-or-later"
 repo = "theasciiverse/gemwhip"
 collection = "gemwhip"
-provenance = "Scott Miller wrote this game in 1990 to close a second trilogy in his series for Apogee; Apogee released its Turbo Pascal source in 2009."
+provenance = "Scott Miller wrote this game in 1989 to close a second trilogy in his series for Apogee; Apogee released its Turbo Pascal source in 2009."
 changes = "PATCHES.md"
 topics = ["arcade", "adventure", "classic", "dos", "apogee", "shareware", "gamepad", "rust"]
 genre = "action"

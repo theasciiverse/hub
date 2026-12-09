@@ -18,7 +18,6 @@ Scott Miller finished it on Advanced with 120 gems to spare. On Novice, he says,
 - **Arrows**: move; **Home**, **PgUp**, **End**, **PgDn**: move diagonally (or **U I O J K N M ,**)
 - **W**: whip; **T**: teleport
 - **S**: save; **R**: restore; **P**: pause; **Q** or **Esc**: quit
-- **-**: no more messages about new objects; **+**: bring them back
 - Gamepad: stick or d-pad moves, **A** whips, **B** teleports, **Start** pauses
 
 ## Options
@@ -27,7 +26,9 @@ Scott Miller finished it on Advanced with 120 gems to spare. On Novice, he says,
 
 ## History
 
-Scott Miller wrote the first of these games in 1987, after long nights of Rogue, a game he could never finish because it leaned too much on luck. He wanted one with strategy and puzzles as well as action, and its first game won a national programming contest in 1988. That first trilogy was also the first thing Apogee sold the shareware way: play the first game free, order the rest by mail. It sold so well, and the letters asking for more kept coming in such numbers, that he built a second trilogy, "revamped and greatly improved", and then a seventh volume. Apogee went on to Commander Keen, Duke Nukem and Wolfenstein 3D, and in 2009 released the games' source code under the GPL. This is that code, translated from Turbo Pascal line for line: the same chambers, the same creatures, the same bleeps and buzzes from the PC speaker, at the pace of a 386 or, if you ask for "slow", of an XT. Return to Gemwhip, in 1989, opened the second trilogy.
+Scott Miller got hooked on Rogue in the early eighties and could never finish it: too much rode on luck. So in 1987 he wrote the game he wanted instead, one where strategy and a little puzzling counted as much as quick fingers, and that first episode took top honours in the game category of a national programming contest, second overall, beaten only by a spreadsheet. A first trilogy followed, sold a new way: the first game free to copy, the other two only by mail from Scott. It did so well, he wrote, that he was "obliged" to make a second trilogy.
+
+Return to Gemwhip opened it in 1989, Volume I, the free episode of the three, and an earlier cut of it had already gone out on a disk magazine. Its odd chambers are drawn by hand and the even ones are scattered fresh, and Scott signed them: the very first floor spells out *return to gemwhip by scott miller*, a later one *thank you for playing gemwhip*, and down at the bottom someone has carved *sm was here*. Type **!** at the skill prompt and you will find out he left something else in, too. This edition is his Turbo Pascal translated line for line, PC speaker bleeps and all.
 
 ## Credits
 
