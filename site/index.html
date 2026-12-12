@@ -77,7 +77,14 @@
       strip.append(b);
     });
     side.append(strip);
-    side.append(el(`<div class="tags">${(t.topics || []).slice(0, 5).map(x => `<a class="tag" href="#">${esc(x)}</a>`).join("")}</div>`));
+    // a topic searches the header for it: every title that shares the topic
+    const tags = el(`<div class="tags">${(t.topics || []).slice(0, 5).map(x => `<button type="button" class="tag" title="Find titles about ${esc(x)}">${esc(x)}</button>`).join("")}</div>`);
+    tags.querySelectorAll(".tag").forEach(b => b.onclick = () => {
+      const q = document.querySelector(".search input");
+      if (!q) return;
+      q.value = b.textContent; q.focus(); q.dispatchEvent(new Event("input"));
+    });
+    side.append(tags);
     side.append(installLine(t));
     side.append(el(`<dl class="meta">
       <dt>Developer</dt><dd>${esc(t.developer?.name)}</dd>
