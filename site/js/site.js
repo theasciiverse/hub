@@ -35,7 +35,9 @@ async function loadCatalog() {
   }
   // players measure the font when created, so it must be loaded first
   await document.fonts.load('16px "Iosevka Term AV"').catch(() => {});
-  const r = await fetch("data/catalog.json");
+  // ask the server every visit (a cheap 304 when unchanged), so a new
+  // catalog shows at once instead of after the browser cache runs out
+  const r = await fetch("data/catalog.json", { cache: "no-cache" });
   const cat = await r.json();
   if (cat.schema_version !== 1) throw new Error("unknown catalog schema_version " + cat.schema_version);
   // upstream projects holding several games, each game its own title (SCHEMA.md, "Collections")
