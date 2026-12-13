@@ -20,7 +20,7 @@ The solar system needs a pilot who understands orbits. **ARE YOU THAT PILOT?**
 - **X**: warp engines, **H**: hold still (needed to dock)
 - **Space**: fire, **U**: lock the nearest enemy, **Y**: next target, **F**: next weapon
 - **G**: orbit autopilot, **C**: camera (in orbit: the two orbit shots and the cockpit)
-- **T**: planet surfaces, **B**: constellation lines, **N**: names, **O**: the orrery, **Z**: dense star field
+- **T**: planet surfaces, **R**: how they are drawn (half blocks, quarters, sextants, Braille), **B**: constellation lines, **N**: names, **O**: the orrery, **Z**: dense star field
 - **M**: recall the last mission message, **P**: pause, **Q** or **Esc**: back to the title (progress is saved)
 
 ## History
