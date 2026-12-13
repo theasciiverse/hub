@@ -2,7 +2,6 @@ schema_version = 1
 id = "conquest"
 kind = "game"
 title = "Conquest"
-featured = 5             # place in the website's carousel, 1 first
 description = "WARNING: You have violated Klingon space; prepare to die. Bomb enemy worlds bare, beam your armies down and conquer the universe in real time, against robots or friends on your local network."
 year = 1983
 license = "MIT"

@@ -2,6 +2,7 @@ schema_version = 1
 id = "calm"
 kind = "art"
 title = "Calm"
+featured = 5             # place in the website's carousel, 1 first
 description = "Fly into 3D fractals in real time, in full colour in your terminal: drift down onto the Mandelbulb's bulbs, slip through the endless windows of the Menger sponge, wander the streets of the Mandelbox. XaoS's sister."
 year = 2026
 new = true

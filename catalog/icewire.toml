@@ -2,7 +2,6 @@ schema_version = 1
 id = "icewire"
 kind = "game"
 title = "Icewire"
-featured = 4             # place in the website's carousel, 1 first
 description = "Nobody on Conamara Station is supposed to race the work rovers. Everybody does. Wire yours box by box, sensors to logic to tracks, then let go and watch it race the night halls of a station on Europa."
 year = 2026
 new = true

@@ -2,6 +2,7 @@ schema_version = 1
 id = "rebels-in-the-sky"
 kind = "game"
 title = "Rebels in the Sky"
+featured = 4             # place in the website's carousel, 1 first
 description = "Space pirates playing basketball: gather a crew, fly your ship between planets, trade, explore, and challenge other crews, local or online, to matches you watch play out on the court."
 year = 2024
 license = "GPL-3.0-or-later"

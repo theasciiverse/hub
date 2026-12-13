@@ -2,6 +2,7 @@ schema_version = 1
 id = "goblinhack"
 kind = "game"
 title = "Goblin Hack"
+featured = 2             # place in the website's carousel, 1 first
 description = "Step off the stairs and everything moves at once: goblins, glorks and hydras, every one drawn by hand in characters. Pick one of twenty-one heroes, dive in, and press Tab to see them glare back."
 year = 1999
 # file headers: GNU Library GPL v2 or later; the LICENSE file is the GPL v2
