@@ -7,3 +7,14 @@
 # address, and the name of their cache file); the website reads
 # data/catalog.json. Both are the same file.
 /catalog.json /data/catalog.json 200
+
+# Title pages that moved when a title was renamed, so old links and search
+# results still land on the game.
+/t/doom-ascii/ /t/freedoom/ 301
+/t/doom-ascii /t/freedoom/ 301
+/t/gemwhip-lost/ /t/lost-kroz/ 301
+/t/gemwhip-lost /t/lost-kroz/ 301
+/t/gemwhip-return/ /t/return-kroz/ 301
+/t/gemwhip-return /t/return-kroz/ 301
+/t/gemwhip-temple/ /t/temple-kroz/ 301
+/t/gemwhip-temple /t/temple-kroz/ 301
