@@ -47,9 +47,11 @@ glyphs = ["sextants", "braille"]
 # Linux rodio's ALSA output, linked dynamically (the glibc build)
 system_deps = ["libasound2"]
 
+# 100x30, asciiverse/record-preview.sh, in Mosaic: the opening puzzle on
+# the factory walkway played with the mouse, the guard, and the ledge
 [media]
 cast = "asciiverse/beneath-a-typographic-sky.cast"
-thumbnail_at = 40.0             # Foster on the ledge above Union City
+thumbnail_at = 45.0             # Foster on the ledge above Union City
 
 [release]
 source = "github"

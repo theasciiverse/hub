@@ -43,10 +43,11 @@ color = "truecolor"
 mouse = false
 gamepad = true
 
-# 100x30, asciiverse/record-preview.py: Freedoom's title, then the game's
-# own demos, then a quit through the menu; re-encoded at 12 fps
-# (asciiverse/recast.py) from the game's 35; the still is a fight in a
-# green-lit base
+# 100x30, asciiverse/record-preview.py, in Mosaic and widescreen:
+# Freedoom's title, then the game's own demos, then a quit through the
+# menu; re-encoded at 8 fps, tolerance 24 (asciiverse/recast.py) from the
+# game's 35, to stay under Cloudflare Pages' 25 MiB a file; the still is a
+# fight in a green-lit base
 [media]
 cast = "asciiverse/freedoom.cast"
 thumbnail_at = 31.0

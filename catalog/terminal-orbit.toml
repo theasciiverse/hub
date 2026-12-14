@@ -31,11 +31,15 @@ utf8 = true
 color = "truecolor"
 mouse = false
 gamepad = false
-glyphs = ["braille"]
+glyphs = ["sextants", "braille"]
 
+# 100x30, asciiverse/record-preview.sh, in Mosaic: the title, the first
+# briefing, Earth, the orbit autopilot down into standard orbit and the
+# second orbit shot; re-encoded at 15 fps; the still is the ship in orbit
+# over Earth's cloud bands
 [media]
 cast = "asciiverse/terminal-orbit.cast"
-thumbnail_at = 14.0
+thumbnail_at = 22.0
 
 [release]
 source = "github"
