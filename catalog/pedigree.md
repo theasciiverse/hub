@@ -24,7 +24,7 @@ Sit in an amber energy station to fill your energy and in a cyan repair bay to m
 
 ## Options
 
-The picture (half blocks, sextants, Braille or chafa) is chosen under Options, Graphics.
+The picture (half blocks, sextants, Mosaic, Braille or chafa) is chosen under Options, Graphics. Mosaic picks every character from blocks, sextants and diagonal wedges to fit the picture best, so tunnel edges get real slopes.
 
 ## Credits
 
