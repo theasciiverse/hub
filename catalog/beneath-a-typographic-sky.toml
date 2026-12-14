@@ -2,7 +2,7 @@ schema_version = 1
 id = "beneath-a-typographic-sky"
 kind = "game"
 title = "Beneath a Typographic Sky"
-description = "Kidnapped from the Gap, crashed into Union City, hunted by Security: guide Robert Foster and his wisecracking robot Joey through Revolution's Beneath a Steel Sky, every tower block rebuilt in Braille dots and type."
+description = "Kidnapped from the Gap, crashed into Union City, hunted by Security: guide Robert Foster and his wisecracking robot Joey through Revolution's Beneath a Steel Sky, every tower block rebuilt in text characters and type."
 year = 1994
 old = true
 # the engine is GPL (a port of ScummVM's); Revolution's game data is
@@ -31,7 +31,7 @@ url = "https://www.revolution.co.uk"
 game = "typosky"
 args = []
 
-# the whole picture at 160x50 (one Braille dot per game pixel); playable,
+# Mosaic fills any terminal (the whole picture from 160x50 up); playable,
 # coarser, down to 80x24; text stays readable
 [min_terminal]
 cols = 80
@@ -41,7 +41,7 @@ rows = 24
 utf8 = true
 color = "truecolor"
 mouse = true
-glyphs = ["braille"]
+glyphs = ["sextants", "braille"]
 
 # Speech, effects and AdLib music play through the system's audio: on
 # Linux rodio's ALSA output, linked dynamically (the glibc build)
