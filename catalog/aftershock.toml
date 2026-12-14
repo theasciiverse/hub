@@ -42,14 +42,15 @@ utf8 = true
 color = "truecolor"
 mouse = false
 
-# 100x30, asciiverse/record-preview.sh, in Mosaic: a fight in the
-# prequel's first level, rockets, sparks and debris, the status line
-# throughout; re-encoded at 7 fps, tolerance 24 (asciiverse/recast.py, from
-# our doom-ascii), to stay under Cloudflare Pages' 25 MiB a file; the still
-# is a rocket bursting on a rock wall
+# 100x30, asciiverse/record-preview.sh, in Mosaic: the prequel's first
+# level flown by asciiverse/pilot.py, out of the pool, down the cave past
+# dogs and soldiers, through the doors into the base and a fight there;
+# re-encoded at 6 fps, tolerance 24 (asciiverse/recast.py), to stay under
+# Cloudflare Pages' 25 MiB a file; the still is a rocket leaving the
+# launcher in the base, round windows behind
 [media]
 cast = "asciiverse/aftershock.cast"
-thumbnail_at = 15.0
+thumbnail_at = 18.0
 
 [release]
 source = "github"
