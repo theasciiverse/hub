@@ -26,6 +26,7 @@ Your shots find what you face, so there is little need to aim up or down. It pla
 
 - `--no-sound`: play silently
 - `--video=sextant`: a finer picture, six pixels to a character; Options, Video, Picture switches it while you play
+- Mosaic, in Options, Video, Picture: every character chosen from blocks, sextants and diagonal wedges to fit the picture best, so walls and edges get real slopes
 
 Settings and saved games are kept in `~/.local/state/aftershock`.
 
