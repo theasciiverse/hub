@@ -1,12 +1,16 @@
 **FRACTALS YOU CAN FLY INTO.**
 
-XaoS zooms into the Mandelbrot set across a flat plane. Calm takes you
+XaoS zooms into the Mandelbrot set across a flat plane. CalM takes you
 in among the fractals: the Mandelbulb hangs in the dark like a planet of
 glowing coals, and as you drift down onto one of its bulbs it turns out
 to be covered in smaller bulbs, and those in smaller ones, for as long as
 you care to keep going. Slip through a window of the Menger sponge and
 there are windows in its walls, and windows in theirs. Inside the
 Mandelbox, whole cities of folded towers stretch away in every direction.
+
+Its name is written like its sister's, a capital at each end, and the M
+is for the three it was made for: the Mandelbulb, the Mandelbox and the
+Menger sponge.
 
 Every picture is ray marched while you fly, lit by a warm light over
 your shoulder and a cool fill, with soft shadows, darkened crevices, haze and a glow at
@@ -56,7 +60,7 @@ and help are XaoS's own, so the two sisters look and work alike.
 
 ## Credits
 
-- Calm: Asciiverse, with the menus, dialogs and help viewer of
+- CalM: Asciiverse, with the menus, dialogs and help viewer of
   [XaoS](https://github.com/theasciiverse/xaos-terminal) by Jan Hubicka,
   Thomas Marsh and the XaoS project
 - Viridis and Magma palettes: matplotlib's colour maps, by Stefan van der
