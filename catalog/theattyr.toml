@@ -1,0 +1,47 @@
+schema_version = 1
+id = "theattyr"
+kind = "movie"
+title = "TheaTTYr"
+description = "A terminal theatre for the VT100 animations of the 1980s and early 1990s: ninety short films, from Disneyland fireworks and the Twilight Zone to a fish called Shamus, played at the speed of the serial line they were made for."
+year = 1985
+license = "MIT OR Apache-2.0"
+repo = "theasciiverse/theattyr"
+provenance = "The VT100 animations were drawn by hand in escape codes on DEC terminals and passed around Usenet from the mid-1980s, and textfiles.com gathered them; Orhun Parmaksız built TheaTTYr in 2024 to play them."
+changes = "PATCHES.md"
+topics = ["vt100", "animation", "ascii art", "retro", "usenet", "textfiles", "collection"]
+old = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+[upstream]
+name = "Orhun Parmaksız"
+url = "https://github.com/orhun/theattyr"
+git = "https://github.com/orhun/theattyr.git"
+
+# no arguments: the list of films; Enter plays, q or Esc quits
+[exec]
+game = "theattyr"
+args = []
+
+# every film plays on the VT100's 80x24 inside a border; the list steps aside
+# when the window is too narrow for both
+[min_terminal]
+cols = 82
+rows = 26
+
+# box drawing and the VT100's line-drawing set; the list fades in true colour
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# 100x30, `theattyr` browsed down to Disneyland's Fantasy in the Sky, 50 s
+# (asciiverse/record-preview.sh); at 45 s the fireworks are up
+[media]
+cast = "asciiverse/theattyr.cast"
+thumbnail_at = 45.0
+
+[release]
+source = "github"
