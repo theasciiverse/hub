@@ -1,0 +1,46 @@
+schema_version = 1
+id = "blink"
+kind = "movie"
+title = "blink"
+description = "A terminal cursor waits for its programmer to go to bed, then slips out of the laptop and flies over the city at night. An 84-second short film, traced live in your terminal, with its own sound."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/blink"
+provenance = "Apoorv Darshan made blink in December 2026 as the first film of Compilm, his studio where every frame is code: Claude Opus 5.5 wrote the Python that builds the Blender scene, its animation and its sound."
+topics = ["short film", "animation", "ray tracing", "cursor", "night", "city", "compilm"]
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+[upstream]
+name = "Apoorv Darshan (Compilm)"
+url = "https://compilm.com/films/blink/"
+git = "https://github.com/apoorvdarshan/compilm.git"
+
+# plays the film at the terminal's size; q or Esc ends it
+[exec]
+game = "blink"
+args = []
+
+# every frame is traced for the grid it plays on; checked from 80x24 up
+[min_terminal]
+cols = 80
+rows = 24
+
+# 24-bit colour, drawn with block elements, octants, sextants and braille
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+glyphs = ["octants", "sextants", "braille"]
+
+# 100x30, the last 50 s of the cut (from the threshold through the night
+# flight to the title), 12 fps; at 45 s the title is up
+[media]
+cast = "asciiverse/blink.cast"
+thumbnail_at = 45.0
+
+[release]
+source = "github"
