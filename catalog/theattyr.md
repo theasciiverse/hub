@@ -1,39 +1,35 @@
-**NINETY FILMS. ONE TERMINAL. NO PIXELS.**
+**A TERMINAL THEATRE FOR VT100 ANIMATIONS.**
 
-Long before video on the web, people made films for the VT100. One escape
-code at a time, by hand, they moved the cursor, drew, erased and drew again,
-and the speed of the serial line did the rest. The results went round Usenet
-as plain text files: fireworks over Disneyland's castle, the Twilight Zone's
-opening, a cow exploding, a Christmas card, the Enterprise, Bambi meeting
-Godzilla.
+DEC's VT100 came out in 1978, one of the first terminals to understand ANSI
+escape codes: codes that move the cursor, erase and draw again. In the 1980s
+people used them to make films, one person telling a story a few characters
+at a time, by hand. The films went round Usenet as text files, and
+textfiles.com kept them.
 
-TheaTTYr is the cinema for them. Pick a film from the list and it plays on
-a true 80x24 VT100 screen, at the speed of a 19200 baud line, with the
-terminal's own line-drawing characters, just as it looked on a DEC terminal
-in 1990.
-
-**Dim the lights. The modem is warming up.**
+TheaTTYr plays ninety of them: fireworks over Disneyland's castle, the
+opening of The Twilight Zone, a cow that explodes, Christmas cards, the
+Enterprise, Bambi meeting Godzilla. Pick one from the list and it plays on an
+80x24 screen at the speed of a 19200 baud line, with the VT100's own
+line-drawing characters.
 
 ## Controls
 
 - **Up** and **Down** (or **j** and **k**): choose a film
 - **Enter**: play it
 - **Tab**: hide or show the list
-- **q** or **Esc**: leave the theatre
+- **q** or **Esc**: quit
 
 ## Options
 
 From a terminal, `theattyr castle.vt` plays one film straight away, and
-`--baud 9600` (or 2400, for the full modem experience) plays at the speed of
-a slower line.
+`--baud 2400` plays at the speed of a slower line.
 
 ## Credits
 
 - TheaTTYr: [Orhun Parmaksız](https://github.com/orhun/theattyr)
 - The films: their many authors, among them Don Bertino, GtB Productions,
   Joe Smith, Alan L. Brown, David Rybolt, Chen Lin, Clinton M. James,
-  R. L. Samuell, John G. Poupore and Cian O'Kiersey, gathered by
+  R. L. Samuell, John G. Poupore and Cian O'Kiersey, collected at
   [textfiles.com](http://artscene.textfiles.com/vt100/)
-- Asciiverse edition: playback at serial-line speed on a true 80x24 screen,
-  the VT100's line-drawing set, a clean exit on SIGTERM
+- Asciiverse edition: Asciiverse
 - License: MIT or Apache-2.0
