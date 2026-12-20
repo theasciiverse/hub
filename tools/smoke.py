@@ -129,7 +129,9 @@ def main():
     av = shutil.which("av")
     if not av:
         sys.exit("av is not on PATH")
-    with urllib.request.urlopen(CATALOG, timeout=60) as r:
+    # the website turns away Python's default user agent (403), so name ourselves
+    req = urllib.request.Request(CATALOG, headers={"User-Agent": "asciiverse-smoke"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         catalog = json.load(r)
     mine = targets()
     wanted = set(sys.argv[1:])
