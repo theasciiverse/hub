@@ -7,7 +7,8 @@ For each title the catalog offers for this machine's platform:
 
 1. `av install <id>` must succeed (download, checksum, unpack);
 2. `av play <id>` runs in a pseudo-terminal of at least 100x30 (more when
-   the title asks for it) for a few seconds. It passes when it is still
+   the title asks for it) for a few seconds, longer while it has not drawn
+   yet (a slow start). It passes when it is still
    running then, or has exited cleanly, and has drawn something; it fails
    when it exits with an error or prints a loader error (a missing
    library, a binary for the wrong processor);
@@ -26,6 +27,8 @@ needs pywinpty (pip install pywinpty) for the pseudo-terminal.
 import json, os, platform, re, shutil, subprocess, sys, threading, time, urllib.request
 
 RUN_FOR = float(os.environ.get("SMOKE_SECONDS", "4"))
+# a title still starting up (nothing drawn yet) gets up to this long in all
+PATIENCE = float(os.environ.get("SMOKE_PATIENCE", "20"))
 CATALOG = os.environ.get("AV_CATALOG_URL", "https://asciiverse.sh/catalog.json")
 WINDOWS = sys.platform == "win32"
 LOADER = re.compile(
@@ -81,8 +84,9 @@ def run_in_pty(cmd, cols, rows, seconds):
                 except Exception:
                     return
         threading.Thread(target=reader, daemon=True).start()
-        end = time.time() + seconds
-        while time.time() < end and p.isalive():
+        start = time.time()
+        while p.isalive() and (time.time() < start + seconds or
+                               (time.time() < start + PATIENCE and visible(b"".join(chunks)) < 10)):
             time.sleep(0.1)
         alive = p.isalive()
         code = None if alive else p.exitstatus
@@ -100,8 +104,8 @@ def run_in_pty(cmd, cols, rows, seconds):
         finally:
             os._exit(127)
     fcntl.ioctl(fd, termios.TIOCSWINSZ, struct.pack("HHHH", rows, cols, 0, 0))
-    out, end, code = [], time.time() + seconds, None
-    while time.time() < end:
+    out, start, code = [], time.time(), None
+    while time.time() < start + seconds or (time.time() < start + PATIENCE and visible(b"".join(out)) < 10):
         r, _, _ = select.select([fd], [], [], 0.1)
         if r:
             try:
