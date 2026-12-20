@@ -15,6 +15,10 @@ on:
         description: "title ids, space separated (empty: every title)"
         required: false
         default: ""
+      seconds:
+        description: "seconds each title runs before it is judged"
+        required: false
+        default: "4"
 
 permissions:
   contents: read
@@ -64,6 +68,7 @@ jobs:
         shell: bash
         env:
           TITLES: ${{ github.event.inputs.titles }}
+          SMOKE_SECONDS: ${{ github.event.inputs.seconds || '4' }}
         run: |
           av --version
           python tools/smoke.py $TITLES

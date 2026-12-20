@@ -54,7 +54,11 @@ def run_in_pty(cmd, cols, rows, seconds):
         def reader():
             while True:
                 try:
-                    chunks.append(p.read(4096).encode("utf-8", "replace"))
+                    data = p.read(4096)
+                    chunks.append(data.encode("utf-8", "replace"))
+                    # answer a cursor position query, as on Unix below
+                    if "\x1b[6n" in data:
+                        p.write("\x1b[1;1R")
                 except EOFError:
                     return
                 except Exception:
@@ -161,7 +165,9 @@ def main():
                 tail = " ".join(text.split())[-120:]
                 results.append((id_, "FAIL", f"exit {code}: {tail}"))
             elif visible(out) < 10:
-                results.append((id_, "FAIL", "drew nothing" + ("" if alive else f" (exit {code})")))
+                # show what did arrive, so a quiet title can be told from a deaf test
+                results.append((id_, "FAIL", "drew nothing" + ("" if alive else f" (exit {code})")
+                                + f", {len(out)} bytes: {out[-80:]!r}"))
             else:
                 results.append((id_, "ok", "running" if alive else "exited 0"))
             subprocess.run([av, "uninstall", id_], capture_output=True, stdin=subprocess.DEVNULL)
