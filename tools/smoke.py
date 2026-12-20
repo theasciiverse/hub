@@ -11,7 +11,8 @@ For each title the catalog offers for this machine's platform:
    running then, or has exited cleanly, and has drawn something; it fails
    when it exits with an error or prints a loader error (a missing
    library, a binary for the wrong processor);
-3. the title is stopped and uninstalled again.
+3. the title is stopped and uninstalled again, unless it was installed
+   before the test.
 
 MUDs (a connection, not a program) are left out. The result is a table on
 stdout, also written to the job summary in GitHub Actions; the exit code is
@@ -34,6 +35,23 @@ LOADER = re.compile(
 ANSI = re.compile(rb"\x1b\[[0-9;?<>=]*[ -/]*[@-~]|\x1b\][^\x07\x1b]*(\x07|\x1b\\)|\x1b[()][0-9A-Za-z]|\x1b.")
 
 
+def answers(data, cols, rows):
+    """What a terminal would reply to the queries in data: titles (and ConPTY
+    itself) ask, and some wait for the reply before they draw anything."""
+    out = b""
+    for q in re.finditer(rb"\x1b\[(\??)([0-9;]*)([a-zA-Z])", data):
+        private, args, final = q.groups()
+        if final == b"c" and not private and args in (b"", b"0"):
+            out += b"\x1b[?62;22c"                       # device attributes: VT220 with color
+        elif final == b"n" and args == b"6":
+            out += b"\x1b[1;1R"                          # cursor position
+        elif final == b"t" and args == b"18":
+            out += b"\x1b[8;%d;%dt" % (rows, cols)       # text area in cells
+        elif final == b"t" and args == b"14":
+            out += b"\x1b[4;%d;%dt" % (rows * 16, cols * 8)  # text area in pixels
+    return out
+
+
 def targets():
     """Platform keys this machine runs, best first."""
     arch = {"amd64": "x86_64", "x86_64": "x86_64", "arm64": "aarch64", "aarch64": "aarch64"}[platform.machine().lower()]
@@ -54,11 +72,10 @@ def run_in_pty(cmd, cols, rows, seconds):
         def reader():
             while True:
                 try:
-                    data = p.read(4096)
-                    chunks.append(data.encode("utf-8", "replace"))
-                    # answer a cursor position query, as on Unix below
-                    if "\x1b[6n" in data:
-                        p.write("\x1b[1;1R")
+                    data = p.read(4096).encode("utf-8", "replace")
+                    chunks.append(data)
+                    if reply := answers(data, cols, rows):
+                        p.write(reply.decode())
                 except EOFError:
                     return
                 except Exception:
@@ -93,9 +110,8 @@ def run_in_pty(cmd, cols, rows, seconds):
                 data = b""
             if data:
                 out.append(data)
-                # answer a cursor position query, which some curses titles wait on
-                if b"\x1b[6n" in data:
-                    os.write(fd, b"\x1b[1;1R")
+                if reply := answers(data, cols, rows):
+                    os.write(fd, reply)
         done, status = os.waitpid(pid, os.WNOHANG)
         if done:
             code = os.waitstatus_to_exitcode(status)
@@ -144,6 +160,11 @@ def main():
               and any(k in (t.get("platforms") or {}) for k in mine)]
     print(f"{len(titles)} titles for {', '.join(mine)}, av at {av}", flush=True)
 
+    # titles this machine already had stay installed afterwards
+    listed = subprocess.run([av, "list", "installed"], capture_output=True, text=True,
+                            encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL).stdout
+    had = {l.split()[1] for l in listed.splitlines() if l.startswith("\u25cf ") and len(l.split()) > 1}
+
     results = []
     for t in titles:
         id_ = t["id"]
@@ -170,7 +191,8 @@ def main():
                                 + f", {len(out)} bytes: {out[-80:]!r}"))
             else:
                 results.append((id_, "ok", "running" if alive else "exited 0"))
-            subprocess.run([av, "uninstall", id_], capture_output=True, stdin=subprocess.DEVNULL)
+            if id_ not in had:
+                subprocess.run([av, "uninstall", id_], capture_output=True, stdin=subprocess.DEVNULL)
         print(f"{results[-1][1]:4}  {id_:28} {results[-1][2]}  ({time.time() - started:.0f}s)", flush=True)
 
     failed = [r for r in results if r[1] != "ok"]
