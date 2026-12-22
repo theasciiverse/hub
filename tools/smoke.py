@@ -38,16 +38,34 @@ LOADER = re.compile(
 ANSI = re.compile(rb"\x1b\[[0-9;?<>=]*[ -/]*[@-~]|\x1b\][^\x07\x1b]*(\x07|\x1b\\)|\x1b[()][0-9A-Za-z]|\x1b.")
 
 
-def answers(data, cols, rows):
+def answers(data, cols, rows, cur=None):
     """What a terminal would reply to the queries in data: titles (and ConPTY
-    itself) ask, and some wait for the reply before they draw anything."""
+    itself) ask, and some wait for the reply before they draw anything. cur
+    is the cursor [row, col], kept across calls: some titles find the screen
+    size by moving the cursor far down and right and asking where it is."""
+    if cur is None:
+        cur = [1, 1]
     out = b""
     for q in re.finditer(rb"\x1b\[(\??)([0-9;]*)([a-zA-Z])", data):
         private, args, final = q.groups()
-        if final == b"c" and not private and args in (b"", b"0"):
+        nums = [int(n) if n else 0 for n in args.split(b";")] if args else []
+        n1 = max(nums[0], 1) if nums else 1
+        if not private and final in b"Hf":
+            r = max(nums[0], 1) if nums else 1
+            c = max(nums[1], 1) if len(nums) > 1 else 1
+            cur[:] = [min(r, rows), min(c, cols)]
+        elif not private and final == b"A":
+            cur[0] = max(cur[0] - n1, 1)
+        elif not private and final == b"B":
+            cur[0] = min(cur[0] + n1, rows)
+        elif not private and final == b"C":
+            cur[1] = min(cur[1] + n1, cols)
+        elif not private and final == b"D":
+            cur[1] = max(cur[1] - n1, 1)
+        elif final == b"c" and not private and args in (b"", b"0"):
             out += b"\x1b[?62;22c"                       # device attributes: VT220 with color
         elif final == b"n" and args == b"6":
-            out += b"\x1b[1;1R"                          # cursor position
+            out += b"\x1b[%d;%dR" % (cur[0], cur[1])     # cursor position
         elif final == b"t" and args == b"18":
             out += b"\x1b[8;%d;%dt" % (rows, cols)       # text area in cells
         elif final == b"t" and args == b"14":
@@ -71,13 +89,14 @@ def run_in_pty(cmd, cols, rows, seconds):
         from winpty import PtyProcess  # pywinpty
         p = PtyProcess.spawn(subprocess.list2cmdline(cmd), dimensions=(rows, cols))
         chunks = []
+        cur = [1, 1]
 
         def reader():
             while True:
                 try:
                     data = p.read(4096).encode("utf-8", "replace")
                     chunks.append(data)
-                    if reply := answers(data, cols, rows):
+                    if reply := answers(data, cols, rows, cur):
                         p.write(reply.decode())
                 except EOFError:
                     return
@@ -98,13 +117,15 @@ def run_in_pty(cmd, cols, rows, seconds):
     import fcntl, pty, select, signal, struct, termios
     pid, fd = pty.fork()
     if pid == 0:
+        # the size first: a title that reads it at once must not see 0x0
+        fcntl.ioctl(0, termios.TIOCSWINSZ, struct.pack("HHHH", rows, cols, 0, 0))
         os.environ.update(TERM="xterm-256color", COLORTERM="truecolor", LANG="C.UTF-8")
         try:
             os.execvp(cmd[0], cmd)
         finally:
             os._exit(127)
     fcntl.ioctl(fd, termios.TIOCSWINSZ, struct.pack("HHHH", rows, cols, 0, 0))
-    out, start, code = [], time.time(), None
+    out, start, code, cur = [], time.time(), None, [1, 1]
     while time.time() < start + seconds or (time.time() < start + PATIENCE and visible(b"".join(out)) < 10):
         r, _, _ = select.select([fd], [], [], 0.1)
         if r:
@@ -114,7 +135,7 @@ def run_in_pty(cmd, cols, rows, seconds):
                 data = b""
             if data:
                 out.append(data)
-                if reply := answers(data, cols, rows):
+                if reply := answers(data, cols, rows, cur):
                     os.write(fd, reply)
         done, status = os.waitpid(pid, os.WNOHANG)
         if done:
@@ -186,7 +207,8 @@ def main():
             if m := LOADER.search(text):
                 line = next((l for l in text.splitlines() if m.group(0) in l), m.group(0))
                 results.append((id_, "FAIL", f"loader: {line.strip()[:120]}"))
-            elif not alive and code != 0:
+            elif not alive and code != 0 and not (t.get("kind") == "program" and visible(out) >= 10):
+                # (a player of story files, given none, prints its usage and exits)
                 tail = " ".join(text.split())[-120:]
                 results.append((id_, "FAIL", f"exit {code}: {tail}"))
             elif visible(out) < 10:
@@ -194,7 +216,7 @@ def main():
                 results.append((id_, "FAIL", "drew nothing" + ("" if alive else f" (exit {code})")
                                 + f", {len(out)} bytes: {out[-80:]!r}"))
             else:
-                results.append((id_, "ok", "running" if alive else "exited 0"))
+                results.append((id_, "ok", "running" if alive else f"exited {code}"))
             if id_ not in had:
                 subprocess.run([av, "uninstall", id_], capture_output=True, stdin=subprocess.DEVNULL)
         print(f"{results[-1][1]:4}  {id_:28} {results[-1][2]}  ({time.time() - started:.0f}s)", flush=True)
