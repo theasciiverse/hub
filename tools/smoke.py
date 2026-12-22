@@ -220,6 +220,16 @@ def main():
             if id_ not in had:
                 subprocess.run([av, "uninstall", id_], capture_output=True, stdin=subprocess.DEVNULL)
         print(f"{results[-1][1]:4}  {id_:28} {results[-1][2]}  ({time.time() - started:.0f}s)", flush=True)
+        if results[-1][1] != "ok":
+            # the end of the title's own log, indented, to see why
+            log = re.search(r"Full log: (\S+)", text) if inst.returncode == 0 else None
+            try:
+                with open(os.path.expanduser(log.group(1)), encoding="utf-8", errors="replace") as f:
+                    tail = f.read()[-1500:]
+            except (AttributeError, OSError):
+                tail = ""
+            for line in ANSI.sub(b"", tail.encode()).decode("utf-8", "replace").splitlines()[-25:]:
+                print(f"      | {line}", flush=True)
 
     failed = [r for r in results if r[1] != "ok"]
     print(f"\n{len(results) - len(failed)} of {len(results)} ran on {mine[0]}")
