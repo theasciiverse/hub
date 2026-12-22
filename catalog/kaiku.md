@@ -12,9 +12,11 @@ Interceptors flash out of nowhere! Lancers charge down their deadly lines! Jamme
 
 - **Fight with your guns, decode with your fingers!** Type each echo clear, letter by letter, with enemy fire all around you.
 - **Choose your gate!** Pick wrong and you're thrown off the path. Pick right and Earth gets closer.
-- **Snatch power-ups by typing their words:** spread shot, rapid fire, shields, smart bombs, an escort drone, even slow time!
+- **Snatch power-ups by typing their words:** spread shot, rapid fire, lasers, homing missiles, a magnet, drones, even slow time! Your ship wears every one, and every hit knocks one loose.
+- **Spend capsules at the armory:** type a power-up's word and it's yours, if you can pay.
 - **The real words of Apollo, Mercury, Gemini and President Kennedy**, waiting to be pulled out of the static: "we choose to go to the moon", "zero g and i feel fine", "please be informed there is a santa claus".
-- **Scouts, gunships, interceptors, mines, lancers, jammers and carriers,** from two fleets that fight each other as hard as they fight you, and a carrier guarding the gates every third sector.
+- **Scouts, gunships, interceptors, mines, lancers, jammers, wall crawlers, cruisers and dreadnoughts,** from two fleets that fight each other as hard as they fight you, and a flagship guarding the gates every third sector: shoot its guns, lance, hangar and engines off one by one!
+- **Rocky tunnels and open space:** spires jut from the walls and stop your shots, rift maws pull at you, and the pace keeps climbing.
 - **Two players, one ship!** Plug in a gamepad: one flies, one decodes.
 
 And if you do make it, if Earth rises blue and white right where the echoes said it would be, the receiver will crackle one last time. Not an echo. A live voice.
@@ -51,4 +53,5 @@ Kaiku is Finnish for echo. It began on 18 October 2026 out of a love for three g
 - Game: Asciiverse
 - Echoes: NASA mission audio (Mercury, Gemini, Apollo) and John F. Kennedy's speeches
 - Inspired by Gates of Zendocon (Epyx, 1989), ZType and Typespeed
-- Sound and music synthesised in the game
+- Sound effects synthesised in the game
+- Music: tracker songs by Andreas Viklund, CHiPs, Djego Flochs, Drozerix, fisk0, K. Jose, null1024, Pip Malt, SoulDragon and Zalza (MUSIC.md lists every song), plus two of Kaiku's own
