@@ -9,7 +9,7 @@ The first worlds are almost reasonable: grey checkered terraces and blue cliffs,
 And then the madness sets in. Ice where nothing holds you back. Floors with opinions, rising and falling beneath you. Springs that throw you somewhere higher. A world where falling takes its time. Physics that shouldn't work, does!
 
 - **Twelve hand-built levels in three acts:** Losing It, in grey checker and blue cliffs; The Madness, in violet, where the worlds start arguing with each other; and Recovery, in warm dawn light, the long way home.
-- **A marble you can almost touch:** lit and shaded as a real sphere, rolling on real physics, its shadow spreading softer and wider beneath it as it flies.
+- **A marble you can almost touch:** lit and shaded as a real sphere, rolling on real physics, its shadow spreading softer and wider beneath it as it flies. Choose the Smooth picture, round to the last pixel, or the Classic one, edged in Braille dots.
 - **Race your own ghost:** your best run on every level rolls right beside you.
 - **Grab a gamepad** and the stick feels like an arcade trackball. Keyboard and mouse work too.
 
@@ -21,9 +21,10 @@ Twelve marbles, every one of them out there somewhere. **GO AND GET THEM BACK!**
 
 - **Arrow keys**, **W A S D** or **H J K L**: roll
 - **Mouse**: hold a button and push toward the pointer, like a trackball
-- **Gamepad**: the stick rolls
+- **Gamepad**: the stick rolls, **Select** opens the options
 - **Enter** or **Space**: go on, **R**: restart the level, **Esc**: back, **Q**: quit
 - **N** and **P**: next or previous level, **+** and **-**: zoom
+- **O**: options (picture, zoom, ghost)
 
 ## History
 

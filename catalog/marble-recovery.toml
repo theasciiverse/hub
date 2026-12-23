@@ -26,13 +26,13 @@ utf8 = true
 color = "truecolor"
 mouse = true
 gamepad = true
-glyphs = ["braille"]
+glyphs = ["sextants", "braille"]
 
 system_deps = ["libudev1"]
 
 [media]
 cast = "asciiverse/marble-recovery.cast"
-thumbnail_at = 24.0
+thumbnail_at = 13.5
 
 [release]
 source = "github"
