@@ -38,13 +38,24 @@ LOADER = re.compile(
 ANSI = re.compile(rb"\x1b\[[0-9;?<>=]*[ -/]*[@-~]|\x1b\][^\x07\x1b]*(\x07|\x1b\\)|\x1b[()][0-9A-Za-z]|\x1b.")
 
 
-def answers(data, cols, rows, cur=None):
+def answers(data, cols, rows, cur=None, pend=None):
     """What a terminal would reply to the queries in data: titles (and ConPTY
     itself) ask, and some wait for the reply before they draw anything. cur
     is the cursor [row, col], kept across calls: some titles find the screen
-    size by moving the cursor far down and right and asking where it is."""
+    size by moving the cursor far down and right and asking where it is.
+    pend ([bytes], kept across calls) holds a query cut off at the end of
+    data until the next call: ConPTY passes output on a few bytes at a time,
+    so a query such as \x1b[6n can arrive as \x1b[ and 6n, and a title
+    that waits for its reply (notcurses does, with no timeout) would never
+    draw."""
     if cur is None:
         cur = [1, 1]
+    if pend is not None:
+        data = pend[0] + data
+        cut = re.search(rb"\x1b(\[[0-9;?<>=]*)?$", data)
+        pend[0] = data[cut.start():] if cut else b""
+        if cut:
+            data = data[:cut.start()]
     out = b""
     for q in re.finditer(rb"\x1b\[(\??)([0-9;]*)([a-zA-Z])", data):
         private, args, final = q.groups()
@@ -89,14 +100,14 @@ def run_in_pty(cmd, cols, rows, seconds):
         from winpty import PtyProcess  # pywinpty
         p = PtyProcess.spawn(subprocess.list2cmdline(cmd), dimensions=(rows, cols))
         chunks = []
-        cur = [1, 1]
+        cur, pend = [1, 1], [b""]
 
         def reader():
             while True:
                 try:
                     data = p.read(4096).encode("utf-8", "replace")
                     chunks.append(data)
-                    if reply := answers(data, cols, rows, cur):
+                    if reply := answers(data, cols, rows, cur, pend):
                         p.write(reply.decode())
                 except EOFError:
                     return
@@ -125,7 +136,7 @@ def run_in_pty(cmd, cols, rows, seconds):
         finally:
             os._exit(127)
     fcntl.ioctl(fd, termios.TIOCSWINSZ, struct.pack("HHHH", rows, cols, 0, 0))
-    out, start, code, cur = [], time.time(), None, [1, 1]
+    out, start, code, cur, pend = [], time.time(), None, [1, 1], [b""]
     while time.time() < start + seconds or (time.time() < start + PATIENCE and visible(b"".join(out)) < 10):
         r, _, _ = select.select([fd], [], [], 0.1)
         if r:
@@ -135,7 +146,7 @@ def run_in_pty(cmd, cols, rows, seconds):
                 data = b""
             if data:
                 out.append(data)
-                if reply := answers(data, cols, rows, cur):
+                if reply := answers(data, cols, rows, cur, pend):
                     os.write(fd, reply)
         done, status = os.waitpid(pid, os.WNOHANG)
         if done:
