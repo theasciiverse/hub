@@ -37,7 +37,7 @@ glyphs = ["braille"]
 # (asciiverse/record-preview.sh); the still is the versus card
 [media]
 cast = "asciiverse/icewire.cast"
-thumbnail_at = 13.0
+thumbnail_at = 16.0
 
 [release]
 source = "github"
