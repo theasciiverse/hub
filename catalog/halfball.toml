@@ -1,0 +1,49 @@
+schema_version = 1
+id = "halfball"
+kind = "game"
+title = "Half Ball"
+description = "Chalk up! 8-ball, 9-ball, carom and snooker on a table you can turn in your hands: real spin, draw and jump shots, against the computer or a friend, with FooBillard's own physics."
+year = 2001
+license = "GPL-2.0-only"
+repo = "theasciiverse/halfball"
+provenance = "Florian Berger wrote FooBillard in 2001, and Holger Schäkel carried it on as FooBillard++ from 2010 to 2013. Half Ball brings its physics, rules and computer player to the terminal."
+topics = ["billiards", "pool", "snooker", "8-ball", "sports", "3d", "vs-computer", "two-players", "gamepad", "rust"]
+genre = "sports"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# physics, rules, tables and computer player ported from C to Rust from the
+# maintained fork, and checked against the C shot by shot
+[upstream]
+name = "Florian Berger and Holger Schäkel"
+url = "https://sourceforge.net/projects/foobillardplus/"
+git = "https://github.com/alrusdi/foobillardplus"
+
+[exec]
+game = "halfball"
+args = []
+
+# src/ui.rs MIN
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = true
+gamepad = true
+glyphs = ["sextants", "braille"]
+
+system_deps = ["libudev1"]
+
+# 100x30, asciiverse/record-preview.sh: two computers at 8-ball in all three
+# views; the still is the break
+[media]
+cast = "asciiverse/halfball.cast"
+thumbnail_at = 3.0
+
+[release]
+source = "github"
