@@ -2,7 +2,8 @@ schema_version = 1
 id = "calvary"
 kind = "game"
 title = "Calvary"
-description = "2048: an archaeologist is murdered, and the truth lies under Golgotha. Drive the supertank yourself while your army rolls down the roads, through forty missions from Basrah to the Arctic and home to Jerusalem."
+featured = 1             # place in the website's carousel, 1 first
+description = "The makers of Abuse ran out of money in 1998 with their tank epic half built. Here it is, finished: drive the supertank yourself while your army rolls down the roads, forty missions from Basrah to the Arctic, and something very large asleep under the ice."
 year = 1998
 license = "MIT"
 repo = "theasciiverse/calvary"
@@ -43,13 +44,13 @@ gamepad = true
 glyphs = ["braille"]
 system_deps = ["libasound2", "libudev1"]
 
-# 100x30, scripted (asciiverse/record-preview.sh): the opening, the title,
-# mission 1's briefing, the supertank driving up the road at Al Basrah and
-# shelling the first turret, the follow view, the strategy map; the still
-# is the turret going up in the follow view
+# 100x30, scripted (asciiverse/record-preview.sh): the title, mission 1's
+# briefing, the road at Al Basrah from above and from behind the tank,
+# Giza's pyramids, the lake where the Nephilim wake; the still is the first
+# of them standing up
 [media]
 cast = "asciiverse/calvary.cast"
-thumbnail_at = 25.0
+thumbnail_at = 35.0
 
 [release]
 source = "github"

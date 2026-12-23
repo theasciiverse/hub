@@ -7,8 +7,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asciiverse</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="vendor/asciinema-player/asciinema-player.css">
 <link rel="stylesheet" href="css/site.css">
 </head>
@@ -115,7 +114,10 @@
 
   // ---- more like this ----
   const more = el(`<section class="sect"><div class="sect-head"><h2>More like this</h2></div><div class="grid"></div></section>`);
-  titles.filter(x => x.id !== t.id).slice(0, 3).forEach(x => {
+  // most topics in common first, the same genre counting double
+  const mine = new Set(t.topics || []);
+  const alike = x => (x.topics || []).filter(w => mine.has(w)).length + (x.genre && x.genre === t.genre ? 2 : 0) + (x.kind === t.kind ? 0.5 : 0);
+  titles.filter(x => x.id !== t.id && x.cast_url).sort((a, b) => alike(b) - alike(a) || a.title.localeCompare(b.title)).slice(0, 3).forEach(x => {
     const c = el(`<a class="cap" href="${titleUrl(x.id)}"></a>`);
     const tl = corners(tile(x), x);
     c.append(tl);

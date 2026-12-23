@@ -164,8 +164,6 @@ change a front picture, change `thumbnail_at`.
 - Production build: static pages generated from `catalog.json` (for links
   and search engines) instead of rendering in the browser. Generator not
   chosen.
-- Thumbnails: a live player per tile is heavy for a big catalog. Option:
-  hub renders each still frame to SVG at catalog build time.
 - `featured`, `old` and `duration` are mockup-only fields; `old` and
   `featured` need a home in hub (manual curation, per SCHEMA.md).
 - How `av` itself is installed: a one-line installer, Oh My Zsh style
@@ -200,3 +198,24 @@ neither half starts out empty; it can be split if art collections grow.
 It has a tab between Programs and Movies and an "Art & Demos" shelf on the home page under
 Text adventures. The store page's subnav tab and breadcrumb now follow the
 title's kind (they were always Games).
+
+## Page weight, and what Home opens with (2026-12-23)
+
+Home fetched 104 MB in its first nine seconds: every tile loaded its whole
+recording to show one still, and casts went out uncompressed.
+
+- **Stills are pictures.** `tools/posters.py` renders each title's still, the
+  whole terminal at 1200x864, to `/t/<id>/poster.png`; `tile()` in
+  `js/site.js` shows it and fetches the recording only once the pointer rests
+  on it. Served without the pictures (`dev/serve.py`), tiles draw the still
+  with the player as before.
+- **Casts are sent as text** (`_headers`), which Cloudflare compresses.
+- **Fonts from here:** `css/fonts.css` and `fonts/IBMPlex*`, no Google Fonts,
+  so a visit talks to nobody else.
+- **Shelves** open with a hand-picked few (`PICKS` in `index.html`), the rest
+  A to Z; what an earlier row already opened with steps back. Programs and
+  Movies have shelves of their own.
+- A line of facts under the banner: one command, no account, checked
+  downloads, open source.
+- **"More like this"** on a title's page goes by shared topics and genre.
+- **Link card** `img/og.png`: made from `dev/og.html`.

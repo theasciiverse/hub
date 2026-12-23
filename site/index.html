@@ -7,8 +7,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asciiverse</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="vendor/asciinema-player/asciinema-player.css">
 <link rel="stylesheet" href="css/site.css">
 </head>
@@ -39,6 +38,12 @@
     </div></section>`);
   main.append(banner);
   mountPlayer(banner.querySelector("#av-demo"), "casts/av-demo.cast", { ...PLAYER_OPTS, autoPlay: true, loop: true });
+
+  main.append(el(`<div class="plain-facts">
+    <div><b>One command</b>av finds, installs, updates and starts everything here, in the terminal you already have.</div>
+    <div><b>No account</b>Nothing to sign up for. Your library and wishlist stay on your machine.</div>
+    <div><b>Checked downloads</b>Every archive must match its SHA-256 before av unpacks it.</div>
+    <div><b>Open source</b><a href="https://github.com/theasciiverse/av">av</a> and <a href="https://github.com/theasciiverse/hub">this catalog</a> are on GitHub. New titles arrive by pull request.</div></div>`));
 
   // ---- featured carousel ----
   const featured = titles.filter(t => t.featured).sort((a, b) => a.featured - b.featured);
@@ -120,14 +125,34 @@
 
   // ---- topic shelves ----
   const has = (t, ...words) => words.some(w => t.genre === w || (t.topics || []).includes(w));
+  // what each shelf opens with, the rest A to Z after it; a title seen on
+  // an earlier shelf's first page steps back, so every row starts fresh
+  const PICKS = {
+    old: ["prince-of-braille", "zzt", "nethack", "beneath-a-typographic-sky", "glider-pro", "freedoom", "lost-kroz", "super-trek", "netrek", "rogue"],
+    own: ["sleighride", "calvary", "halfball", "marble-recovery", "freefall", "aftershock", "braillestorm", "icewire", "armoured-commander", "westering"],
+    puzzle: ["ohm", "tessera", "rattys-cube", "twistty", "sigpipe", "puzzletea", "mobius-chess"],
+    platformers: ["entity", "ceres", "asciiportal", "termtrack", "cursed-platformer"],
+    together: ["tetrix", "panzer", "tspace", "uxo", "torched", "sworn", "sshattrick", "nard"],
+    arcade: ["rusty-pinball", "ascii-patrol", "brickspire", "kaiku", "shoot-em", "aquest", "moraen", "1d-pong"],
+  };
+  const seen = new Set();
+  function arrange(list, picks) {
+    const rank = t => { const i = picks.indexOf(t.id); return i < 0 ? picks.length : i; };
+    const sorted = [...list].sort((a, b) => rank(a) - rank(b) || a.title.localeCompare(b.title));
+    const out = [...sorted.filter(t => !seen.has(t.id)), ...sorted.filter(t => seen.has(t.id))];
+    out.slice(0, 5).forEach(t => seen.add(t.id));
+    return out;
+  }
+  const fresh = freshest(catalog);
+  fresh.slice(0, 5).forEach(t => seen.add(t.id));
   const shelves = [
-    ["FRESH! Just arrived", "new to Asciiverse in the last 30 days, newest first", freshest(catalog)],
-    ["OLD! Classics, rebuilt", "restorations and ports of games that earned their place", titles.filter(t => t.old)],
-    ["Originals and homages", "made for the terminal", titles.filter(t => !t.old)],
-    ["Puzzle", "think first, then move", titles.filter(t => has(t, "puzzle"))],
-    ["Platformers", "run, jump, fall, again", titles.filter(t => has(t, "platformer"))],
-    ["Play together", "on one keyboard or across the LAN", titles.filter(t => has(t, "multiplayer", "lan", "hot-seat"))],
-    ["Action and arcade", "quick hands", titles.filter(t => has(t, "action", "arcade", "artillery", "pinball", "runner", "racing"))],
+    ["FRESH! Just arrived", "new to Asciiverse in the last 30 days, newest first", fresh],
+    ["OLD! Classics, rebuilt", "restorations and ports of games that earned their place", arrange(titles.filter(t => t.old), PICKS.old)],
+    ["Originals and homages", "made for the terminal", arrange(titles.filter(t => !t.old), PICKS.own)],
+    ["Puzzle", "think first, then move", arrange(titles.filter(t => has(t, "puzzle")), PICKS.puzzle)],
+    ["Platformers", "run, jump, fall, again", arrange(titles.filter(t => has(t, "platformer")), PICKS.platformers)],
+    ["Play together", "on one keyboard or across the LAN", arrange(titles.filter(t => has(t, "multiplayer", "lan", "hot-seat")), PICKS.together)],
+    ["Action and arcade", "quick hands", arrange(titles.filter(t => has(t, "action", "arcade", "artillery", "pinball", "runner", "racing")), PICKS.arcade)],
   ];
   for (const [title, sub, list] of shelves) if (list.length) main.append(shelf(title, sub + ` · ${list.length}`, list, "games.html"));
 
@@ -153,10 +178,10 @@
   });
   main.append(mudSect);
 
-  main.append(el(`<section class="sect"><div class="soon-pair">
-    <a class="soon-card" href="programs.html"><h3>Programs</h3><p>Terminal tools and toys: utilities, players and editors that live in the terminal.</p><span>coming</span></a>
-    <a class="soon-card" href="movies.html"><h3>Movies</h3><p>ASCII films and animations, made to be watched in a terminal.</p><span>coming</span></a>
-  </div></section>`));
+  for (const [kind, title, sub, page] of [["program", "Programs", "tools and toys that live in the terminal", "programs.html"], ["movie", "Movies", "films made to be watched in a terminal", "movies.html"]]) {
+    const list = catalog.filter(t => t.kind === kind);
+    if (list.length) main.append(shelf(title, `${sub} · ${list.length}`, list, page));
+  }
 
   app.append(footer());
 })();

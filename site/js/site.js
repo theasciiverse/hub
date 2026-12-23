@@ -134,13 +134,39 @@ function freshest(list) {
   return list.filter(isFresh).sort((a, b) => b.added.localeCompare(a.added) || a.title.localeCompare(b.title));
 }
 
+// The still is the picture the site build renders for every title
+// (tools/posters.py), so a page of tiles fetches small pictures and not the
+// recordings behind them, which run to 25 MB; the recording comes when the
+// pointer does. Other moments (`at`), and a site served without the
+// pictures, draw the still with the player as before.
 function tile(t, { hover = true, at } = {}) {
   const box = el(`<div class="term fixed"></div>`);
   const still = at ?? t.thumbnail_at ?? 5;
-  mountPlayer(box, t.cast_url, { ...PLAYER_OPTS, fit: "both", poster: "npt:" + still, loop: true });
+  const opts = { ...PLAYER_OPTS, fit: "both", poster: "npt:" + still, loop: true };
+  const pictured = still === (t.thumbnail_at ?? 5) && t.cast_url;
+  if (pictured) {
+    const v = /[?&]v=([^&]+)/.exec(t.cast_url)?.[1] || "";
+    const img = el(`<img class="still" loading="lazy" decoding="async" alt="" src="/t/${encodeURIComponent(t.id)}/poster.png?v=${esc(v)}-${esc(still)}">`);
+    img.addEventListener("error", () => { img.remove(); if (!box.player) mountPlayer(box, t.cast_url, opts); });
+    box.append(img);
+  } else mountPlayer(box, t.cast_url, opts);
   if (hover) {
     let started = false;
+    // a pointer only passing over fetches nothing
+    let wait;
+    box.addEventListener("pointerleave", () => clearTimeout(wait));
     box.addEventListener("pointerenter", () => {
+      if (!box.player && box.querySelector("img.still")) {
+        wait = setTimeout(() => {
+          const layer = el(`<div class="over"></div>`);
+          box.append(layer);
+          box.player = AsciinemaPlayer.create(t.cast_url, layer, { ...opts, poster: undefined, autoPlay: true, startAt: still });
+          box.player.addEventListener("playing", () => { layer.classList.add("on"); if (!box.matches(":hover")) box.player.pause(); });
+          started = true;
+          box.classList.add("live");
+        }, 180);
+        return;
+      }
       const p = box.player; if (!p) return;
       box.classList.add("live");
       if (!started) { p.seek(still).then(() => p.play()); started = true; } else p.play();

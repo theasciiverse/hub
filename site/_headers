@@ -7,8 +7,14 @@
 /catalog.json
   Cache-Control: public, max-age=300
 
+# (as text, so Cloudflare compresses them, to about a sixth; a .cast has no
+# type of its own and went out as raw bytes)
 /casts/*
+  Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=86400
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
 
 /install.sh
   Content-Type: text/plain; charset=utf-8

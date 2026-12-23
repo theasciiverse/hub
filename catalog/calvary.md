@@ -8,11 +8,18 @@ what she found in them.
 
 You drive the supertank yourself: shell towers from across the water,
 lock the turret on what moves, rearm at your HQ, and earn upgrades for
-your next tank with every kill. Behind you the garage builds the army
+your next tank with every kill. Mind your aim, because a blast does not ask
+whose side you are on. Behind you the garage builds the army
 and sends it down the roads to the enemy: peon tanks, rocket tanks,
 electric cars, trikes, engineers that take banks and towers, bridgers
 that lay themselves across a gap. Junctions decide where they go, and you
-switch them. Banks fill crates of money, and planes fly them home.
+switch them. Banks fill crates of money, and planes fly them home. What
+you destroy sometimes leaves a crate behind: armor, shells, a rocket, cash.
+
+Watch it from above, from the strategy map, from behind the tank or from its
+turret. The last two are real 3D, built from the original game's own models
+and drawn in colored characters: hills hide what is behind them, buildings
+burn down to ruins, and wreckage bounces.
 
 **Act I, The Incursion**, seven missions through Iraq:
 
@@ -55,7 +62,7 @@ switch them. Banks fill crates of money, and planes fly them home.
 
 - **Berlin:** the Order's empty command, taken by an engineer
 - **The Baltic crossing:** trucks over sea ice that breaks under shellfire
-- **Helsinki:** the Finns join the fight for the harbour city
+- **Helsinki:** the Finns join the fight for the harbor city
 - **The Finnish lakes:** six narrows to bridge, the Europeans on the far shores
 - **Lapland:** the polar night, and two factories hidden in the fells
 - **The fjord:** one road on a ledge, and the Order's own supertank
@@ -64,17 +71,15 @@ switch them. Banks fill crates of money, and planes fly them home.
 
 **Act V, Golgotha**, the last five, home to Jerusalem:
 
-- **Cyprus:** take Limassol harbour for the last voyage
+- **Cyprus:** take Limassol harbor for the last voyage
 - **Jaffa:** the landing, with all three armies waiting
 - **The walls of Jerusalem:** hold the Old City without firing on its holy places
 - **The dig:** engineers clear Calloway's trench down to her chamber
 - **Beneath the place of the skull:** the keyhole, and what comes up out of it
 
 Golgotha's own levels are on the title menu too: a battle on the Greek
-coast, a skirmish in a Swiss valley, a walled town in Egypt. Play from
-above, from the strategy map with its road network, from behind the
-supertank in the follow view, or from its turret in first person, with
-the original's music and radio voices.
+coast, a skirmish in a Swiss valley, a walled town in Egypt. All of it
+plays to the original's fifteen pieces of music and its radio voices.
 
 ## Controls
 
@@ -83,7 +88,7 @@ the original's music and radio voices.
 - **Space** main gun, **F** machine gun, **Enter** rockets; or the mouse:
   the turret follows the pointer, the left button fires
 - **1** to **8** build at the garage, **V** a bridger, **9** **0** **B**
-  aircraft
+  aircraft, **P** a money plane, **N** a spare supertank
 - **J** switches the nearest junction (or click it); click or drag to
   select units, right-click to send them; **G** rally, **X** hold, **R**
   back to the road
@@ -97,6 +102,8 @@ the original's music and radio voices.
 - `calvary --no-intro`: straight to the title
 - `calvary --edit maps/x.cmap`: the map editor
 - `calvary --mute`: no sound
+- **F7** changes how the picture is drawn, from half blocks to octants and a
+  fine mosaic, for terminals whose font has them; **F3** the game speed
 
 ## History
 

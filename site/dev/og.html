@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8">
+<!-- The site's link-preview card, img/og.png, 1200x630: stills of the catalog
+     behind the name. Needs the stills: serve a built public/ folder with dev/ in it,
+     open /dev/og.html at 1200x630 in headless Chrome and keep the screenshot. -->
+<link rel="stylesheet" href="/css/fonts.css"><link rel="stylesheet" href="/css/site.css">
+<style>
+body{margin:0;width:1200px;height:630px;overflow:hidden;background:#06080b;position:relative}
+.wall{position:absolute;inset:-14px -20px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.wall img{width:100%;aspect-ratio:50/36;object-fit:cover;display:block}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,8,11,.05) 0 24%,rgba(6,8,11,.92) 35% 56%,rgba(6,8,11,.1) 72%)}
+.card{position:absolute;left:0;right:0;top:218px;text-align:center}
+.card .logo{font-size:29px;line-height:1.02;display:inline-block;white-space:pre}
+.card p{margin:20px 0 0;font:600 30px/1.3 var(--font-mono);color:#d5dbe1}.card p em{color:#ffb000;font-style:normal}
+</style>
+<div class="wall"></div><div class="shade"></div>
+<div class="card"><div class="logo" id="l"></div><p><em>Take back</em> your terminal.</p></div>
+<script src="/js/site.js"></script>
+<script>
+document.getElementById("l").textContent=LOGO;
+const ids="calvary sleighride zzt aftershock marble-recovery prince-of-braille halfball glider-pro rusty-pinball armoured-commander entity freefall ascii-patrol twistty nethack braillestorm beneath-a-typographic-sky panzer ohm shoot-em".split(" ");
+document.querySelector(".wall").innerHTML=ids.map(i=>`<img src="/t/${i}/poster.png">`).join("");
+</script>
