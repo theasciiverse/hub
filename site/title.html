@@ -40,6 +40,7 @@
   const box = el(`<div class="term live"></div>`);
   top.querySelector(".left").append(box);
   main.append(top);
+  const mud = t.kind === "mud";
   const player = AsciinemaPlayer.create(t.cast_url, box, { ...PLAYER_OPTS, controls: true, autoPlay: true, loop: true });
   const ctl = el(`<div class="player-ctl"><div class="strip"></div></div>`);
   const d = t.duration || 30;
@@ -58,7 +59,13 @@
   corners(still, t);
   side.append(still);
   side.append(el(`<p class="one">${esc(t.description)}</p>`));
-  side.append(el(`<dl class="facts">
+  if (mud) side.append(el(`<dl class="facts">
+      <dt>Since</dt><dd>${esc(t.since)}</dd>
+      <dt>Theme</dt><dd>${esc(t.theme)}</dd>
+      ${t.language ? `<dt>Language</dt><dd>${esc(t.language)}</dd>` : ""}
+      <dt>Address</dt><dd class="mono">${esc(t.connect.host)} ${esc(t.connect.port)}</dd>
+      ${t.website ? `<dt>Website</dt><dd><a href="${esc(t.website)}">${esc(new URL(t.website).host.replace(/^www\./, ""))}</a></dd>` : ""}</dl>`));
+  else side.append(el(`<dl class="facts">
       <dt>Version</dt><dd class="mono">${esc(t.version)}</dd>
       <dt>Updated</dt><dd>${esc((t.updated_at || "").slice(0, 10))}</dd>
       <dt>Developer</dt><dd><a href="${esc(t.developer?.url)}">${esc(t.developer?.name)}</a></dd>
@@ -71,17 +78,24 @@
   // ---- main column + sidebar ----
   const body = el(`<div class="app-main"><div class="col"></div><aside></aside></div>`);
   const col = body.querySelector(".col");
-  const get = el(`<div class="getbox"><span class="free">FREE</span><h2>Get ${esc(t.title)}</h2>
+  const get = mud ? el(`<div class="getbox"><span class="free">FREE</span><h2>Connect to ${esc(t.title)}</h2>
+    <p>Open it from av, or connect from any terminal or MUD client.</p></div>`)
+    : el(`<div class="getbox"><span class="free">FREE</span><h2>Get ${esc(t.title)}</h2>
     <p>Install and launch it with av. Updates are checked for you and only applied when you say so.</p></div>`);
-  get.append(installLine(t));
+  get.append(mud ? mudConnect(t) : installLine(t));
   const plats = Object.entries(t.platforms || {});
-  get.append(el(`<div class="alt">or download directly: ${plats.map(([k, v]) => `<a href="${esc(v.url)}">${esc(k)}</a>`).join(" · ") || "no builds yet"}</div>`));
+  if (!mud) get.append(el(`<div class="alt">or download directly: ${plats.map(([k, v]) => `<a href="${esc(v.url)}">${esc(k)}</a>`).join(" · ") || "no builds yet"}</div>`));
   col.append(get);
   const pv = provenance(t);
   if (pv) col.append(pv);
   col.append(el(`<article class="page">${renderPage(t.page || "")}</article>`));
 
+  // a MUD runs on its own server: nothing here about terminals or builds
   const aside = body.querySelector("aside");
+  if (mud) aside.append(el(`<div class="box links"><h3>Links</h3>
+    ${t.website ? `<a href="${esc(t.website)}">Its own website</a>` : ""}
+    <a href="muds.html">All MUDs, and clients to play them with</a></div>`));
+  else {
   const r = t.requires || {};
   const mt = t.min_terminal || {};
   aside.append(el(`<div class="box"><h3>Terminal requirements</h3><ul class="req">
@@ -101,6 +115,7 @@
     ${t.repo ? `<a href="https://github.com/${esc(t.repo)}/releases">Release notes</a>` : ""}
     ${t.funding ? `<a href="${esc(t.funding)}">Support the developer</a>` : ""}
     ${t.repo ? `<a href="https://github.com/${esc(t.repo)}/issues">Report a problem</a>` : ""}</div>`));
+  }
   main.append(body);
 
   // ---- the rest of its collection ----
@@ -114,16 +129,21 @@
 
   // ---- more like this ----
   const more = el(`<section class="sect"><div class="sect-head"><h2>More like this</h2></div><div class="grid"></div></section>`);
-  // most topics in common first, the same genre counting double
+  // The site build ranks them (related() in tools/build_pages.py) and leaves
+  // the ids on the page; without them, most topics in common first, the same
+  // genre counting double.
   const mine = new Set(t.topics || []);
   const alike = x => (x.topics || []).filter(w => mine.has(w)).length + (x.genre && x.genre === t.genre ? 2 : 0) + (x.kind === t.kind ? 0.5 : 0);
-  titles.filter(x => x.id !== t.id && x.cast_url).sort((a, b) => alike(b) - alike(a) || a.title.localeCompare(b.title)).slice(0, 3).forEach(x => {
+  const built = (document.body.dataset.related || "").split(" ").map(id => titles.find(x => x.id === id)).filter(Boolean);
+  const near = built.length ? built : titles.filter(x => x.id !== t.id && x.cast_url).sort((a, b) => alike(b) - alike(a) || a.title.localeCompare(b.title)).slice(0, 12);
+  near.slice(0, 3).forEach(x => {
     const c = el(`<a class="cap" href="${titleUrl(x.id)}"></a>`);
     const tl = corners(tile(x), x);
     c.append(tl);
     c.append(el(`<div class="cap-body"><h4>${esc(x.title)}</h4><p>${esc(x.description)}</p><div class="cap-foot"><span class="genre">${esc(x.genre || x.kind)}</span><span class="plat">${platformsLabel(x)}</span></div></div>`));
     more.querySelector(".grid").append(c);
   });
+  if (near.length > 3) more.append(el(`<div class="coll-list more-list">${near.slice(3).map(x => `<a class="tag" href="${titleUrl(x.id)}">${esc(x.title)}</a>`).join("")}</div>`));
   main.append(more);
   app.append(footer());
 })();

@@ -531,8 +531,16 @@ function mudCard(m) {
   return c;
 }
 
+// How to connect to a MUD without av: telnet, and TLS where the world has it.
+function mudConnect(m) {
+  const tls = m.connect.tls_port;
+  const opts = [];
+  if (tls) opts.push(["openssl", `openssl s_client -quiet -connect ${m.connect.host}:${tls}`, "Connects without a MUD client."]);
+  opts.push(["telnet", `telnet ${m.connect.host} ${m.connect.port}`, "Works for every MUD. On Windows, turn on the Telnet Client in Windows Features first."]);
+  return tabbedInstall(opts);
+}
+
 function mudDetail(m) {
-  const addr = `${m.connect.host} ${m.connect.port}`;
   const d = el(`<section class="lib-detail">
     ${m.cast_url ? `<div class="lib-hero"><div class="term live"></div></div>` : `<div class="mud-hero"><span class="yr">online since ${m.since || "?"}</span><span class="nm">${esc(m.title)}</span><span class="th">${esc(m.theme || "")}</span></div>`}
     <div class="lib-bar">
@@ -546,11 +554,7 @@ function mudDetail(m) {
   </section>`);
   // the greeting draws once and stays, like connecting for real; no replay loop
   if (m.cast_url) mountPlayer(d.querySelector(".lib-hero .term"), m.cast_url, { ...PLAYER_OPTS, autoPlay: true, loop: false });
-  const tls = m.connect.tls_port;
-  const opts = [];
-  if (tls) opts.push(["openssl", `openssl s_client -quiet -connect ${m.connect.host}:${tls}`, "Connects without a MUD client."]);
-  opts.push(["telnet", `telnet ${addr}`, "Works for every MUD. On Windows, turn on the Telnet Client in Windows Features first."]);
-  d.querySelector(".slot").replaceWith(tabbedInstall(opts));
+  d.querySelector(".slot").replaceWith(mudConnect(m));
   return d;
 }
 

@@ -12,6 +12,8 @@ HTML alone holds no game text; this writes it in:
   over it as before (it removes the static text in header())
 - the same kind of text, a list of every title with a link to its page, in
   the home page and the category pages, plus their meta and link-preview tags
+- the text of History, Get av, Submit and Support, read back from headless
+  Chrome (needs google-chrome, as posters.py does)
 - sitemap.xml and robots.txt
 
 Link previews use public/t/<id>/poster.png when tools/posters.sh made one,
@@ -22,7 +24,14 @@ else img/og.png.
 import html
 import json
 import re
+import subprocess
 import sys
+import tempfile
+import threading
+from collections import Counter
+from functools import partial
+from html.parser import HTMLParser
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 SITE = "https://asciiverse.sh"
@@ -139,13 +148,43 @@ def set_app(doc, static):
     return doc.replace('<main id="app"></main>', f'<main id="app"><div class="static">{static}</div></main>', 1)
 
 
-def title_list(titles):
+def title_list(titles, ordered=False):
     items = "".join(f'<li><a href="/t/{e(t["id"])}/">{e(t["title"])}</a>: {e(t.get("description", ""))}</li>'
-                    for t in sorted(titles, key=lambda t: t["title"].lower()))
+                    for t in (titles if ordered else sorted(titles, key=lambda t: t["title"].lower())))
     return f"<ul>{items}</ul>"
 
 
-def title_page(t, template, image, collections):
+def related(t, titles, n=12):
+    """Titles like this one, best first: topics in common, the same genre
+    counting double, the same kind breaking near ties (more for a MUD, whose
+    topics are shared with half the games). Equal scores go round the
+    alphabet from this title on, so every page is linked from others."""
+    mine, order = set(t.get("topics") or []), sorted(titles, key=lambda x: x["title"].lower())
+    at = next(i for i, x in enumerate(order) if x["id"] == t["id"])
+    ranked = []
+    for i, x in enumerate(order):
+        if i == at or not x.get("cast_url"):
+            continue
+        score = (len(mine & set(x.get("topics") or [])) + (2 if x.get("genre") and x["genre"] == t.get("genre") else 0)
+                 + ((3 if t["kind"] == "mud" else 0.5) if x["kind"] == t["kind"] else 0))
+        ranked.append((-score, (i - at) % len(order), x))
+    return [x for _, _, x in sorted(ranked, key=lambda r: r[:2])[:n]]
+
+
+def all_related(titles):
+    """{id: related titles} for the whole catalog. A title few others name is
+    added to the lists of the three it is closest to, so none is a dead end."""
+    near = {t["id"]: related(t, titles) for t in titles}
+    named = Counter(x["id"] for xs in near.values() for x in xs)
+    for t in titles:
+        if named[t["id"]] < 3:
+            for x in near[t["id"]][:3]:
+                if t not in near[x["id"]]:
+                    near[x["id"]].append(t)
+    return near
+
+
+def title_page(t, template, image, collections, titles, near):
     tid = t["id"]
     url = f"{SITE}/t/{tid}/"
     kind = t.get("kind", "game")
@@ -166,21 +205,24 @@ def title_page(t, template, image, collections):
                         "name": dev["name"], **({"url": dev["url"]} if dev.get("url") else {})}
     if t.get("genre"):
         ld["genre"] = t["genre"]
-    if t.get("year"):
-        ld["dateCreated"] = str(t["year"])
+    if t.get("year") or t.get("since"):
+        ld["dateCreated"] = str(t.get("year") or t["since"])
     if t.get("license"):
         ld["license"] = t["license"]
     if t.get("repo"):
         ld["codeRepository"] = f'https://github.com/{t["repo"]}'
     jsonld = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     doc = set_head(template, '<base href="/">\n' + head_tags(name, desc, url, image, jsonld))
-    doc = doc.replace("<body>", f'<body data-id="{e(tid)}">', 1)
+    doc = doc.replace("<body>", f'<body data-id="{e(tid)}" data-related="{e(" ".join(x["id"] for x in near))}">', 1)
 
     page = KIND_PAGE.get(kind, "games.html")
     parts = [f'<p class="crumbs"><a href="/">Asciiverse</a> › <a href="/{page}">{e(kind)}s</a>'
              + (f' › {e(t["genre"])}' if t.get("genre") else "") + f' › {e(t["title"])}</p>',
              f'<h1>{e(t["title"])}</h1>', f'<p class="one">{e(desc)}</p>',
              f'<p>Install and play it with av: <code>av install {e(tid)}</code></p>']
+    if kind == "mud":
+        c = t["connect"]
+        parts[-1] = f'<p>Open it from av, or connect from any terminal or MUD client: <code>telnet {e(c["host"])} {c["port"]}</code></p>'
     if t.get("page"):
         parts.append(f'<article class="page">{render_page(t["page"])}</article>')
     if t.get("provenance"):
@@ -196,6 +238,16 @@ def title_page(t, template, image, collections):
         facts.append('<li>Edition: Asciiverse edition</li>')
     if t.get("year"):
         facts.append(f'<li>First released: {e(str(t["year"]))}</li>')
+    if t.get("since"):
+        facts.append(f'<li>Online since: {e(str(t["since"]))}</li>')
+    if t.get("theme"):
+        facts.append(f'<li>Theme: {e(t["theme"])}</li>')
+    if t.get("language"):
+        facts.append(f'<li>Language: {e(t["language"])}</li>')
+    if kind == "mud" and t["connect"].get("tls_port"):
+        facts.append(f'<li>TLS port: {t["connect"]["tls_port"]}</li>')
+    if t.get("website"):
+        facts.append(f'<li>Website: <a href="{e(t["website"])}">{e(t["website"])}</a></li>')
     if t.get("genre"):
         facts.append(f'<li>Genre: {e(t["genre"])}</li>')
     if oses:
@@ -207,9 +259,139 @@ def title_page(t, template, image, collections):
     parts.append("<ul>" + "".join(facts) + "</ul>")
     coll = t.get("collection")
     if coll and coll in collections:
-        parts.append(f'<p>Part of {e(collections[coll].get("name", coll))}.</p>')
+        others = [x for x in titles if x.get("collection") == coll and x["id"] != tid]
+        parts.append(f'<h2>Also in {e(collections[coll].get("name", coll))}</h2>' + title_list(others))
+    parts.append("<h2>More like this</h2>" + title_list(near, ordered=True))
     static = '<div class="wrap">' + "\n".join(parts) + "</div>"
     return set_app(doc, static)
+
+
+class Plain(HTMLParser):
+    """A drawn page's <main id="app"> as plain HTML: headings, paragraphs,
+    lists, links and code; without the header, footer, players, buttons and
+    everything else that only works as a live page."""
+    KEEP = {"h1", "h2", "h3", "h4", "p", "ul", "ol", "li", "a", "code", "strong", "b", "em", "i"}
+    BLOCK = {"h1", "h2", "h3", "h4", "p", "ul", "ol", "li"}
+    INLINE = {"span", "small", "label", "br"}
+    VOID = {"br", "img", "input", "hr", "meta", "link", "source", "wbr"}
+    DROP = {"script", "style", "button", "svg", "video", "input", "canvas", "iframe", "pre"}
+    DROP_CLASS = {"site-head", "foot", "term", "ap-wrapper", "ap-player", "static"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.stack, self.skip, self.on, self.loose = [], [], 0, False, False
+        self.href, self.linked = None, False   # a link opens at its first text
+
+    def close_link(self):
+        if self.linked:
+            self.out.append("</a> ")
+            self.href, self.linked = None, False
+
+    def close_loose(self):
+        self.close_link()
+        if self.loose:
+            self.out.append("</p>")
+            self.loose = False
+
+    def open_loose(self):
+        if not self.loose and not any(t in self.BLOCK - {"ul", "ol"} for t in self.stack):
+            self.out.append("<p>")
+            self.loose = True
+
+    def start_text(self):
+        self.open_loose()
+        if self.href and not self.linked:
+            self.out.append(f'<a href="{e(self.href)}">')
+            self.linked = True
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if not self.on:
+            self.on = tag == "main" and a.get("id") == "app"
+            return
+        if tag in self.VOID:
+            if not self.skip:
+                self.out.append(" ")
+            return
+        if self.skip or tag in self.DROP or self.DROP_CLASS & set((a.get("class") or "").split()):
+            self.skip += 1
+            return
+        self.stack.append(tag)
+        if tag in self.BLOCK or tag not in self.KEEP | self.INLINE:
+            self.close_loose()
+        if tag == "a":
+            href = re.sub(r"^(?!https?:)/?([\w-]+)\.html", r"/\1", a.get("href") or "")
+            self.href = "/" if href == "/index" else href
+        elif tag in self.KEEP:
+            if tag not in self.BLOCK:
+                self.start_text()
+            self.out.append(f"<{tag}>")
+        else:
+            self.out.append(" ")
+
+    def handle_endtag(self, tag):
+        if not self.on or tag in self.VOID:
+            return
+        if self.skip:
+            self.skip -= 1
+            return
+        if not self.stack:
+            self.on = False        # </main>
+            self.close_loose()
+            return
+        self.stack.pop()
+        if tag == "a":
+            self.close_link()
+            self.href = None
+        elif tag in self.KEEP:
+            if tag in self.BLOCK:
+                self.close_link()
+            self.out.append(f"</{tag}>")
+        elif tag not in self.INLINE:
+            self.close_loose()
+        else:
+            self.out.append(" ")
+
+    def handle_data(self, data):
+        if not self.on or self.skip:
+            return
+        if data.strip():
+            self.start_text()
+        self.out.append(e(data))
+
+    def text(self):
+        s = "".join(self.out)
+        for _ in range(3):
+            s = re.sub(r"<(\w+)>\s*</\1>", "", s)
+        return re.sub(r"\s+", " ", s).strip()
+
+
+def drawn_pages(public, names):
+    """The text of the pages a script draws (History, Get av, ...), so that it
+    is in the HTML before the script runs. Each is opened in headless Chrome
+    and read back, so there is one copy of the words: the page's own. A page
+    that comes back all but empty stops the build."""
+    quiet = type("Quiet", (SimpleHTTPRequestHandler,), {"log_message": lambda *a: None})
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(quiet, directory=str(public)))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    out = {}
+    try:
+        for name in names:
+            with tempfile.TemporaryDirectory() as profile:
+                dom = subprocess.run(["google-chrome", "--headless=new", "--disable-gpu", "--no-sandbox",
+                                      f"--user-data-dir={profile}", "--virtual-time-budget=8000", "--dump-dom",
+                                      f"http://127.0.0.1:{server.server_port}/{name}"],
+                                     capture_output=True, text=True, timeout=90).stdout
+            p = Plain()
+            p.feed(dom)
+            out[name] = p.text()
+            words = len(re.sub(r"<[^>]+>", " ", out[name]).split())
+            if words < 100:
+                raise SystemExit(f"{name}: only {words} words came back from Chrome")
+            print(f"{name}: {words} words")
+    finally:
+        server.shutdown()
+    return out
 
 
 def page_url(name):
@@ -228,11 +410,12 @@ def main(public):
     default_image = f"{SITE}/img/og.png"
     urls = []
 
+    near = all_related(titles)
     for t in titles:
         d = public / "t" / t["id"]
         d.mkdir(parents=True, exist_ok=True)
         image = f'{SITE}/t/{t["id"]}/poster.png' if (d / "poster.png").exists() else default_image
-        (d / "index.html").write_text(title_page(t, template, image, collections))
+        (d / "index.html").write_text(title_page(t, template, image, collections, titles, near[t["id"]]))
         urls.append((f'{SITE}/t/{t["id"]}/', (t.get("updated_at") or t.get("added") or "")[:10]))
 
     for name, (kinds, h1, desc) in PAGES.items():
@@ -255,13 +438,15 @@ def main(public):
         newest = max((t.get("updated_at") or t.get("added") or "" for t in listed), default="")[:10]
         urls.append((url, newest))
 
+    drawn = drawn_pages(public, [n for n in OTHER_PAGES if (public / n).exists()])
     for name, desc in OTHER_PAGES.items():
         p = public / name
         if not p.exists():
             continue
         h1 = re.search(r"<title>(.*?)</title>", p.read_text(), re.S)
         title = h1.group(1) if h1 else "Asciiverse"
-        p.write_text(set_head(p.read_text(), head_tags(html.unescape(title), desc, page_url(name), default_image)))
+        doc = set_head(p.read_text(), head_tags(html.unescape(title), desc, page_url(name), default_image))
+        p.write_text(set_app(doc, f'<div class="wrap">{drawn[name]}</div>'))
         urls.append((page_url(name), ""))
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
