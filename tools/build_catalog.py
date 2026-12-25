@@ -343,6 +343,21 @@ def archives(release, id_):
     return out
 
 
+def java_archive(t, release, sums):
+    """{"java": ...} for a title whose manifest has [java]: its needs, and the
+    release's archive without a Java runtime, <id>-java.tar.gz. The value is
+    None when the release has no such archive, so av takes the full one."""
+    if "java" not in t:
+        return {}
+    name = f"{t['id']}-java.tar.gz"
+    a = next((a for a in release["assets"] if a["name"] == name), None)
+    if not a or name not in sums:
+        warn(f"{t['id']}: {release['tag_name']} has no {name} in its assets and SHA256SUMS; full archives only")
+        return {"java": None}
+    return {"java": {"min": t["java"]["min"], "modules": t["java"].get("modules", []),
+                     "url": a["browser_download_url"], "sha256": sums[name], "size": a["size"]}}
+
+
 def github_release(t):
     rels = [r for r in releases(t["repo"]) if archives(r, t["id"])]
     if not rels:
@@ -360,11 +375,12 @@ def github_release(t):
         platforms[target] = {"url": a["browser_download_url"], "sha256": sums[a["name"]], "size": a["size"]}
     if not platforms:
         raise ValueError(f"{t['repo']} {r['tag_name']}: no archive is listed in SHA256SUMS")
+    java = java_archive(t, r, sums)
     version = re.sub(r"^v(?=\d)", "", r["tag_name"])
     news = [{"version": re.sub(r"^v(?=\d)", "", x["tag_name"]),
              "date": (x.get("published_at") or "")[:10],
              "notes": (x.get("body") or "").strip()} for x in rels[:NEWS]]
-    return {"version": version, "updated_at": r.get("published_at"), "platforms": platforms, "news": news}
+    return {"version": version, "updated_at": r.get("published_at"), "platforms": platforms, "news": news} | java
 
 
 def direct_release(t):
@@ -433,6 +449,8 @@ def load_manifests():
                 errors.append(f"{id_}: release.source must be github or direct")
             elif src == "github" and not t.get("repo"):
                 errors.append(f"{id_}: release.source = \"github\" needs repo")
+            if "java" in t and (src != "github" or type(t["java"].get("min")) is not int):
+                errors.append(f"{id_}: [java] needs min, a whole number, and release.source = \"github\"")
         titles[id_] = t
     return titles, errors
 

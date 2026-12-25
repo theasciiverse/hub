@@ -94,6 +94,10 @@ thumbnail_at = 5.0              # seconds into the cast for the still frame
 #                               # the middle of the screen ("centre"). Used by
 #                               # brogue (100x34) and rebels-in-the-sky (160x48)
 
+[java]                         # optional: a Java title that also has an archive
+min = 17                       # without a Java runtime (see "Java titles" below);
+modules = ["java.base"]        # the oldest Java it runs on, and the modules it uses
+
 [release]
 source = "github"              # github | direct
 ```
@@ -109,6 +113,19 @@ The build reads the latest GitHub Release of `repo`. The release must have:
 Version, URLs, sizes, checksums and release notes are all taken from the
 release. The repo (or at least its releases) must be publicly readable:
 GitHub requires authentication to download assets from a private repo.
+
+#### Java titles
+
+Every archive of a Java title brings its own small Java runtime, so nobody
+has to install Java. Beside them a release may hold one more archive,
+`<id>-java.tar.gz`, without the runtime and listed in `SHA256SUMS` too: one
+for Linux and macOS alike, whose launcher uses the player's Java. With `[java]`
+in the manifest, `av` tests once per install or update whether the machine
+has a suitable Java, and then takes that archive. In any doubt it takes the
+full one. The Java is `$JAVA_HOME/bin/java`, then on macOS the one
+`/usr/libexec/java_home` names, then `java` on `PATH` (on macOS never
+`/usr/bin/java`): the first that runs and is `min` or newer. The launcher
+looks in the same order.
 
 ### `release.source = "direct"`
 
