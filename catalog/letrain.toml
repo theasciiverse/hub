@@ -43,6 +43,13 @@ mouse = false
 glyphs = ["braille"]
 system_deps = ["libasound2"]
 
+# letrain-java.tar.gz, for machines that have Java; without jsound it plays,
+# but silently
+[java]
+min = 17
+modules = ["java.base", "java.desktop", "java.naming", "java.prefs", "java.sql", "jdk.unsupported"]
+libraries = ["jsound"]
+
 # 100x30, asciiverse/record-preview.sh: a coal line on seed 1984
 [media]
 cast = "asciiverse/letrain.cast"

@@ -344,7 +344,7 @@ def archives(release, id_):
 
 
 def java_archive(t, release, sums):
-    """{"java": ...} for a title whose manifest has [java]: its needs, and the
+    """{"java_archive": ...} for a title whose manifest has [java]: its needs, and the
     release's archive without a Java runtime, <id>-java.tar.gz. The value is
     None when the release has no such archive, so av takes the full one."""
     if "java" not in t:
@@ -353,9 +353,10 @@ def java_archive(t, release, sums):
     a = next((a for a in release["assets"] if a["name"] == name), None)
     if not a or name not in sums:
         warn(f"{t['id']}: {release['tag_name']} has no {name} in its assets and SHA256SUMS; full archives only")
-        return {"java": None}
-    return {"java": {"min": t["java"]["min"], "modules": t["java"].get("modules", []),
-                     "url": a["browser_download_url"], "sha256": sums[name], "size": a["size"]}}
+        return {"java_archive": None}
+    return {"java_archive": {"min": t["java"]["min"], "modules": t["java"].get("modules", []),
+                             "libraries": t["java"].get("libraries", []),
+                             "url": a["browser_download_url"], "sha256": sums[name], "size": a["size"]}}
 
 
 def github_release(t):
@@ -499,6 +500,9 @@ def build_one(t, previous):
             return t
         rel = github_release(t) if t["release"]["source"] == "github" else direct_release(t)
         t.update(rel)
+        # the manifest's table; av 0.9.18 takes a `java` without a url for a broken
+        # title and hides it
+        t.pop("java", None)
         return t
     except Exception as e:
         old = previous.get(id_)

@@ -96,7 +96,8 @@ thumbnail_at = 5.0              # seconds into the cast for the still frame
 
 [java]                         # optional: a Java title that also has an archive
 min = 17                       # without a Java runtime (see "Java titles" below);
-modules = ["java.base"]        # the oldest Java it runs on, and the modules it uses
+modules = ["java.base"]        # the oldest Java it runs on, the modules it uses,
+libraries = ["jsound"]         # and the native libraries it needs from that Java
 
 [release]
 source = "github"              # github | direct
@@ -123,9 +124,13 @@ for Linux and macOS alike, whose launcher uses the player's Java. With `[java]`
 in the manifest, `av` tests once per install or update whether the machine
 has a suitable Java, and then takes that archive. In any doubt it takes the
 full one. The Java is `$JAVA_HOME/bin/java`, then on macOS the one
-`/usr/libexec/java_home` names, then `java` on `PATH` (on macOS never
-`/usr/bin/java`): the first that runs and is `min` or newer. The launcher
-looks in the same order.
+`/usr/libexec/java_home` names, then the first `java` on `PATH` (on macOS
+never `/usr/bin/java`): the first of these that runs and is `min` or newer.
+The launcher looks in the same order. That Java must list all of `modules`
+and have each of `libraries` in its own `lib` folder (`jsound` is
+`libjsound.so`, on macOS `libjsound.dylib`): some distributions' headless
+Java lists `java.desktop` without its sound library. In `catalog.json` this
+is the title's `java_archive`, which `av` reads from 0.9.19 on.
 
 ### `release.source = "direct"`
 
