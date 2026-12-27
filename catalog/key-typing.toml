@@ -1,0 +1,46 @@
+schema_version = 1
+id = "key-typing"
+kind = "game"
+title = "key"
+description = "A tiny typing test with a cat in the corner: race the clock, a word count or a famous quote in eight color themes, then watch your speed come up in bars and chase your personal best."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/key-typing"
+provenance = "12errh released key the day after Christmas 2026, a small native typing trainer after the website Monkeytype."
+changes = "PATCHES.md"
+topics = ["typing", "typing test", "wpm", "practice", "rust", "ratatui"]
+genre = "typing"
+new = true
+
+[developer]
+name = "12errh"
+url = "https://github.com/12errh/key"
+
+# a fork of upstream at 6bc6cf7 (2026-12-27, after 0.1.1), with a session log
+[upstream]
+name = "12errh"
+url = "https://github.com/12errh/key"
+git = "https://github.com/12errh/key.git"
+
+[exec]
+game = "key"
+
+# smaller than this it only says how big it needs to be
+[min_terminal]
+cols = 60
+rows = 20
+
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: the themes, 25 words and a quote
+# typed by asciiverse/drive.py, each with its results; 54 s, the still is
+# the first results
+[media]
+cast = "asciiverse/key-typing.cast"
+thumbnail_at = 29.0
+
+[release]
+source = "github"
