@@ -35,7 +35,8 @@ import tomllib
 
 HUB = pathlib.Path(__file__).resolve().parent.parent
 CATALOG = HUB / "catalog"
-CACHE = pathlib.Path(os.environ.get("XDG_CACHE_HOME", pathlib.Path.home() / ".cache")) / "asciiverse" / "upstream"
+# in this repository's own git-ignored work folder, never ~/.cache
+CACHE = pathlib.Path(__file__).resolve().parent.parent / "work" / "upstream"
 OURS_URL = os.environ.get("OURS_URL", "git@github.com:")
 TIMEOUT = 900
 ENV = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_NO_LAZY_FETCH="1", GIT_SSH_COMMAND=os.environ.get("GIT_SSH_COMMAND", "ssh -o BatchMode=yes"))
