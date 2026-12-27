@@ -16,7 +16,7 @@ genre = "roguelike"
 name = "NetHack DevTeam"
 url = "https://www.nethack.org"
 
-# NetHack 5.0.0 (tag NetHack-5.0.0_Released, 2026-05-02); PATCHES.md in
+# NetHack 5.0.1 (tag NetHack-5.0.1_Release, 2026-12-23); PATCHES.md in
 # theasciiverse/nethack
 [upstream]
 name = "NetHack DevTeam"
