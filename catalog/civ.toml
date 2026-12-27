@@ -1,0 +1,44 @@
+schema_version = 1
+id = "civ"
+kind = "game"
+title = "civ"
+description = "Lead a people from 4000 BC to Alpha Centauri: cities, wonders, ships and rivals on a world drawn in text, with music for each of fourteen peoples."
+year = 2026
+license = "Unlicense"
+repo = "theasciiverse/civ"
+provenance = "civ came out as a browser game in December 2026. It began as a port of a text-mode game in Rust, and took its peoples, units and wonders from the strategy classic of 1991."
+changes = "PATCHES.md"
+topics = ["strategy", "4x", "turn-based", "empire", "history", "music", "javascript"]
+genre = "strategy"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# built from the browser game's scripts, unchanged, by asciiverse/Makefile
+[upstream]
+name = "Elefante entrerriano"
+url = "https://elefante-entrerriano.github.io/civ/"
+git = "https://github.com/elefante-entrerriano/elefante-entrerriano.github.io"
+
+[exec]
+game = "civ"
+
+[min_terminal]
+cols = 133
+rows = 30
+
+[requires]
+utf8 = true
+color = "truecolor"
+glyphs = ["sextants"]
+
+# 133x30, recorded by asciiverse/record-preview.sh; the left 100 columns are
+# the map
+[media]
+cast = "asciiverse/civ.cast"
+thumbnail_at = 4.0
+
+[release]
+source = "github"
