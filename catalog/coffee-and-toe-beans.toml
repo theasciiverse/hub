@@ -1,0 +1,51 @@
+schema_version = 1
+id = "coffee-and-toe-beans"
+kind = "game"
+title = "Coffee and Toe Beans"
+description = "A table by the window in a small cat café over the rooftops of Paris. Order something warm, watch the rain, and let three cats make up their minds about you."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/coffee-and-toe-beans"
+provenance = "Natalie Lam opened the café in November 2026: the room, the menu and all three cats were there within two days, and the journal on the bookshelf came twelve days later."
+changes = "PATCHES.md"
+topics = ["cozy", "cats", "cafe", "paris", "ambient", "real-time", "pixel-art", "family", "relaxing", "go"]
+genre = "simulation"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 2197450 (November 19, 2026); upstream has no tags. PATCHES.md in
+# theasciiverse/coffee-and-toe-beans
+[upstream]
+name = "Natalie Lam"
+url = "https://github.com/natalielpx/coffee-and-toe-beans"
+git = "https://github.com/natalielpx/coffee-and-toe-beans"
+
+# the save is in $XDG_STATE_HOME/coffee-and-toe-beans; LOG_LEVEL=info logs to
+# stderr
+[exec]
+game = "coffee-and-toe-beans"
+args = []
+
+# one picture of 104x84 half blocks; below this it asks for more room
+[min_terminal]
+cols = 104
+rows = 42
+
+# 256 colors work too (Settings, Colours)
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# asciiverse/record-preview.py: a rainy evening visit with the clock running
+# fast (--fast), to cats who are already friends; played at 104x42, every
+# frame cut to 100x30
+[media]
+cast = "asciiverse/coffee-and-toe-beans.cast"
+thumbnail_at = 10.0
+
+[release]
+source = "github"
