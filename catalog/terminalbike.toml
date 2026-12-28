@@ -1,0 +1,49 @@
+schema_version = 1
+id = "terminalbike"
+kind = "game"
+title = "Terminal Bike"
+description = "Five lanes, one bike, and a turbo that boils the engine in four seconds. Fly off the ramps, dodge the mud, the blocks and the riders in your way, and beat your own best time."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/terminalbike"
+provenance = "Jun Tanaka had Terminal Bike racing in April 2026, ramps, mud and overheating engine included, and in the two weeks after that added the countdown, the ride out past the finish line and a rider who plays by itself."
+changes = "PATCHES.md"
+topics = ["racing", "motorcycle", "side-scrolling", "arcade", "time-trial", "quick", "family", "auto-play", "go"]
+genre = "racing"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at af0b10c (November 30, 2026): 1.5.0 and newer libraries. PATCHES.md in
+# theasciiverse/terminalbike
+[upstream]
+name = "Jun Tanaka"
+url = "https://github.com/j-un/terminalbike"
+git = "https://github.com/j-un/terminalbike"
+
+# the three best times are in $XDG_STATE_HOME/terminalbike; LOG_LEVEL=info logs
+# to stderr
+[exec]
+game = "terminalbike"
+args = []
+
+# everything fits from here on; wider shows more of the track
+[min_terminal]
+cols = 80
+rows = 16
+
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+
+# asciiverse/record-preview.py: two races ridden by script, the first with a
+# boiling engine, the second a new best time
+[media]
+cast = "asciiverse/terminalbike.cast"
+thumbnail_at = 18.0
+
+[release]
+source = "github"
