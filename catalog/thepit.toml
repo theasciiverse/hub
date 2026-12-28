@@ -1,0 +1,48 @@
+schema_version = 1
+id = "thepit"
+kind = "game"
+title = "The PIT"
+description = "The arena of the 1990 bulletin boards: buy a sword, step onto the sand of Regal City and fight up from Thugs to the Norse gods, with beer, blackjack and thieves in between."
+year = 1990
+old = true
+license = "GPL-2.0-or-later"
+repo = "theasciiverse/thepit"
+provenance = "James R. Berry released The PIT for bulletin boards through Midas Touch Software in 1990 and kept at it until version 4.17 in 1995. He died in 1999; Doug Rhea recovered the source, and Stephen Hurd finished a port to modern systems in 2026."
+changes = "PATCHES.md"
+topics = ["bbs", "door-game", "arena", "gladiator", "fantasy", "combat", "gambling", "turn-based", "classic", "c"]
+genre = "rpg"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# upstream's main at 615a661 (2026-12-28), one commit after v4.21; PATCHES.md
+# in theasciiverse/thepit
+[upstream]
+name = "James R. Berry, Stephen Hurd"
+url = "https://github.com/RealDeuce/ThePIT"
+git = "https://github.com/RealDeuce/ThePIT"
+
+# players and logs in $XDG_STATE_HOME/thepit; LOG_LEVEL=debug logs to stderr
+[exec]
+game = "thepit"
+args = []
+
+# it says so and stops below this
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+
+# 80x24, asciiverse/record-preview.sh: a new fighter's first five fights,
+# played by asciiverse/drive.py
+[media]
+cast = "asciiverse/thepit.cast"
+thumbnail_at = 24.0
+
+[release]
+source = "github"
