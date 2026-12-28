@@ -1,0 +1,49 @@
+schema_version = 1
+id = "rrmj"
+kind = "game"
+title = "rrmj"
+description = "Riichi mahjong against three computer players: build a hidden hand, call riichi, and learn the game with a cheatsheet one key away."
+year = 2026
+license = "GPL-3.0-only"
+repo = "theasciiverse/rrmj"
+provenance = "Gigas002 wrote rrmj in Rust; the first commit is from June 8, 2026, and the first release came out on December 24 that year."
+changes = "PATCHES.md"
+topics = ["mahjong", "riichi", "japanese", "vs-computer", "turn-based", "boardgame", "replays", "rust"]
+genre = "board"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# v0.1.0, the terminal game only (crate rrmj-ratatui). PATCHES.md in
+# theasciiverse/rrmj
+[upstream]
+name = "Gigas002"
+url = "https://github.com/Gigas002/rrmj"
+git = "https://github.com/Gigas002/rrmj"
+
+# settings, saves and replays are in $XDG_STATE_HOME/rrmj; the texts are in
+# assets/ beside the program; LOG_LEVEL=info logs the match to stderr
+[exec]
+game = "rrmj"
+args = []
+
+# at 80x24 every river, hand, setup and cheatsheet fits; a big tsumo win loses
+# the last lines of its score changes there (all shown at 100x30)
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: one hand, from the menu to the win
+[media]
+cast = "asciiverse/rrmj.cast"
+thumbnail_at = 33.0
+
+[release]
+source = "github"
