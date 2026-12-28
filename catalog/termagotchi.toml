@@ -1,0 +1,49 @@
+schema_version = 1
+id = "termagotchi"
+kind = "game"
+title = "Termagotchi"
+description = "An egg is wobbling in your terminal: hatch it, feed it, dress it up, and see who it becomes over two real days."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/termagotchi"
+funding = "https://github.com/sponsors/KakiGit"   # from upstream's own FUNDING.yml (2026-12-28)
+provenance = "Kaki began it on December 17, 2026 as Hatchwick, a pet with a battle mode; two days later the battles moved out to become Termpire, and the pet stayed as Termagotchi."
+changes = "PATCHES.md"
+topics = ["virtual-pet", "cozy", "real-time", "collecting", "minigame", "family", "pixel-art", "mouse", "rust"]
+genre = "simulation"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 3e2506e (December 23, 2026), five commits after v1.1.0. PATCHES.md
+# in theasciiverse/termagotchi
+[upstream]
+name = "Kaki"
+url = "https://github.com/KakiGit/Termagotchi"
+git = "https://github.com/KakiGit/Termagotchi"
+
+# the pet and the Journal are in $XDG_STATE_HOME/termagotchi; LOG_LEVEL=debug
+# logs to stderr; TERMAGOTCHI_FPS=10 for a slow connection
+[exec]
+game = "termagotchi"
+args = []
+
+# every screen was looked at in this size
+[min_terminal]
+cols = 50
+rows = 13
+
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: an egg hatches, plays and goes to sleep
+[media]
+cast = "asciiverse/termagotchi.cast"
+thumbnail_at = 43.0
+
+[release]
+source = "github"
