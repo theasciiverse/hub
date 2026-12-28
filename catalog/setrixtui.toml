@@ -1,0 +1,49 @@
+schema_version = 1
+id = "setrixtui"
+kind = "game"
+title = "Setrixtui"
+description = "Every block you place crumbles into sand: join one color from the left wall to the right and watch the whole band flash away."
+year = 2026
+license = "GPL-3.0-or-later"
+repo = "theasciiverse/setrixtui"
+provenance = "Mjoyufull published it on February 9, 2026, after falling-sand puzzles such as Setris and Sandtrix, and gave it an autopilot the same month."
+changes = "PATCHES.md"
+topics = ["falling-blocks", "falling-sand", "colors", "real-time", "arcade-puzzle", "autoplay", "rust"]
+genre = "puzzle"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 0bc3a11 (March 13, 2026), version 0.4.2, not tagged upstream.
+# PATCHES.md in theasciiverse/setrixtui
+[upstream]
+name = "Mjoyufull"
+url = "https://github.com/Mjoyufull/Setrixtui"
+git = "https://github.com/Mjoyufull/Setrixtui"
+
+# the best scores are in $XDG_STATE_HOME/setrixtui; LOG_LEVEL=debug logs to
+# stderr
+[exec]
+game = "setrixtui"
+args = []
+
+# a board of 10x14 blocks beside the sidebar; from 50 rows up the blocks have
+# their full 6x6 grains
+[min_terminal]
+cols = 56
+rows = 24
+
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: the menu, then the autopilot's game
+[media]
+cast = "asciiverse/setrixtui.cast"
+thumbnail_at = 26.0
+
+[release]
+source = "github"
