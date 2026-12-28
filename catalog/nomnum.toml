@@ -1,0 +1,53 @@
+schema_version = 1
+id = "nomnum"
+kind = "game"
+title = "nomnum"
+description = "Eat every number that fits the rule and dodge the Snarks: a math arcade for kids, and for grown-ups who think they still know 7×8."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/nomnum"
+provenance = "Aaron Bockelie built nomnum in December 2026 for players of about twelve or thirteen, with one idea at its heart: a wrong answer should always explain itself."
+changes = "PATCHES.md"
+topics = ["math", "times-tables", "learning", "education", "kids", "family", "maze", "pixel-art", "music", "sound", "rust"]
+genre = "arcade"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 58d70e8 (December 9, 2026), 0.6.0. PATCHES.md in theasciiverse/nomnum
+[upstream]
+name = "Aaron Bockelie"
+url = "https://github.com/aaronsb/nomnum"
+git = "https://github.com/aaronsb/nomnum"
+
+# settings and high scores are in $XDG_STATE_HOME/nomnum; LOG_LEVEL=debug logs
+# to stderr; without a sound device it plays silently
+[exec]
+game = "nomnum"
+args = []
+
+# the game asks for this size itself; from 88x30 the board gets a border
+[min_terminal]
+cols = 80
+rows = 24
+
+# everything is drawn with sextants, slopes with the smooth mosaics of the same
+# Unicode block ("Smooth edges" in Settings turns those off); the first screen
+# is a test pattern. Truecolor where COLORTERM says so, else 256 colors
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+glyphs = ["sextants"]
+system_deps = ["libasound2"]
+
+# 100x30, asciiverse/record-preview.sh: the game playing itself, Mixed from
+# level 5
+[media]
+cast = "asciiverse/nomnum.cast"
+thumbnail_at = 22.0
+
+[release]
+source = "github"
