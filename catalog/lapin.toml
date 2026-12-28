@@ -1,0 +1,48 @@
+schema_version = 1
+id = "lapin"
+kind = "game"
+title = "Lapin"
+description = "You're a small rabbit and the grass is over there. So are the foxes. A turn by turn puzzle with a pink knight on your side and a level editor."
+year = 2020
+license = "MIT"
+repo = "theasciiverse/lapin"
+provenance = "Denys Séguret, who signs as dystroy, wrote Lapin in Rust with his children in the first half of 2020."
+changes = "PATCHES.md"
+topics = ["rabbit", "animals", "turn-based", "strategy", "family", "level-editor", "maze", "rust"]
+genre = "puzzle"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# master at a6b34c9 (July 30, 2020), 1.0.7; upstream has no tags. PATCHES.md in
+# theasciiverse/lapin
+[upstream]
+name = "Denys Séguret"
+url = "https://github.com/Canop/lapin"
+git = "https://github.com/Canop/lapin"
+
+# wins and levels made by name are in $XDG_STATE_HOME/lapin; LOG_LEVEL=info
+# logs to stderr
+[exec]
+game = "lapin"
+args = []
+
+# it runs in much less, but the line with the keys and the editor's need 80
+[min_terminal]
+cols = 80
+rows = 24
+
+# the mouse is only for the level editor
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: The Village and Christmas, both won
+[media]
+cast = "asciiverse/lapin.cast"
+thumbnail_at = 48.0
+
+[release]
+source = "github"
