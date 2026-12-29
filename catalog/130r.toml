@@ -1,0 +1,48 @@
+schema_version = 1
+id = "130r"
+kind = "game"
+title = "130R"
+description = "Formula racing in 3D, right in your terminal. Take the flat-out left at 130R, thread the Monaco tunnel, and race 19 rivals wheel to wheel or up to seven friends online."
+year = 2026
+license = "MIT OR Apache-2.0"
+repo = "theasciiverse/130r"
+provenance = "Yash Ghogre wrote 130R in Rust in 2026 for terminals that show pictures; this edition also draws the 3D view in block characters, so it races in any terminal."
+changes = "PATCHES.md"
+topics = ["racing", "3d", "simulation", "computer opponents", "multiplayer", "online", "career", "real-time", "rust"]
+genre = "racing"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# v0.1.3 (main at 5d4ced8, December 25, 2026). PATCHES.md in theasciiverse/130r
+[upstream]
+name = "Yash Ghogre"
+url = "https://github.com/yashghogre/130R"
+git = "https://github.com/yashghogre/130R"
+
+# the driver profile, records and ghosts are in $XDG_STATE_HOME/130r;
+# LOG_LEVEL=debug logs to stderr
+[exec]
+game = "130r"
+args = []
+
+# the menus are made for 80x24; the 3D view itself starts at 60x16
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: a lap of Monaco from the start line in
+# the block view, then on board
+[media]
+cast = "asciiverse/130r.cast"
+thumbnail_at = 8.0
+
+[release]
+source = "github"
