@@ -1,0 +1,48 @@
+schema_version = 1
+id = "probably-typo"
+kind = "game"
+title = "probably_typo"
+description = "Keep a corner shop with nothing but your keyboard. Type what the customer wants, see through the prices of those who sell, smelt ore out back, and have the rent ready on day seven."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/probably-typo"
+provenance = "qubaitian opened the shop one afternoon in November 2026, in Python and in Chinese, with one door to the terminal and one to the browser."
+changes = "PATCHES.md"
+topics = ["typing", "shop", "shopkeeper", "trading", "crafting", "relaxing", "endless", "keyboard", "chinese", "python"]
+genre = "simulation"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 0bf3ce1 (November 2, 2026), 0.1.0 by its pyproject.toml. The English is
+# ours: PATCHES.md in theasciiverse/probably-typo
+[upstream]
+name = "qubaitian"
+url = "https://github.com/qubaitian/probably_typo"
+git = "https://github.com/qubaitian/probably_typo"
+
+# a folder with the program and Python's parts, no Python needed; writes no
+# files; LOG_LEVEL=info logs to stderr
+[exec]
+game = "probably-typo"
+args = []
+
+# from 94 columns on, the help stands beside the shop
+[min_terminal]
+cols = 56
+rows = 20
+
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# asciiverse/record-preview.py
+[media]
+cast = "asciiverse/probably-typo.cast"
+thumbnail_at = 12.0
+
+[release]
+source = "github"
