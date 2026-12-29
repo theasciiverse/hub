@@ -1,0 +1,48 @@
+schema_version = 1
+id = "guandan"
+kind = "game"
+title = "Guandan"
+description = "One of China's favorite card games, with two decks, a partner across the table and bombs of up to ten cards. Climb from level 2 to the ace, and give your best card to whoever beat you."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/guandan"
+provenance = "Guandan comes from Huai'an in eastern China and is played by millions. vic taught it to the terminal in June 2026, in Python and in Chinese, with computer players from beginner to grandmaster."
+changes = "PATCHES.md"
+topics = ["guandan", "cards", "chinese", "china", "climbing", "partners", "single-player", "mouse", "family", "python"]
+genre = "card"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at f74b8d4 (October 9, 2026), tag v0.8.7-beta.1, the terminal edition. The
+# English is ours: PATCHES.md in theasciiverse/guandan
+[upstream]
+name = "vic"
+url = "https://github.com/itsVicOC/guandan"
+git = "https://github.com/itsVicOC/guandan"
+
+# a folder with the program and Python's parts, no Python needed; the saved game and
+# the records are in $XDG_STATE_HOME/guandan; LOG_LEVEL=info logs to stderr
+[exec]
+game = "guandan"
+args = []
+
+# from 118x46 on, the players sit around the table
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "256"
+mouse = true
+
+# asciiverse/record-preview.py: the first tricks of a round, played by script
+[media]
+cast = "asciiverse/guandan.cast"
+thumbnail_at = 6.0
+
+[release]
+source = "github"
