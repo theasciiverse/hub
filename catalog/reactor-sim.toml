@@ -1,0 +1,49 @@
+schema_version = 1
+id = "reactor-sim"
+kind = "game"
+title = "Reactor Simulator"
+description = "The city wants 500 megawatts, the pump just failed and a storm is coming in. Set the rods, mind the xenon, keep the lights on, and please don't melt the reactor."
+year = 2025
+license = "MIT"
+repo = "theasciiverse/reactor-sim"
+provenance = "amyanger began Reactor Simulator in June 2025, gave it its turbine, xenon, weather and hungry power grid over two days in January 2026, and rebuilt the physics that October."
+changes = "PATCHES.md"
+topics = ["terminal", "nuclear", "power-plant", "management", "turn-based", "physics", "high-score", "achievements", "c++"]
+genre = "simulation"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at be50cac (October 19, 2026), v1.0 on screen; PATCHES.md in
+# theasciiverse/reactor-sim
+[upstream]
+name = "amyanger"
+url = "https://github.com/amyanger/reactor-sim"
+git = "https://github.com/amyanger/reactor-sim"
+
+# files in the state folder; LOG_LEVEL=info logs to stderr. av's command is
+# reactor-sim
+[exec]
+game = "reactor"
+args = []
+
+# nothing is cut from here on; from 80x30 on every turn fits in one piece
+[min_terminal]
+cols = 80
+rows = 28
+
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+
+# asciiverse/record-preview.py: a shift on Hard, run by script, that ends in a
+# shutdown; the still is that moment
+[media]
+cast = "asciiverse/reactor-sim.cast"
+thumbnail_at = 32.5
+
+[release]
+source = "github"
