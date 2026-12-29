@@ -1,0 +1,48 @@
+schema_version = 1
+id = "echoes-of-the-terminal"
+kind = "game"
+title = "Echoes of the Terminal"
+description = "A police report from 1984, and the suspect found his way with a GPS app? Read 283 case files, find the one thing in each that can't be true, and stay ahead of the machine that is tracing you."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/echoes-of-the-terminal"
+provenance = "sungjin9288 wrote it in Korean in the spring of 2026, in Python, and kept adding case files until there were more than 300."
+changes = "PATCHES.md"
+topics = ["detective", "mystery", "deduction", "reading", "history", "hacking", "roguelite", "daily-challenge", "korean", "python"]
+genre = "roguelike"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 2803588 (May 16, 2026), version 2.1.5. The English is ours: PATCHES.md in
+# theasciiverse/echoes-of-the-terminal
+[upstream]
+name = "sungjin9288"
+url = "https://github.com/sungjin9288/echoes-of-the-terminal"
+git = "https://github.com/sungjin9288/echoes-of-the-terminal"
+
+# a folder with the program and Python's parts, no Python needed; saves in
+# $XDG_STATE_HOME/echoes-of-the-terminal; LOG_LEVEL=info logs to stderr
+[exec]
+game = "echoes-of-the-terminal"
+args = []
+
+# from 102x45 on, the lobby is a big one with a logo
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# asciiverse/record-preview.py
+[media]
+cast = "asciiverse/echoes-of-the-terminal.cast"
+thumbnail_at = 15.0
+
+[release]
+source = "github"
