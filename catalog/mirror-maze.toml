@@ -43,7 +43,7 @@ mouse = false
 # then the Zigzag Vault, whose five turns are the still
 [media]
 cast = "asciiverse/mirror-maze.cast"
-thumbnail_at = 27.5
+thumbnail_at = 26.0
 
 [release]
 source = "github"
