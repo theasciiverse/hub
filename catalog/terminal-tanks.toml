@@ -1,0 +1,50 @@
+schema_version = 1
+id = "terminal-tanks"
+kind = "game"
+title = "Terminal Tanks"
+description = "Two tanks, a battlefield full of future craters, one shell each per turn. Read the wind, find the angle, and work your way up from a rusty heirloom to the alien mothership."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/terminal-tanks"
+provenance = "ethanlabs101 built Terminal Tanks in the autumn of 2026 in plain Python, pictures, explosions and a 277-song soundtrack included: all of it is worked out by the program while you play."
+changes = "PATCHES.md"
+topics = ["artillery", "tanks", "turn-based", "campaign", "bosses", "aliens", "hot-seat", "lan", "music", "destructible", "python"]
+genre = "artillery"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at c8f97ba (October 30, 2026), version 2.0.1; PATCHES.md in
+# theasciiverse/terminal-tanks
+[upstream]
+name = "ethanlabs101"
+url = "https://github.com/ethanlabs101/TerminalTanks"
+git = "https://github.com/ethanlabs101/TerminalTanks"
+
+# a folder with the program and Python's parts, no Python needed; saves in the
+# state folder; LOG_LEVEL=info logs to stderr
+[exec]
+game = "terminal-tanks"
+args = []
+
+# the game asks for this size itself, and every screen fits in it
+[min_terminal]
+cols = 96
+rows = 28
+
+# --color 256 and 16 exist, but the pictures are made for true color. On Linux
+# the sound goes through paplay, pw-cat, aplay, play or ffplay, else silence
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# asciiverse/record-preview.py
+[media]
+cast = "asciiverse/terminal-tanks.cast"
+thumbnail_at = 20.0
+
+[release]
+source = "github"
