@@ -1,0 +1,48 @@
+schema_version = 1
+id = "terra-sprites"
+kind = "game"
+title = "Terra Sprites"
+description = "A terrarium of small creatures that learn, fall for each other and raise families. Watch, or reach in and teach them something."
+year = 2026
+license = "MIT OR Apache-2.0"
+repo = "theasciiverse/terra-sprites"
+provenance = "Fauxpaw began it on September 23, 2026 with a design for one living sprite; by the end of October there were families, generations and a second release."
+changes = "PATCHES.md"
+topics = ["artificial-life", "creatures", "evolution", "sandbox", "cozy", "real-time", "mouse", "moddable", "rust"]
+genre = "simulation"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 19eeb84 (October 28, 2026), which is v0.2.1. PATCHES.md in
+# theasciiverse/terra-sprites
+[upstream]
+name = "Fauxpaw"
+url = "https://github.com/Keazra/terra-sprites"
+git = "https://github.com/Keazra/terra-sprites"
+
+# saves are in $XDG_STATE_HOME/terra-sprites; LOG_LEVEL=debug logs to stderr
+[exec]
+game = "terra-sprites"
+args = []
+
+# the title screen says so itself below this; 100x30 shows everything at once
+[min_terminal]
+cols = 60
+rows = 20
+
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: one sprite, her brain, her new child,
+# her family tree
+[media]
+cast = "asciiverse/terra-sprites.cast"
+thumbnail_at = 24.0
+
+[release]
+source = "github"
