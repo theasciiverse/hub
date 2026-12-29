@@ -1,0 +1,48 @@
+schema_version = 1
+id = "good-game"
+kind = "game"
+title = "Good Game"
+description = "You, three flasks and a giant with a health bar as wide as your window. Every blow is announced before it falls: jump it, duck it, roll through it or parry it, then hit back."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/good-game"
+provenance = "Vicente Mataix Ferrándiz built Good Game in a single day, December 23, 2026: first a small fight in the fog, and an hour later towering bosses with taunts, double jumps and five ways to attack."
+changes = "PATCHES.md"
+topics = ["boss-rush", "side-scrolling", "fantasy", "real-time", "reflexes", "procedural", "seeded", "quick", "hard", "c"]
+genre = "action"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# master at 00b7a46 (December 23, 2026), v0.2.1; PATCHES.md in
+# theasciiverse/good-game
+[upstream]
+name = "Vicente Mataix Ferrándiz"
+url = "https://github.com/loumalouomega/gg"
+git = "https://github.com/loumalouomega/gg"
+
+# saves nothing; LOG_LEVEL=info logs to stderr. av's command is good-game
+[exec]
+game = "gg"
+args = []
+
+# everything fits from here on; wider shows more of the arena, up to 200x60
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = false
+color = "basic"
+mouse = false
+
+# asciiverse/record-preview.py: the Rogue beats two bosses in a row, fought by
+# script; the still is a beam over a ducking Rogue
+[media]
+cast = "asciiverse/good-game.cast"
+thumbnail_at = 22.3
+
+[release]
+source = "github"
