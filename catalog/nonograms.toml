@@ -1,0 +1,49 @@
+schema_version = 1
+id = "nonograms"
+kind = "game"
+title = "Nonograms"
+description = "Fourteen hand-drawn pictures hide in empty grids. The numbers along the edge tell you which squares to fill, and line by line a cat, a rocket or a sailboat appears."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/nonograms"
+provenance = "Lazy Ants drew the first picture in December 2026: a heart, five squares by five. Thirteen more followed, a house, a cup of coffee, a cat, a rocket, and the last and widest of them is, of course, an ant."
+changes = "PATCHES.md"
+topics = ["nonogram", "logic", "picture", "numbers", "hand-drawn", "family", "relaxing", "quick", "level-based", "go"]
+genre = "puzzle"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# v0.2.0 (December 26, 2026); PATCHES.md in theasciiverse/nonograms
+[upstream]
+name = "Lazy Ants"
+url = "https://github.com/lazy-ants/picross-cli"
+git = "https://github.com/lazy-ants/picross-cli"
+
+# boards and best times are in $XDG_STATE_HOME/nonograms; LOG_LEVEL=info logs to
+# stderr
+[exec]
+game = "nonograms"
+args = []
+
+# a test checks that every screen of every puzzle fits
+[min_terminal]
+cols = 60
+rows = 23
+
+# full blocks, a middle dot and a multiplication sign; keyboard only
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# 76x24, asciiverse/record-preview.py: the list, the Sailboat, then the Cat,
+# whose last row is the still
+[media]
+cast = "asciiverse/nonograms.cast"
+thumbnail_at = 45.6
+
+[release]
+source = "github"
