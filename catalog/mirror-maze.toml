@@ -1,0 +1,49 @@
+schema_version = 1
+id = "mirror-maze"
+kind = "game"
+title = "mirror-maze"
+description = "One laser, a handful of mirrors, and targets waiting in the dark. Bend the beam around walls, split it in two, and light them all in fifteen small puzzles."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/mirror-maze"
+provenance = "mirror-maze comes from Lazy Ants, who built it in December 2026 one board at a time: first a single mirror, then walls, splitters and targets that want light from two sides, up to the six mirrors of The Gauntlet."
+changes = "PATCHES.md"
+topics = ["logic", "laser", "mirrors", "light", "turn-based", "family", "quick", "level-based"]
+genre = "puzzle"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 15d40dc (December 28, 2026), after v0.1.0; PATCHES.md in
+# theasciiverse/mirror-maze
+[upstream]
+name = "Lazy Ants"
+url = "https://github.com/lazy-ants/mirror-maze"
+git = "https://github.com/lazy-ants/mirror-maze"
+
+# progress is in $XDG_STATE_HOME/mirror-maze; LOG_LEVEL=info logs to stderr
+[exec]
+game = "mirror-maze"
+args = []
+
+# a test checks that every screen of every level fits
+[min_terminal]
+cols = 50
+rows = 20
+
+# box lines, geometric shapes and the named terminal colors; keyboard only
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+
+# 64x20, asciiverse/record-preview.py: Prism Hall and Heavy Duty, the list,
+# then the Zigzag Vault, whose five turns are the still
+[media]
+cast = "asciiverse/mirror-maze.cast"
+thumbnail_at = 27.5
+
+[release]
+source = "github"
