@@ -1,0 +1,51 @@
+schema_version = 1
+id = "drift"
+kind = "art"
+title = "drift"
+description = "Planets wheel around a braille sun, plasma glows, a bonsai grows leaf by leaf and lets its petals fall: fourteen quiet scenes, one after another, for as long as you care to look."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/drift"
+provenance = "phlx0 began drift in March 2026 with four scenes, stars, rain, particles and waves, to give an idle terminal something to do. By September there were fourteen, the bonsai last."
+changes = "PATCHES.md"
+topics = ["screensaver", "ambient", "relaxing", "solar system", "plasma", "bonsai", "game of life", "clock", "themes", "go"]
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at 0f2ee80 (October 15, 2026), after v1.3.0; PATCHES.md in theasciiverse/drift
+[upstream]
+name = "phlx0"
+url = "https://github.com/phlx0/drift"
+git = "https://github.com/phlx0/drift"
+
+# the show: 30 seconds a scene, n next, p previous, t theme, h hold, q quit;
+# LOG_LEVEL=info logs to stderr
+[exec]
+game = "drift"
+args = ["--showcase"]
+
+# the line of keys needs 49 columns, the bonsai and the planets some height; every
+# scene follows a resize and survives any size
+[min_terminal]
+cols = 50
+rows = 14
+
+# 24-bit color, 256 without it; planets, waves and clock in braille, the rain
+# has half-width katakana; keyboard only
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+glyphs = ["braille"]
+
+# 100x30, asciiverse/record-preview.py: eight scenes of five seconds; the still
+# is the plasma
+[media]
+cast = "asciiverse/drift.cast"
+thumbnail_at = 9.5
+
+[release]
+source = "github"
