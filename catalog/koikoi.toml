@@ -1,0 +1,48 @@
+schema_version = 1
+id = "koikoi"
+kind = "game"
+title = "Koi-Koi"
+description = "Hanafuda, Japan's flower cards, against the computer. Catch the moon and the sake cup, then decide: take the points, or say koi-koi and play on for more?"
+year = 2026
+license = "MIT"
+repo = "theasciiverse/koikoi"
+provenance = "Atsushi Nagase dealt the first hand in March 2026, in Japanese, and by August his Koi-Koi was playing in the browser as well. The game itself is far older: flower cards have been on Japanese tables for centuries."
+changes = "PATCHES.md"
+topics = ["hanafuda", "koi-koi", "cards", "japanese", "japan", "single-player", "mouse", "family", "relaxing", "go"]
+genre = "card"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# master at 2cfcbc0 (August 11, 2026), newer than v0.0.7. The English is ours:
+# PATCHES.md in theasciiverse/koikoi
+[upstream]
+name = "Atsushi Nagase"
+url = "https://github.com/ngs/go-koikoi"
+git = "https://github.com/ngs/go-koikoi"
+
+# settings and the saved game are in $XDG_STATE_HOME/koikoi; LOG_LEVEL=info logs
+# to stderr
+[exec]
+game = "koikoi"
+args = []
+
+# everything fits from here on; the game asks for more room below it
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "basic"
+mouse = true
+
+# asciiverse/record-preview.py: a round played by script, koi-koi included
+[media]
+cast = "asciiverse/koikoi.cast"
+thumbnail_at = 19.0
+
+[release]
+source = "github"
