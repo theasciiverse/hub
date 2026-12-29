@@ -22,7 +22,7 @@ Roll at the last moment and you get your breath back and a stronger next blow. P
 - **The Rogue** is quick and thin, with twin daggers from afar and a flurry that dashes straight through trouble. The kindest one to start with
 - **The Pyromancer** lobs fireballs and raises a pillar of flame right under the boss's feet
 
-Four kinds of giant wait in the fog: the Warden, the Blademaster, the Pontiff and the Gargoyle. Each one has five moves of its own, borrows two from another and comes in a mood, so today's Relentless Gargoyle of the Hollow Spire is not yesterday's. Beat one and the next is already waiting.
+Four kinds of giant wait in the fog: the Warden, the Blademaster, the Oracle and the Gargoyle. Each one has five moves of its own, borrows two from another and comes in a mood, so today's Relentless Gargoyle of the Hollow Spire is not yesterday's. Beat one and the next is already waiting.
 
 ## Controls
 

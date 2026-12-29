@@ -6,7 +6,7 @@ Fourteen pictures are hidden here, and **somebody drew every one of them by hand
 
 ## Fourteen pictures
 
-**Heart** is five squares by five and takes a minute, even if you've never seen a nonogram. **Coffee** and **Pine** are for the next cup. The **Sailboat** fills ten by ten, the **Crown** has one spot where no single line will help you, and the **Ant** crawls over fifteen columns with more legs than you'd like.
+**The first** is five squares by five and takes a minute, even if you've never seen a nonogram. The next few are for a cup of coffee. Then they grow to ten by ten, one of them has a spot where no single line will help you, and **the last** crawls over fifteen columns. What a picture is called stays a secret until you've solved it.
 
 New to this? Press **?** for the rules, and **H** when you're stuck: it doesn't just fill a square, it tells you which row or column proves it. A board you leave half done waits for you, and every solved picture keeps your best time.
 

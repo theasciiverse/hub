@@ -42,7 +42,7 @@ mouse = false
 # script; the still is a beam over a ducking Rogue
 [media]
 cast = "asciiverse/good-game.cast"
-thumbnail_at = 22.3
+thumbnail_at = 32.0
 
 [release]
 source = "github"
