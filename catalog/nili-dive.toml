@@ -1,0 +1,49 @@
+schema_version = 1
+id = "nili-dive"
+kind = "game"
+title = "Nili Dive"
+description = "You're a seal with one breath of air and a sea full of fish. Grab all you dare, then race back to the surface: only what you bring up counts."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/nili-dive"
+provenance = "Tuna Kılıç makes a programming language called Nili, whose mascot is a blue seal. On December 22, 2026, he published this game, written in it, and gave the seal a sea of its own."
+changes = "PATCHES.md"
+topics = ["underwater", "animals", "nature", "real-time", "reflexes", "family", "quick", "endless"]
+genre = "arcade"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at fea0753 (December 22, 2026), v1.0.0; PATCHES.md in
+# theasciiverse/nili-dive
+[upstream]
+name = "Tuna Kılıç"
+url = "https://github.com/tuna4ll/nilidive"
+git = "https://github.com/tuna4ll/nilidive"
+
+# the best score is in $XDG_STATE_HOME/nili-dive; LOG_LEVEL=info logs to stderr
+[exec]
+game = "nili-dive"
+args = []
+
+# the game itself asks for this much; wider shows more of the sea
+[min_terminal]
+cols = 56
+rows = 18
+
+# half blocks; true color when COLORTERM says so, else 256 colors
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# asciiverse/record-preview.py: two dives by script, with a sting taken back in
+# between; the still is the leap out of the water with the first catch
+[media]
+cast = "asciiverse/nili-dive.cast"
+thumbnail_at = 23.6
+
+[release]
+source = "github"
