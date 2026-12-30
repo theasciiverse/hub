@@ -1,0 +1,47 @@
+schema_version = 1
+id = "fishtanks"
+kind = "game"
+title = "Fishtanks"
+description = "An aquarium to leave open beside your work. Go fishing, name what you catch, and find out what is under the gravel."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/fishtanks"
+provenance = "Daniel Retamal put the first fish in the water in May 2026, with a commit called \"initial glupglup\". The dungeon came later, and so did the computers made of fish."
+changes = "PATCHES.md"
+topics = ["aquarium", "fish", "fishing", "cozy", "idle", "collecting", "dungeon", "real-time", "rust"]
+genre = "simulation"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at cf21f28 (October 23, 2026), which is v1.6.2. PATCHES.md in
+# theasciiverse/fishtanks
+[upstream]
+name = "Daniel Retamal"
+url = "https://github.com/daniel-retamal/fishtanks"
+git = "https://github.com/daniel-retamal/fishtanks"
+
+# the save is in $XDG_STATE_HOME/fishtanks; LOG_LEVEL=debug logs to stderr
+[exec]
+game = "fishtanks"
+args = []
+
+# every window works down to 40x14 (upstream's tests check each one there)
+[min_terminal]
+cols = 40
+rows = 14
+
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+# 100x30, asciiverse/record-preview.sh: feeding, a catch, other tanks, a fight
+[media]
+cast = "asciiverse/fishtanks.cast"
+thumbnail_at = 27.0
+
+[release]
+source = "github"
