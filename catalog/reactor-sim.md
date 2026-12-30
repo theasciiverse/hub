@@ -1,8 +1,8 @@
-**Good evening, operator. The city has just switched on its ovens.**
+**CONGRATULATIONS! YOU'RE IN CHARGE OF A NUCLEAR REACTOR. PLEASE DON'T TOUCH THAT.**
 
-It wants 800 megawatts by seven o'clock. You have a reactor running at half power, a turbine, a tank of diesel and a panel full of gauges. Pull the control rods out a little and the core warms up, the turbine sings, the points roll in. Pull them out a little too much, and a red line across your screen tells you that the machine has stopped trusting you.
+Good evening, operator. It's dinner time, the whole city has just switched on its ovens, and it wants 800 megawatts by seven o'clock. You've got a reactor at half power, a turbine, a tank of diesel and a wall of gauges.
 
-That is a **SCRAM**: the rods drop, the lights in the city flicker, a thousand points are gone. And now the real evening begins, because a reactor that is switched off is still hot.
+Pull the control rods out a little: the core warms up, the turbine sings, the points roll in. Lovely. Pull them out a little too far, and the machine stops trusting you. **SCRAM!** The rods drop, a thousand points are gone, and now the real evening begins, because a reactor that's been switched off is still very, very hot.
 
 ## Six minutes at a time
 
@@ -40,7 +40,7 @@ Type a command and press Enter.
 
 ## History
 
-The reactor went critical in June 2025 as a small experiment by amyanger. In January 2026 it grew into a whole plant within two days: levels, a turbine and xenon on the first, weather, a diesel, a containment and a demanding city on the second. In October amyanger opened up the core once more and rebuilt its physics, with real ideas about neutrons, decay heat and xenon behind the gauges, and made sure that a good operator can hold it.
+It began in the summer of 2025 as a little experiment. Then came two days in January when amyanger simply didn't stop: difficulty levels, a turbine, xenon, weather, a diesel, a containment, a hungry city. That October amyanger went back in and rebuilt the physics, so that the neutrons, the leftover heat and the dreaded xenon behave as they should, and a good operator really can hold it steady. Can you?
 
 ## Credits
 

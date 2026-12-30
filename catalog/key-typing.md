@@ -1,17 +1,17 @@
 **( ^.^) PRACTICE DELIBERATELY, TYPE BEAUTIFULLY.**
 
-There is a small cat in the corner, and it blinks at you. In the middle of the screen, a few lines of words. The clock waits politely until your first letter, and then it does not wait at all.
+How fast do you *really* type? There's one way to find out. A few lines of words, a clock that waits politely for your first letter, and a small cat in the corner that blinks at you and passes no judgment at all.
 
-Land the last word and the bars go up: how fast you really were, second by second, with a little red dot under every slip. Beat yourself and a star appears. Lose, and **Tab** is right there.
+Land the last word and up come the bars: your speed, second by second, with a little red dot under every slip. Beat your best and there's a star. Miss it by one word a minute, and **Tab** is right there. You know how this goes.
 
 - **Against the clock**: 15, 30, 60 or 120 seconds
 - **Against a count**: 10, 25, 50 or 100 words
 - **Quotes**: short, medium or long, from Benjamin Franklin to Linus Torvalds
-- **Harder, if you ask**: add punctuation, numbers, or both
-- **Personal bests**, one for every mode and length, kept between sessions
-- **Eight themes**: Catppuccin Mocha, Monkeytype, Tokyo Night, Nord, Gruvbox Dark, Rosé Pine, Dracula and Everforest
+- **Harder, if you dare**: add punctuation, numbers, or both
+- **Personal bests**, one for every mode and length
+- **Eight lovely themes**: Catppuccin Mocha, Monkeytype, Tokyo Night, Nord, Gruvbox Dark, Rosé Pine, Dracula and Everforest
 
-Every keystroke counts: **Backspace** mends the word, never the accuracy.
+And no cheating: **Backspace** mends the word, but never your accuracy.
 
 ## Controls
 
@@ -22,7 +22,7 @@ Every keystroke counts: **Backspace** mends the word, never the accuracy.
 
 ## History
 
-key arrived on 26 December 2026. Its author, 12errh, had weighed up four ways to build a terminal program, wrote the comparison down in the project's notes, and went with Rust and Ratatui to keep it small: the whole trainer, words and quotes included, is well under a megabyte.
+Monkeytype is the typing site that has eaten so many lunch breaks. 12errh wondered how small and quick a thing like that could be as a program of its own. Very, it turns out! key arrived the day after Christmas 2026, words, quotes and cat included, at well under a megabyte.
 
 ## Credits
 

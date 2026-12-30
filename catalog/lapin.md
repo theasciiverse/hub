@@ -1,8 +1,8 @@
 **THE GRASS IS OVER THERE. YOU ARE OVER HERE. EVERYBODY IN BETWEEN IS HUNGRY.**
 
-You're a small white rabbit in the middle of a village. Beyond the last house lies the meadow, green all the way around. You take one step. In five houses, somebody takes one too.
+Lapin is a puzzle about one small white rabbit and a very bad neighborhood. You take a step. Then *everybody* takes a step. The fox heads straight for you, but he has to go around the wall. The hunter is still turning to aim. And the pink knight next door has just put on his boots!
 
-That's all of Lapin: you move, then the whole world moves. Nothing happens until you do, so take your time and look at the map. The fox in the house on the left is coming straight for you, but he has to go around the wall. The hunter is still turning to aim. And the pink knight next door has put on his boots.
+Nothing moves until you do, so take your time, look at the map, and work out how to get to that lovely green grass in one piece. "Your kids don't need to read it," says the maker about the help screen: "they'll remember the rules if you explain them once."
 
 ## Who lives here
 
@@ -36,7 +36,7 @@ If the colors are hard to tell apart, `av play lapin play -c` shows the animals 
 
 ## History
 
-Denys Séguret writes well-loved terminal tools, the file browser broot among them. In February 2020 he started something smaller, and described it as a game he made under the supervision of his kids. Within three days there were foxes, a win, a loss and a pink knight. *Lapin* is French for rabbit.
+Denys Séguret makes terminal tools that people swear by, the file browser broot among them. In February 2020 there came an assignment from higher up: the kids wanted a game. So this one was built, in Denys's own words, "under direction of my kids", and within three days they had foxes, a way to win, a way to lose and a pink knight. *Lapin* is French for rabbit.
 
 ## Credits
 

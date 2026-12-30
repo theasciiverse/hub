@@ -2,11 +2,11 @@ schema_version = 1
 id = "halfball"
 kind = "game"
 title = "Half Ball"
-description = "Chalk up! 8-ball, 9-ball, carom and snooker on a table you can turn in your hands: real spin, draw and jump shots, against the computer or a friend, with FooBillard's own physics."
+description = "Rack 'em up! 8-ball, 9-ball, carom and snooker on a 3D table you can grab and turn with the mouse. Real spin, real jump shots, and an opponent who doesn't mind waiting."
 year = 2001
 license = "GPL-2.0-only"
 repo = "theasciiverse/halfball"
-provenance = "Florian Berger wrote FooBillard in 2001, and Holger Schäkel carried it on as FooBillard++ from 2010 to 2013. Half Ball brings its physics, rules and computer player to the terminal."
+provenance = "Florian Berger's FooBillard brought 3D billiards to Linux in 2001, and Holger Schäkel kept it rolling as FooBillard++. Half Ball gives their beautiful physics a table made of text."
 topics = ["billiards", "pool", "snooker", "8-ball", "sports", "3d", "vs-computer", "two-players", "gamepad", "rust"]
 genre = "sports"
 

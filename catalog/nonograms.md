@@ -1,8 +1,8 @@
-**There's a cat in this grid. All you get is numbers.**
+**THERE'S A CAT HIDING IN THESE NUMBERS. GO FIND IT!**
 
-Eleven, says the third row, and the grid is eleven squares wide. So that's all of them: fill the row. The first column says seven, out of eight squares, so wherever they start, the six in the middle are certain. Two ears turn up. Then a nose. And then the last number is used up, the grid falls away, and a ginger cat looks back at you in color.
+A nonogram is a picture that's been turned into arithmetic. The numbers along the edge say how many squares to fill in each row and column, and the rest is up to you. Eleven, says the third row, and the grid is eleven squares wide? Fill the lot! Seven out of eight? Then the middle six are certain, wherever they start. Click, click, click. Two ears turn up. A nose. And then the grid falls away, and a ginger cat looks back at you in full color.
 
-Fourteen pictures are hidden here, and **somebody drew every one of them by hand**. No generator made these grids: they're a house with a window, a cup of coffee with a handle, a rocket ready to go. Each has exactly one solution, so the picture you find is the one that was meant.
+It's that moment, fourteen times over, and **every picture was drawn by hand**. There are no random grids here and no guessing, ever: each puzzle has exactly one answer, and there's always a way to prove the next square.
 
 ## Fourteen pictures
 

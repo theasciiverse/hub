@@ -1,8 +1,8 @@
 **"IT'S URGENT! DO YOU HAVE AN [UMBRELLA]?"**
 
-You do. It's right at the end of the shelf, below the tissues. Type `umb`, press Enter, and it's on the table. Type `deal`, and the delivery rider is gone, 25 credits lighter and a good deal drier. Next!
+You do! Type `umb`, press Enter, and it's on the counter. Type `deal`, and the delivery rider is out the door, 25 credits lighter and a good deal drier. Next!
 
-Everything in this little shop happens at the keyboard. There's one box in the middle of the screen, and whatever you type into it, the shop finds: goods, bottles, the furnace, the front door. No menus, no mouse. After a day or two your fingers know where the noodles are.
+This is a shopkeeping game **played entirely by typing**. There's one box in the middle of the screen, and whatever you type, the shop finds it: noodles, bottles, the furnace, the front door. No menus, no mouse. It's clumsy for about five minutes, and then your fingers know where everything is and you feel like the fastest shopkeeper in town.
 
 ## Who's at the counter?
 
@@ -35,7 +35,7 @@ Every start is a new shop with 100 credits in the till; nothing is saved.
 
 ## History
 
-qubaitian wrote probably_typo in November 2026, in Python with Textual, for the browser and the terminal alike. The words you type were English from the beginning, in a game that was otherwise Chinese, so the shop has always been a quiet little vocabulary lesson, too.
+qubaitian opened the shop in November 2026, in Chinese. The words in brackets, though, the ones you actually type, were English right from the start, which makes this a corner shop, a typing game and a sneaky little vocabulary lesson, all behind one counter.
 
 ## Credits
 

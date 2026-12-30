@@ -2,12 +2,12 @@ schema_version = 1
 id = "drift"
 kind = "art"
 title = "drift"
-description = "Planets wheel around a braille sun, plasma glows, a bonsai grows leaf by leaf and lets its petals fall: fourteen quiet scenes, one after another, for as long as you care to look."
+description = "Fourteen little shows for an idle terminal: a solar system with a passing UFO, glowing plasma, a bonsai that sheds its petals, a bouncing logo that sometimes hits the corner. In ten color themes."
 year = 2026
 new = true
 license = "MIT"
 repo = "theasciiverse/drift"
-provenance = "phlx0 began drift in March 2026 with four scenes, stars, rain, particles and waves, to give an idle terminal something to do. By September there were fourteen, the bonsai last."
+provenance = "phlx0 made drift to turn \"idle time into ambient art\". It began with stars, rain, particles and waves, and the bonsai, the prettiest of the lot, was the last to arrive."
 changes = "PATCHES.md"
 topics = ["screensaver", "ambient", "relaxing", "solar system", "plasma", "bonsai", "game of life", "clock", "themes", "go"]
 

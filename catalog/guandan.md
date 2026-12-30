@@ -1,8 +1,8 @@
 **FOUR TENS ON THE TABLE. YOUR PARTNER HAS TWO CARDS LEFT. DO YOU HAVE ANYTHING BIGGER?**
 
-Guandan means "throwing eggs", and nobody at the table is gentle about it. Two decks are shuffled together, everybody gets 27 cards, and then it's a race to get rid of them. Pairs, straights, full houses: whatever is led, you follow with the same, only higher. Or you've had enough of being polite, and throw a bomb.
+Guandan means "throwing eggs", and nobody throws them gently. Two decks get shuffled together, everybody picks up 27 cards, and the race is on to get rid of them. Pairs, straights, full houses: follow with the same, only higher. Or stop being polite and **drop a bomb**.
 
-It's one of China's favorite card games, and it has never been this easy to sit down at the table.
+Millions of people in China play this, loudly, and it's easy to see why. It's fast, it's sneaky, you've got a partner to rescue, and just when you think you've won, somebody has five of a kind. This is your seat at the table.
 
 ## You are not alone
 
@@ -38,7 +38,7 @@ The other three chairs are taken by the computer. *Beginner* leaves you time to 
 
 ## History
 
-Guandan grew up in Huai'an, in the east of China, out of older games where you climb over each other's cards, and from there it went around the country. vic began this one in June 2026 with the rules and the computer players, and kept at it all summer, until the strongest of them could look some moves ahead.
+Guandan grew up in Huai'an, in the east of China, out of older games where you climb over each other's cards, and then it took the country by storm. "Tonight, let's open a table," says vic's own page, and that's the spirit of it. vic taught the computer the rules in June 2026 and then kept sharpening the players all summer, until the best of them could think several moves ahead and remember every card you threw.
 
 ## Credits
 

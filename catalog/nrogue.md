@@ -1,18 +1,18 @@
-**YOU CAME HERE FOR A VACATION. THE MINE HAD OTHER PLANS.**
+**WORST. VACATION. EVER.**
 
-It's a quiet village with a pond, a chapel, a shop and a road down the middle. People are friendly and a little odd. One of them collects junk for a living, one swears the mines are enchanted, and one is a small girl in cat ears who tells you what she overheard from the grownups: a miner died down there in a quarrel, and he didn't stay dead.
+All you wanted was some peace and quiet. And the village is lovely: a pond, a chapel, a shop, friendly people. Slightly odd people. One collects junk for a living, one swears that the mines are enchanted, and a small girl in cat ears tells you what she overheard from the grownups: a miner died down there in a quarrel, and *he didn't stay dead*.
 
-So you pack your padded surcoat and three watery potions, and you go and look.
+So you pack your padded surcoat and three watery potions, and you go and look. Of course you do.
 
-The way down begins with rats and bats and crumbling tunnels. Then the mines run into caves nobody dug, the caves run into halls that somebody certainly did, and under the halls it simply gets dark. Every mine is new, every village has a new name, and when you fall, you fall. An obituary records how many turns you lasted, what you carried and what you took with you.
+NROGUE is **a big, generous, old-school roguelike**. It starts with rats, bats and crumbling tunnels. Then the mines run into caves that nobody dug, the caves run into halls that somebody certainly did, and under the halls it simply gets dark. The mine is new every time, even the village gets a new name, and when you fall, you get an obituary listing everything you took with you.
 
-- **Three walks of life**: a soldier on leave, a thief lying low, an arcanist on a final errand, or build a no one of your own
-- **Sixteen floors** under the village, through mines, catacombs, the Lost City and the dark below it
-- **A town worth talking to**, with shops, repairs, shrines and gossip
-- **Gear that wears out**, potions and scrolls you don't recognize, wands, bows, and things better left cursed
-- **A compass** in the corner that remembers where the stairs are, once you've seen them
+- **Three heroes**: a soldier on leave, a thief lying low, an arcanist on a last errand. Or build a nobody of your own
+- **Sixteen floors**: mines, catacombs, the Lost City, and whatever is below it
+- **A village worth talking to**, with shops, repairs, shrines and excellent gossip
+- **Mystery loot**: potions and scrolls you don't recognize, wands, bows, and things better left cursed
+- **A compass** that remembers where the stairs are, once you've seen them
 
-The author is still digging, and there's no ending down there yet. If you ever stand on the lowest floor, there's a piece of paper on the ground. Read it, and be proud. There's no saving either: a run is one sitting, the way your grandfather crawled.
+There's no saving: a run is one sitting, the way your grandfather crawled. And there's no ending either, because xterminal86 is still digging. But if you ever stand on the lowest floor, there's a piece of paper on the ground. Read it, and be proud!
 
 ## Controls
 
@@ -26,7 +26,7 @@ The author is still digging, and there's no ending down there yet. If you ever s
 
 ## History
 
-xterminal86 began NROGUE in September 2018 as a personal dare: write a game with the least you can get away with, "just like in old times, when all you had was a single binary file". A roguelike it had to be, then. More than twelve hundred commits later the dare has a village with a life of its own, and the villagers have picked up quite a few habits from other people's games. See how many you recognize.
+"I decided to challenge myself by making a game with the minimal requirements possible," writes xterminal86. "And what games are known for using terminal graphics? That's right: roguelikes." That was in 2018. More than twelve hundred changes later, the challenge has a village with a life of its own, and the villagers have picked up quite a few habits from other people's games. See how many you recognize. As for the name: "It probably should've been named ncrogue or something, but whatever."
 
 ## Credits
 

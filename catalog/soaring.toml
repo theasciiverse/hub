@@ -2,12 +2,12 @@ schema_version = 1
 id = "soaring"
 kind = "game"
 title = "Soaring"
-description = "No engine, only height and the air. Ride the wind over snowy mountains by sailplane, hang glider or paraglider, or pull on a wingsuit and thread the rock at 210 km/h, rolling and flipping as you go."
+description = "No engine, no fuel, no hurry. Ride the wind over snowy peaks by sailplane, hang glider or paraglider. Or put on a wingsuit, jump off the summit and thread the needle at 210 km/h!"
 year = 2026
 new = true
 license = "MIT"
 repo = "theasciiverse/soaring"
-provenance = "Asciiverse made Soaring in Rust in 2026, for the love of flying without an engine. Its valley is imaginary, in the spirit of New Zealand's high country."
+provenance = "We made Soaring for the love of flying without an engine. The valley exists only here, but if it reminds you of New Zealand's high country, that's no accident."
 topics = ["gliding", "flight", "3d", "wingsuit", "sailplane", "stunts", "relaxing", "gamepad", "real-time", "rust"]
 genre = "sports"
 

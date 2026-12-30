@@ -1,21 +1,21 @@
-**THE STANDS ARE FULL, THE SAUSAGES ARE OVERPRICED, AND A THUG WITH A SLING IS WAITING FOR YOU ON THE SAND.**
+**STEP UP, STEP UP! ONE FARMER'S BOY, TWO HUNDRED GOLD PIECES, AND A THUG WHO CAN'T WAIT TO MEET HIM!**
 
-Regal City had a problem with thieves, and another one with the vigilantes who chased them. King Reginald Hornbluff solved both: he cleared the town square, built an arena, and invited everybody to settle it there in front of a paying crowd, at three gold pieces a head. That was the first night of The PIT. These days warriors come from everywhere, and tonight it's you, a farmer's boy with two hundred gold pieces, a loincloth and your bare hands.
+Regal City had a thief problem. It also had a vigilante problem. King Reginald Hornbluff solved both by building an arena, letting them sort it out in there, and charging three gold pieces a head to watch. It was a smash hit. Tonight's new attraction is you, in a loincloth.
 
-So buy a sword. Then pick a fight, square by square: close in, swing, keep out of the way of arrows, beg for mercy if you must. Win, and there is gold, a better blade and a stronger enemy. Thugs and Robbers come first. Then warriors, elves, heroes and sorcerers, who all have something rude to say about your chances. At the far end wait Odin, Loki and Thor, and beyond them the title of Immortal.
+Buy a sword! Then get out on the sand and fight, square by square: close in, swing, dodge the arrows, beg for mercy if you must. Win, and there's gold, a better blade and a bigger enemy. Thugs and Robbers come first, then warriors, elves, heroes and sorcerers, every one of them with something rude to say. At the very top wait Odin, Loki and Thor, and beyond them the title of **Immortal**.
 
-Between fights there's the city:
+And when you've patched yourself up, there's a whole city to get into trouble in:
 
-- **The tavern**, where a halfling reaches for your purse and you have one keypress to catch him. Keep drinking and you may meet the old Wizard with something to sell, or a man in black who asks you to follow him
-- **The gambling hall**: blackjack, five card stud, craps, roulette and a one arm bandit
-- **The magic shop** with rings, wands and potions, and a price for telling you what they are
-- **The healer**, whom you will get to know well
+- **The tavern**, where a halfling goes for your purse and you've got one keypress to catch him. Stay a while and you may meet the old Wizard with something to sell, or a man in black who'd like you to follow him
+- **The gambling hall**: blackjack, five card stud, craps, roulette and a one-armed bandit
+- **The magic shop**: rings, wands and potions, and a fee for telling you what they do
+- **The healer**, who will soon know you by name
 - **The Log of Day**, where everybody can read who beat you
-- **The Challenge board**: every name on your machine has a gladiator, and you can fight your brother's while he's at school
+- **The Challenge board**: everybody on your machine gets a gladiator, so you can thrash your brother's while he's at school
 
-You choose your own battle cry at the start, and the words you'll say when you lose. Pick good ones. You'll be seeing both.
+You write your own battle cry, and your own famous last words. Pick good ones. You'll be seeing both.
 
-A tip from the stands: a **Long Sword** first, armor second, and see the healer before you feel brave.
+A tip from the stands: **Long Sword** first, armor second, and visit the healer *before* you feel brave.
 
 ## Controls
 
@@ -30,9 +30,9 @@ Your fighter is saved when you leave with **X**, ready for tomorrow.
 
 ## History
 
-In 1990 you played this by telephone. James R. Berry wrote The PIT for bulletin boards, computers in people's homes that took one caller at a time, and sold it through his Midas Touch Software; the numbers on the main screen are the ones you'd have dialed. Players had their minutes for the day, spent them on the sand, and came back tomorrow to see who had killed them overnight. He kept adding to it until version 4.17 in 1995.
+In 1990 you played this by telephone. A bulletin board was a computer in somebody's home that took one caller at a time, and The PIT was one of the games people dialed in for: you got your minutes for the day, spent them on the sand, and called back tomorrow to find out who had killed you overnight. James R. Berry sold it through Midas Touch Software (those numbers on the main screen are the ones you'd have dialed) and kept improving it until 1995.
 
-Berry died in 1999, in his early thirties. Doug Rhea later recovered his source code from old development disks and Chris Johnson made a new version from it. Then Stephen Hurd, known to the BBS world for SyncTERM, took it from there, and in 2026 brought the whole game to today's machines, down to the fighters' statistics. The log-on screen is registered to the memory of James Berry and Doug Rhea.
+Berry died in 1999, only in his early thirties, and The PIT could easily have gone with him. But Doug Rhea rescued the source code from old development disks, Chris Johnson made a new version from it, and Stephen Hurd, whom BBS fans know for SyncTERM, took it from there. In 2026 the whole game was back, on today's computers. The log-on screen is registered to the memory of James Berry and Doug Rhea.
 
 ## Credits
 

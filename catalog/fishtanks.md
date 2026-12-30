@@ -1,23 +1,19 @@
-**Three fish, some kelp, fifty dollars and a bag of food.**
+**AN AQUARIUM. A FISHING GAME. A CASINO. A DUNGEON. YES, ALL IN THE SAME TANK.**
 
-Leave it open beside your work. The fish drift about, blow bubbles, chase crumbs and now and then lose their heads and race from one glass to the other. Nobody needs you. Then you type `/fish`, just once, to see what happens.
+Fishtanks starts out as the nicest thing you can leave open beside your work: a few fish, some kelp, bubbles. They swim, they eat, they do zoomies. You could stop right there and be happy.
 
-**Something bites.** You steer it with the arrows, you reel while the block is green, and up comes a Nishiki with a tail like a curtain. You name it. It swims off to join the others, and from now on it's *yours*, with its own weight, its own appetite and its own price at the shop.
+But type `/fish`. **Something bites!** Steer it with the arrows, reel while the block is green, and up comes a Nishiki with a tail like a curtain. Give it a name, drop it in the tank, and it's yours. Now you want another one. Now you want a bigger tank. And that's when Fishtanks starts showing you what it's been hiding:
 
-And that was the quiet part.
+- **More than ninety kinds of fish**, from the honest goldfish to legends that live in only one sort of tank and never turn up in the shop
+- **Tanks with rules of their own**: coral, candy, a desert where lights come down at night, a haunted one that puts up a little grave for everyone you've lost
+- **A ten-floor dungeon under the gravel**: pick four fish, take the elevator down, and fight monsters for treasure. Fat fish last longer, quick fish get more turns, and on Normal everybody comes home
+- **Tollomind's casino**, run by a small shark in a gold bow tie. Play money only, though he does take fish. There's a claw machine full of stitched toys, too
+- **Computers made of fish.** Wire the right ones together and they become switches. Wire up enough switches and you've built a calculator. Out of fish!
+- **Coffee.** It makes you reel faster. For the milk, you'd have to know a cow
 
-- **More than ninety kinds of fish**, from the plain goldfish to legends that live in one sort of tank and are never for sale
-- **Tanks with their own rules**: coral, candy, a desert where lights come down at night, a haunted one that puts up a little grave for everyone you lost
-- **A dungeon under the gravel**: take four fish down the elevator, ten floors of monsters, chests and odd bargains. A fat fish lasts longer, a quick one gets more turns. On Normal everybody comes home
-- **Coffee.** It makes you reel faster. For the milk you'd have to know a cow
-- **A casino run by Tollomind**, a small shark in a gold bow tie, for play money. He also takes fish. In the corner stands a claw machine full of stitched toys
-- **Fish you can wire together**: with the right parts a fish becomes a switch, and enough switches become a calculator
+You play by typing, like in a shell: `/feed`, `/shop`, `/index`. **Tab** finishes the word and `/help` has the whole list. Anything without a slash is just said out loud, to the fish.
 
-**You type to it**, the way you'd type to a shell: `/feed`, `/shop`, `/index`. **Tab** finishes the word and `/help` has the list. Anything without a slash is simply said out loud. Most of the time nobody is listening.
-
-It's a slow burn. A second tank costs three thousand dollars, you earn it fish by fish, and the strange things keep out of sight until then. Nobody goes hungry while you're away and nobody grows old. A fish can still be lost, at Tollomind's table or on a dive you chose to make a hard one, and where it goes then is one of the things to find out.
-
-It saves itself all the time and looks good from a corner of the screen up to a whole wall.
+Give it time. You start with three fish and fifty dollars, the second tank costs three thousand, and the strangest things wait until you've earned it. Nobody starves while you're away and nobody grows old, so come and go as you please.
 
 ## Controls
 
@@ -36,7 +32,7 @@ A game from the original Fishtanks comes along by itself the first time. `/expor
 
 ## History
 
-The first commit, in May 2026, is called *initial glupglup*. Most of those since end in *glupglup* too: shopping time, coffee and bait time, koi sway. Somewhere between the kelp and the koi the aquarium grew a casino, an afterlife and ten floors of dungeon. It thanks two older aquariums for the idea, one of them the famous *asciiquarium*.
+Daniel Retamal set out in May 2026 to make an aquarium for the terminal, in the spirit of the famous *asciiquarium*. Then somebody, presumably Daniel, had an idea. Then another. You can follow it in the names of the updates, which sound like a fish telling a story: *initial glupglup*, shopping time, coffee and bait time, koi sway. A casino, an afterlife and ten floors of dungeon later, it's still an aquarium. Mostly.
 
 ## Credits
 

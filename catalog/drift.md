@@ -1,8 +1,10 @@
 **Your terminal works hard all day. Let it daydream.**
 
-A small sun burns in the middle of the screen and eight planets circle it, one of them ringed. Now and then an asteroid swings past. Wait a little longer and a flying saucer stops by, hovers, thinks better of it and leaves. Then the picture fades, and your whole window is glowing plasma.
+drift is a screensaver in the grand old sense: something so nice to look at that you forget what you were doing. **Fourteen scenes**, half a minute each, one melting into the next.
 
-drift plays **fourteen quiet scenes**, half a minute each, round and round. A bonsai grows out of its pot, holds still for you, and lets its petals fall. Three waves breathe in and out. A maze carves itself, then crumbles. There is nothing to win and nothing to do, which is the idea.
+A sun burns with eight planets around it, and if you wait, a flying saucer drops by, hovers, thinks better of it and leaves. Plasma fills the window from edge to edge, straight out of an old demo. A bonsai grows from its pot, twig by twig, holds still for you, and lets its petals fall. Stars rush at you. A maze carves itself and crumbles away.
+
+And yes, there's a bouncing logo. And yes, it does hit the corner sometimes. It even flashes when it does!
 
 ## The scenes
 

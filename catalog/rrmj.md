@@ -1,8 +1,8 @@
-**THREE STRANGERS, 136 TILES, AND ONE WORD THAT MAKES EVERYBODY NERVOUS: RIICHI.**
+**THREE STRANGERS, 136 TILES, AND ONE WORD THAT MAKES EVERYBODY NERVOUS: RIICHI!**
 
-You draw a tile. You throw a tile. Around the table, three others do the same, and every tile that lands is a small confession. South just threw a red dragon. North won't touch the bamboos. And you're sitting on three runs and a pair, one tile away from saying it out loud.
+You draw a tile. You throw a tile. So does everybody else, and every tile that lands is a small confession. South just let go of a red dragon. North won't touch the bamboos. And you're one tile away from a hand so pretty that you want to frame it.
 
-This is **riichi mahjong**, the Japanese four-player game: closer to rummy with secrets than to the mahjong where you clear matching pairs off a pile. (If that's the one you're after, it's in the catalog too, as Mahjongg.) Here you build a hand of four sets and a pair before anybody else does, and you try not to throw the tile somebody is waiting for.
+This is **riichi mahjong**, the Japanese four-player game, and it has all the nerve of poker with much better-looking pieces. You build a hand of four sets and a pair, and you try not to throw the very tile somebody is waiting for. (Looking for the one where you clear matching pairs off a pile? That's in the catalog, too, as Mahjongg.)
 
 ## Never played? Sit down anyway
 
@@ -33,7 +33,7 @@ The table only offers a move when you can make it, with its key beside it.
 
 ## History
 
-Mahjong came to Japan from China early in the twentieth century, and Japan kept adding suspense: the riichi bet, the dora that turn a modest hand into a loud one, the rule that you can't win on a tile you threw away yourself. Gigas002 started rrmj in June 2026, gave it a rules engine of its own, and had the first release on the table by Christmas Eve.
+Mahjong came over from China early in the twentieth century, and Japan promptly turned up the drama: the riichi bet, the bonus tiles that turn a modest hand into a monster, the rule that you can't win on a tile you threw away yourself. Gigas002 wrote a rules engine of its own for all this, and dealt the first public hand on Christmas Eve 2026. Merry Christmas, and please don't throw the red dragon.
 
 ## Credits
 

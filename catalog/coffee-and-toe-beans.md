@@ -1,8 +1,8 @@
-**THE TABLE BY THE WINDOW IS FREE. IT USUALLY IS.**
+**COME IN, IT'S RAINING! THE TABLE BY THE WINDOW IS FREE.**
 
-Outside, rain runs down the glass and the zinc roofs of Paris shine. Inside, the lamps are on, the radiator ticks, and somebody has written today's drinks on the chalkboard and drawn a little paw beside the prices. You sit down. On the windowsill a cream-colored cat with one blue eye and one amber eye pretends not to have noticed.
+Coffee and Toe Beans is a small cat café on the rooftops of Paris, and it's **the coziest thing you can put in a terminal**. Rain runs down the glass. The lamps are on. Somebody has chalked up today's drinks and drawn a little paw beside the prices. On the windowsill, a cream-colored cat with one blue eye and one amber eye is pretending not to have noticed you.
 
-There's nothing to win here and nowhere to be. Order something, watch the weather, leave the café open beside your work. Every ten or twenty minutes, somebody with whiskers may come by to see what you're up to.
+There's nothing to win here and nowhere to be. Order something warm, watch the weather, and leave the café open while you work. Every ten or twenty minutes, somebody with whiskers may drop by to see what you're up to.
 
 ## The regulars
 
@@ -34,9 +34,9 @@ The café is one big picture and wants a window of 104 by 42. If yours is smalle
 
 ## History
 
-The café belongs to Nala, who is never there. You know her by the books on the bottom shelf, the cups that don't match, and a note tucked into the menu: "Please don't feed the cats. They will lie to you."
+The café belongs to Nala, who is never there. You'll know her by the books on the bottom shelf, the cups that don't match, and a note tucked into the menu: "Please don't feed the cats. They will lie to you."
 
-Natalie Lam opened its doors in November 2026. The room, the menu and all three cats were in place within two days; the journal and the little cards that introduce the cats followed before the month was out.
+Natalie Lam opened the doors in November 2026. The room, the menu and all three cats moved in within two days, and the journal on the bookshelf, where the café remembers your best moments, followed before the month was out.
 
 ## Credits
 

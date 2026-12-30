@@ -2,12 +2,12 @@ schema_version = 1
 id = "another-rift"
 kind = "game"
 title = "Another Rift"
-description = "Needs your own copy of Another World (GOG or Steam)! A lightning strike, a particle accelerator, and Lester Knight Chaykin is torn into an alien world: Eric Chahi's 1991 classic, polygon by polygon in your terminal."
+description = "Needs your own copy of Another World (GOG or Steam)! Lightning, lasers, a very large beast and one unlikely friend: Eric Chahi's 1991 masterpiece, polygon by polygon in your terminal."
 year = 1991
 old = true
 license = "GPL-3.0-or-later"
 repo = "theasciiverse/another-rift"
-provenance = "Eric Chahi designed, programmed and drew Another World largely alone, with music and sound by Jean-François Freitas, and Delphine Software released it in 1991. It ran on a small virtual machine of his own, which Another Rift rebuilds for the terminal."
+provenance = "Eric Chahi made Another World almost single-handedly, art, code and story, with music and sound by Jean-François Freitas. In 1991 it looked like nothing else on Earth. It still does."
 topics = ["cinematic", "platformer", "science fiction", "polygons", "classic", "needs game files"]
 genre = "platformer"
 

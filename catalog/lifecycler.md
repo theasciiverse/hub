@@ -1,12 +1,12 @@
-**Somebody left an aquarium in your terminal. The fish look hungry.**
+**A real glass tank, in 3D, in your terminal. Go on, tap the water.**
 
-A real little glass tank in 3D, with a wooden frame, coral, pebbles and the sky shining through. Two snails plod across the gravel. A starfish thinks about moving. And then a tiny fish pops up from the bottom, and another, and before you know it you have names for them.
+Coral, pebbles, a wooden frame, sky shining through the glass. Two snails plod across the gravel. A starfish thinks about moving. And a tiny fish has just popped up from the bottom and is looking at you as if you had food.
 
-Click in the water and food drifts down. Watch who notices first! **Fed fish grow**, slowly, from a sliver of color into something quite stately. They get old, too. When a fish's time is up, a small skeleton sinks into the gravel, and out of the gravel comes a new one. That's the whole story, going round and round, and it's surprisingly hard to look away.
+You do have food! Click anywhere and a pellet drifts down. Watch who gets there first. **Fish that eat, grow**, from a sliver of color into something quite stately. They get old, too: a small skeleton sinks into the gravel one day, and out of the same gravel comes somebody new. Round and round it goes, and it's surprisingly hard to look away.
 
-Tap **Space** and the light goes off. The sky disappears, a warm glow comes up from below, and the tank turns into the best night light a terminal ever had.
+Then tap **Space**. The sky goes dark, a warm glow comes up from below, and your aquarium is a night light.
 
-Nothing to win, nothing to lose, nobody asks you to log in. Put it on the second screen, drop in a pinch of food when you walk past, and get on with your day.
+There's no score, no goal and nothing to lose. It's a fidget toy with fins. Put it on your second screen, drop in a pinch of food when you walk past, and see who's grown.
 
 ## Controls
 
@@ -26,7 +26,7 @@ Nothing to win, nothing to lose, nobody asks you to log in. Put it on the second
 
 ## History
 
-cxreiff built lifecycler in one week of July 2024 for the fifth Bevy game jam. The theme was cycles, so the fish got a life cycle. It was also a test drive for his library that lets programs made with the Bevy game engine draw in a terminal.
+The fifth Bevy game jam, in July 2024, gave everybody one week and one word: cycles. cxreiff thought of fish. The tank was also a test drive for something bigger, cxreiff's own way of getting 3D scenes into a terminal, and it's still one of the prettiest arguments for it.
 
 ## Credits
 

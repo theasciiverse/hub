@@ -1,12 +1,12 @@
-**A hand comes into the picture and draws a clown. Then it leaves him to it.**
+**HE MAY WELL BE THE FIRST CARTOON STAR EVER, AND HE'S HAVING A TERRIBLE DAY.**
 
-And off he goes! A top hat, a lady at the theater with the most enormous feathers, a balloon, a soldier with a very long sword. Nothing keeps its shape for long. The clown climbs into a bottle, the bottle opens into a flower, and the flower's stem turns out to be the trunk of an **elephant**. He loses his head once or twice, and there is glue for that.
+A hand comes into the picture, draws a clown and leaves him to it. And off he goes! There's a gentleman with a top hat, and a lady at the theater with the most enormous feathers. He climbs into a bottle, the bottle opens into a flower, and the flower's stem turns out to be the trunk of an **elephant**. He loses his head once or twice. There's glue for that.
 
-Émile Cohl made Fantasmagorie in 1908, and it is **often called the first cartoon**. It has no story to follow and no words to read. One line turns into the next, the way a doodle grows in the corner of a page, and well over a hundred years later it is still funny.
+This is *Fantasmagorie*, drawn by Émile Cohl in 1908 and **often called the first cartoon ever made**. There's no plot and not a single word. One line just keeps turning into the next, like the best doodle anybody ever drew in the margin of a schoolbook. It's well over a hundred years old, and it's still funny.
 
-Here the film plays in your terminal from the first line to the last. Every drawing was traced, so nothing is a blurry copy: the lines are drawn fresh for your window, in fine white dots on black, sharp at any size. Make the window big and watch the feathers.
+And it was made for this. White lines on black: it could have been drawn for a terminal. We traced every drawing, so the whole film plays here from the first line to the last, crisp at any size. Make your window big and enjoy those feathers.
 
-It takes less than two minutes, and it is a silent film, so there is no sound. Hum something.
+It lasts under two minutes, and it's silent. Hum something.
 
 ## Controls
 
@@ -26,7 +26,7 @@ It takes less than two minutes, and it is a silent film, so there is no sound. H
 
 ## History
 
-Émile Cohl was a Paris caricaturist past fifty when he took up film. He drew Fantasmagorie by hand, one picture after another, in dark lines on white paper, and the film was printed in reverse, so that it looks like chalk on a blackboard. The hand you see at the beginning, and again when the clown needs repairs, was filmed in front of the camera. Gaumont first showed it in Paris on August 17, 1908.
+Cohl was a well-known Paris caricaturist, already past fifty, when he fell for the movies. He drew this one by hand, picture after picture, in dark lines on white paper, and then had a bright idea: print it in negative, and it looks like living chalk on a blackboard. The hand that draws the clown, and comes back to mend him, is a real one, filmed in front of the camera. Gaumont showed the film in Paris on August 17, 1908, and cartoons have been falling off things ever since.
 
 ## Credits
 

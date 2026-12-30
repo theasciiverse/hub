@@ -2,11 +2,11 @@ schema_version = 1
 id = "fantasmagorie"
 kind = "movie"
 title = "Fantasmagorie"
-description = "Émile Cohl's 1908 film, often called the first cartoon: a hand draws a clown, and a bottle becomes a flower, the flower an elephant. Silent, white on black, every line traced for your terminal."
+description = "The film often called the very first cartoon! In 1908 a hand drew a clown, and nothing has held still since: a bottle becomes a flower, the flower an elephant. Two silent, gleefully silly minutes."
 year = 1908
 license = "MIT"
 repo = "theasciiverse/fantasmagorie"
-provenance = "Émile Cohl drew and filmed Fantasmagorie for Gaumont in Paris, where it was first shown on August 17, 1908. The lines were traced from the film, drawing by drawing, in 2026."
+provenance = "Émile Cohl was past fifty, and famous in Paris for his caricatures, when he drew this film by hand in 1908. Every drawing you see here was traced from it, one at a time."
 topics = ["cartoon", "animation", "silent film", "short film", "line drawing", "clown", "elephant", "1908", "france", "braille"]
 old = true
 

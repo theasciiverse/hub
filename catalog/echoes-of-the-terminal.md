@@ -1,8 +1,8 @@
 **"It was so hot that I couldn't work. I took a cold beer out of the refrigerator, sat down on the porch and put my feet up."**
 
-Says Billy Carver, Tucson, July 1882, when the sheriff asks him where he was during the bank robbery. A nice story. But something in it can't be true, and if you can name it, you're through the door.
+So says Billy Carver of Tucson when the sheriff asks where he was during the bank robbery. A fine alibi! Except that it's **July 1882**. Got him.
 
-You're a data diver, breaking into the network of a machine called ARGOS. Every node is guarded by a file: police reports, diaries, ships' logs, letters from Mars. Each has one lie in it. Type `analyze refrigerator`, and on you go. Type the wrong word, and ARGOS knows a little better where you are.
+That's the game. You're a data diver, hacking into the network of a machine called ARGOS, and every door is guarded by a file: police reports, diaries, ships' logs, letters from Mars. **Each one has a single impossible thing in it.** Type `analyze refrigerator` and you're through. Type the wrong word, and ARGOS knows a little better where you are.
 
 ## What to look for
 

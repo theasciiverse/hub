@@ -1,8 +1,8 @@
-**THE MOON IS YOURS. THE SAKE CUP IS STILL OUT THERE. ONE MORE CARD?**
+**YOU'VE GOT THE MOON. THE SAKE CUP IS STILL OUT THERE. DO YOU STOP, OR DO YOU SAY IT?**
 
-You have a winning hand. You could stop now, take your points and deal the next round. Or you look the computer in the eye and say *koi-koi*: come on! Play on, make it bigger, and hope it doesn't finish first, because then its points are doubled, and it was you who asked for it.
+You have a winning hand! Take your points, and the round is yours. Or look the computer straight in the eye and say *koi-koi*: come on! Then you play for more, and if it finishes before you do, its points are doubled, and you have nobody to blame but yourself.
 
-That one question is the whole game, and it never gets easier.
+That's Koi-Koi, one of Japan's best loved card games: **five minutes to learn, and that one question will haunt you all evening**.
 
 ## Forty-eight flowers
 
@@ -37,9 +37,9 @@ The computer plays at three levels. *Easy* picks a card at random now and then a
 
 ## History
 
-Flower cards grew out of a long quarrel. Portuguese sailors brought playing cards to Japan in the 1500s, the authorities kept banning them for the gambling, and card makers kept inventing new ones without numbers. The deck of twelve months is what came out of it, and Koi-Koi is one of the best loved games played with it.
+Portuguese sailors brought playing cards to Japan in the 1500s, and everybody loved them, except the authorities, who kept banning them for the gambling. So card makers kept inventing new decks that didn't look like the forbidden ones. Out went the numbers. In came pine trees, cranes, cherry blossoms and a full moon, and that's how a cat-and-mouse game with the law left us with the most beautiful cards in the world.
 
-Atsushi Nagase wrote this one in Go in March 2026, by the common Japanese rules, down to the little draw that decides who deals first. A version for the browser followed that summer.
+Atsushi Nagase's version plays by the common Japanese rules, right down to the little draw that decides who deals first.
 
 ## Credits
 

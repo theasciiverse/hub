@@ -1,8 +1,8 @@
-**The laser is on. The target is around the corner. You have one mirror.**
+**ONE LASER. ONE MIRROR. ONE TARGET, AROUND THE CORNER. YOU'VE GOT THIS.**
 
-Put it down in the right place and the red beam swings upward, crosses the floor and lands: the target glows green, and you feel clever. So you press **N**. Now there's a wall in the way, and two mirrors. Then a mirror somebody else left in the worst possible spot. Then a pane of glass that lets the beam through *and* throws a copy sideways, and suddenly you're steering two beams at once.
+Put the mirror down in the right spot and the red beam swings upward, crosses the floor and hits home. The target glows green, and you feel like a genius. So you press **N**. Now there's a wall in the way, and you've got two mirrors. Then somebody has left a mirror in the worst possible place, and you can't move it. Then there's a pane of glass that lets the beam through *and* throws a copy sideways, and suddenly you're steering two lasers at once!
 
-Nothing moves until you do. There's no clock and nothing to lose, only a dark board and the moment when you see it.
+There's no clock and no way to lose. Just a dark board, a beam of light, and the moment when you see it.
 
 ## What's on the board
 

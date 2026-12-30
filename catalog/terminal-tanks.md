@@ -1,10 +1,8 @@
-**"THAT FIRING ANGLE... I HAVE NOT SEEN IT IN AN AGE."**
+**ONE SHELL. ONE WIND. ONE VERY SMUG TANK ON THE OTHER SIDE OF THAT HILL.**
 
-You have inherited a rusty tank and five kinds of shell. Across the valley sits somebody with a better one. The wind is blowing to the left, there is a hill in the way, and it's your turn.
+This is artillery the way it ought to be: turn by turn, on ground that breaks wherever you hit it. Set the angle, set the power, hold your breath. Too short! But now there's a hole in the hill, and next turn you'll shoot right through it. Dig your rival out of cover, drop the floor from under them, or lob one so high that they have time to worry.
 
-So you raise the barrel, add a little power, take some of it off again, and press Space. The shell climbs out of sight, hangs there while you hold your breath, and comes down on the wrong side of the hill. Now there's a hole in the hill. Next turn you'll use it.
-
-That is Terminal Tanks: one shell each, turn by turn, on ground that breaks wherever it's hit. You can dig a rival out of cover, drop the floor from under them, or lob one so high that they have time to worry.
+You start with a rusty heirloom and five kinds of shell. There is **so much** more where that came from.
 
 ## From heirloom to legend
 
@@ -41,7 +39,7 @@ New to this? TUTORIAL on the main menu has four short lessons on a range where t
 
 ## History
 
-ethanlabs101 built Terminal Tanks in the autumn of 2026, in Python and nothing but Python. There isn't a picture or a sound file in it: the skies, the bosses, the explosions and the whole orchestra are worked out while you play.
+ethanlabs101 built all of this in the autumn of 2026, in Python and nothing but Python. That's worth a second look the next time a boss goes up in flames: there's no picture in here, no recording, not a single sound file. Every sunset, every explosion and the whole orchestra are made on the spot.
 
 ## Credits
 

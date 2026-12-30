@@ -1,8 +1,8 @@
 **"ANOTHER FOOL DARES THE FOG?"**
 
-Yes. This one. You are three characters tall, and the thing across the arena is eight, with a health bar as wide as your window and something to say about your chances. It lifts its club. A red line of stars lights up under your feet. You have about half a second to do something clever.
+Yes. This one! You're three characters tall. The thing across the arena is eight, with a health bar as wide as your window and opinions about your chances. It lifts its club, a red line of stars lights up under your feet, and you've got half a second to do something clever.
 
-That is Good Game: no map, no shopping, no long walk back. You pick a fighter, step through the fog, and it's you and a boss until one of you is a heap on the floor. Most fights are settled within half a minute. Lose, and **R** puts you back in front of the same giant, a little wiser.
+Good Game is **a boss rush: nothing but the big fights**. No map, no shopping, no long walk back from the bonfire. Pick a fighter, step through the fog, and settle it. Most fights are over in half a minute, one way or the other, and **R** throws you right back in, a little wiser and a lot crosser.
 
 ## Read the stars
 
@@ -44,7 +44,7 @@ Four kinds of giant wait in the fog: the Warden, the Blademaster, the Oracle and
 
 ## History
 
-Vicente Mataix Ferrándiz made Good Game on one December day in 2026, two days before Christmas. It began as a small fight in the fog. Within the hour the bosses had grown to three times your size and learned to talk, and soon after that you could double jump, duck and dash through the air to keep up with them.
+One day. That's how long Vicente Mataix Ferrándiz took to build this, on December 23, 2026, when everybody else was wrapping presents. The bosses started out small, and that lasted about an hour. Then they shot up to three times your height and learned to taunt you, so the hero needed a double jump, a duck and a dash through the air just to keep up.
 
 ## Credits
 

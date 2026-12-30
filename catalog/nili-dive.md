@@ -1,8 +1,10 @@
-**One breath. A whole sea of fish. How deep do you dare?**
+**ONE BREATH. A WHOLE SEA OF FISH. HOW GREEDY ARE YOU?**
 
-The sun is going down over the ice, and you are a seal: round, white, freckled and hungry. Tip your nose down and the water turns from bright blue to ink. Little orange sprats scatter in front of you, green mackerel slip by just out of reach, and up in the corner your air is running out.
+You're a seal: round, white, freckled and extremely hungry. Orange sprats scatter in front of your nose. Fat green mackerel slip past just out of reach. Down in the dark, something with a little lamp on its head is worth a hundred points.
 
-Here is the trouble. A fish in your belly is worth nothing until you're back at the surface. And the more you carry, the more each one is worth: four fish count double, sixteen count five times over. So you go for one more. And one more. And then the edges of the sea start to beat like a heart, and it's a long way up.
+Here's the catch. A fish only counts once you're **back at the surface**, and the more you carry, the more every one is worth: four fish count double, sixteen count five times over! So you go for one more. Then one more. Then the edges of the sea start to beat like a heart, and it's a very long way up.
+
+A dive takes half a minute. Nobody has ever done just one.
 
 ## What lives down there
 
@@ -32,7 +34,7 @@ A bigger window shows more of the sea.
 
 ## History
 
-Nili is a young programming language by Tuna Kılıç, and its mascot is a blue seal that bobs in the waves on its home page. Three days before Christmas 2026 he let the seal go for a swim, in a sea written from the first bubble to the last shark in the seal's own language.
+Most programming languages have a mascot. This one's mascot has a game! Nili is a young language by Tuna Kılıç, and a blue seal bobs in the waves on its home page. In December 2026 the seal finally got to go for a swim, in a sea that's written entirely in its own language.
 
 ## Credits
 

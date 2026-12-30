@@ -1,8 +1,8 @@
 **YOU ARE GREEN. YOU ARE HUNGRY. YOU EAT ONLY MULTIPLES OF SEVEN.**
 
-The Nommer has two legs, a very large mouth and one rule at the top of the screen. *Multiples of 7*, it says, so 14 is lunch and 21 is lunch and 27 is a trap. It looks so much like one of yours, doesn't it? Meanwhile something with a single eye has come in from the left and is crossing the board in a straight line, and you're standing on that line. Quick: is 56 yours or not?
+Meet the Nommer: two legs, an enormous mouth and one rule at the top of the screen. *Multiples of 7*, it says today, so 14 is lunch, 21 is lunch and 27 is a dirty trick. And hurry up, because something with one eye has just come in from the left, and you're standing in its way. Quick! Is 56 yours or not?
 
-That's nomnum. It's quick mental arithmetic with somebody chasing you.
+That's nomnum: **quick mental math, but it's an arcade game**. The board fills up with numbers, the Snarks close in, and your brain does sums faster than it has since school, because now there's something chasing it.
 
 ## Eleven ways to be hungry
 
@@ -46,7 +46,7 @@ The first screen shows a few shapes and asks whether they look smooth. If you se
 
 ## History
 
-Schools have had number-eating games on their computers since the eighties, and plenty of people remember them as the best part of math class. Aaron Bockelie made his own for the terminal in December 2026, with his own monsters, pixel art made of text and a chiptune band that speeds up when only a few answers are left.
+Remember the number-eating games on the school computer, the ones that made math the best hour of the day? Aaron Bockelie made a brand-new one for the terminal in December 2026, with original monsters, chunky pixel art and a chiptune band that really picks up the pace when only a few answers are left.
 
 ## Credits
 

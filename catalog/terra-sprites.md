@@ -1,23 +1,19 @@
-**SPRITE #544 HAS JUST TRIED TO EAT A THORNBUSH.**
+**SPRITE #544 HAS JUST TRIED TO EAT A THORNBUSH. SPRITE #544 WILL NOT BE DOING THAT AGAIN.**
 
-It hurt. The log says so, and one line later it says what #544 made of it: *thornbushes are bad*. Nobody told it. From now on it walks around them, and any youngster who was watching may have learned the same thing for free.
+Nobody programmed that. The sprite got pricked, the log noted "thornbushes are bad", and from now on #544 walks around them. Any youngster who happened to be watching may have learned it, too, for free.
 
-This is a terrarium. Thirty small creatures wander over meadows and beaches, and every one of them has genes, a body that gets thirsty and tired, and a brain that starts out knowing very little. You don't steer them. You pick one, lean in, and find out who it is.
+Welcome to Terra Sprites, **a terrarium of little creatures who live, learn and breed on their own**. Each of the thirty has genes from its parents, a body that runs on chemistry and a brain that starts out knowing next to nothing. You don't control them. You watch, you pick a favorite, you give it a name, and ten minutes later you know that Pip is fond of #3813, nervous around strangers, and forever setting off for the water and changing her mind on the way.
 
-Give it a name and it stops being a number. **Follow Pip for ten minutes** and you'll know that she's fond of #3813, nervous around strangers, forever starting for the water and changing her mind on the way. Her brain is open on the right the whole time: what has caught her eye, what she decided, and what she thinks of berries.
+- **Look inside their heads**: the brain is open the whole time. See what caught a sprite's eye, what it decided, and what it thinks of berries
+- **Reach in**: pet a sprite each time it kicks a ball and it will kick more balls. Zap it when it misbehaves. Hand a hungry one a berry and make a friend
+- **Romance!** They call, they dance, they pair up, and they miss each other when one is gone
+- **Families**: eggs hatch into youngsters with a bit of both parents, and the family tree remembers everyone
+- **Every seed is its own story**: seed 7 with your hands off goes the same way every time. Give away a single berry and history changes
+- **Replays**: your last session is always kept. Watch it again, or jump in halfway and take it somewhere new
 
-- **They learn**, from what happens to them and from watching each other
-- **They fall for each other**: they call, they dance, they become partners, and they miss each other when one is gone
-- **They have families**: eggs hatch into youngsters with a bit of both parents, and the family tree remembers everyone
-- **You can reach in**: pet a sprite for something you like, zap it for something you don't, drop a berry beside a hungry one, roll a ball into the meadow
-- **Every seed is its own story**: seed 7 with your hands off goes the same way every time, and one berry from you changes everything after it
-- **Replays**: the last session is always kept, and you can step into it halfway and take over
+**Give it an hour and there are grandchildren.** The first minutes of a new world are quiet, so speed it up to 4x, follow somebody with **T**, and leave it open beside your work. Can't wait? `terra-sprites --fast-forward 3` runs three hours in about a minute and hands you a world full of families to meet.
 
-**It takes its time.** The first minutes of a new world are quiet: everybody is grown up, calm and strolling about. Speed it up to 4x, follow somebody with **T**, and leave it open beside your work. An hour later there are grandchildren. If you can't wait, `terra-sprites --fast-forward 3` runs three hours in about a minute and saves a world full of families to explore.
-
-Sprites do grow old, and in a dry spot some don't make it. It says so plainly in the log, and life goes on around them.
-
-It plays in a small window, but in 100x30 the map, the sprite and the log all fit side by side.
+Sprites do grow old, and in a dry spell not all of them make it. The log says so plainly, and their children carry on.
 
 ## Controls
 
@@ -33,7 +29,7 @@ It plays in a small window, but in 100x30 the map, the sprite and the log all fi
 
 ## History
 
-Fauxpaw started in September 2026 with a plan called *A Sprite Lives*: one creature, one brain, one thornbush. A month later came *Generations*, and with it courtship, eggs and family trees. Bodies with limbs are next, so they can push, pull and carry things. After that, says the road map, the terrarium turns out to be a ship.
+If you ever lost a summer to *Creatures*, you'll recognize the feeling: that's the game Fauxpaw had in mind when this terrarium got its first inhabitant in September 2026. The first milestone was called *A Sprite Lives*. The second was *Generations*. Next they get proper bodies, with limbs to push, pull and carry things. And after that, says the road map, quite calmly, the terrarium turns out to be a ship.
 
 ## Credits
 

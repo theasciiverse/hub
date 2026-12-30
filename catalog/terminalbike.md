@@ -1,8 +1,8 @@
 **THREE. TWO. ONE. TWIST IT!**
 
-Five lanes of dirt, a bike, and a finish line a thousand steps away. The throttle gets you to forty. The turbo gets you to sixty, and it gets you there right now, but the engine can take about four seconds of it before it boils over and drops you to a crawl. Watch the gauge go from green to red. Switch it off in time. Then do it again, sooner than you should.
+If you ever wore out a controller on a motocross game, get in here. Five lanes of dirt, one bike, and a finish line a thousand steps away. The throttle takes you to forty. **The turbo takes you to sixty, right now**, and four seconds later it boils the engine and leaves you crawling. So watch the gauge, let go in the nick of time, and then do it again much sooner than you should.
 
-A good run is over in twenty-something seconds. So is a bad one, nearly, and that's the trouble: you know exactly which patch of mud did it, and Enter is right there.
+A good run takes twenty-something seconds. So does a bad one, and you know exactly which patch of mud did it. And Enter is right there.
 
 ## What's on the track
 
@@ -31,7 +31,7 @@ No key needs holding down. A wider window shows more of the track ahead, and tha
 
 ## History
 
-Jun Tanaka put Terminal Bike on GitHub on a Sunday in April 2026, with the ramps, the mud and the overheating engine already in it. The next two weeks brought keys for vi players, the big yellow countdown, the last stretch where everybody rides on past the finish line, and the rider who needs no rider.
+Jun Tanaka put Terminal Bike online on a Sunday in April 2026 with all the good stuff already in it. Then came the finishing touches: the big yellow countdown, the last stretch where everybody rides on past the line, and a bike that races all by itself while you get some work done.
 
 ## Credits
 

@@ -1,24 +1,15 @@
-**4000 BC. Two bands of Settlers, one Militia, and a great deal of dark.**
+**IT'S 4000 BC. BY THE TIME YOU LOOK UP, IT'LL BE 4 A.M.**
 
-Somewhere out there is a river worth a city. Found it, wall it, and send the
-second band over the hills for another. By the time the map has a coastline
-you will have neighbors, and they introduce themselves: "Good day. Our
-soldiers are well drilled and our gardens well kept. Do not step on either."
+You've got two bands of Settlers, one Militia and a great deal of darkness. Somewhere out there is a river worth a city. Found it, wall it, and send the second band over the hills to found another. Soon the map has a coastline, and you have neighbors, and they're charming: "Good day. Our soldiers are well drilled and our gardens well kept. Do not step on either."
 
-From there it is the long road you know you will stay up for. Bronze to
-railroads, Despotism to whatever your people will put up with, a wonder
-finished one turn before a rival's. Load Phalanxes on a Trireme and go look
-for the other continent. Slip a Diplomat into a foreign city and come home
-with somebody else's science. Win by conquest, or be the first to land a
-spaceship on Alpha Centauri.
+You know this road, and you know you'll stay up for it. **Bronze to railroads, Despotism to whatever your people will put up with, just one more turn.** Finish a wonder one turn before a rival does. Load Phalanxes on a Trireme and go looking for the other continent. Slip a Diplomat into a foreign city and come home with somebody else's science. Then conquer the world, or leave it: the first spaceship to Alpha Centauri wins.
 
 - **Fourteen peoples**, each with their own five minutes of music
-- **Two to six computer rivals** who settle islands, sail, fly, build wonders
-  and only know what they have seen
-- **Every citizen counts**: pick the tiles a city works, or let the governor
-- **The powergraph**: every people's rise and fall since turn one, met or not
-- **A civilopedia** in the game, with the rules, the units and every key
-- **The bigger your window, the more world you see**
+- **Two to six rivals** who settle islands, sail, fly, build wonders, and only know what they've seen for themselves
+- **Every citizen counts**: choose the tiles a city works, or let the governor do it
+- **The powergraph**: watch every people's rise and fall since turn one
+- **A civilopedia**, with the rules, the units and every key
+- **A bigger window shows more world**
 
 ## Controls
 

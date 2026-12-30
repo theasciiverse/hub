@@ -1,8 +1,8 @@
-**YOU NEED YOUR OWN COPY OF ANOTHER WORLD TO PLAY.** Another Rift is the engine; the game itself is not included. Get *Another World: 20th Anniversary Edition* on [GOG](https://www.gog.com/en/game/another_world_20th_anniversary_edition) or [Steam](https://store.steampowered.com/app/233550/), and Another Rift plays it in your terminal.
+**YOU NEED YOUR OWN COPY OF ANOTHER WORLD TO PLAY.** Another Rift is the engine; the game itself is not included. Get *Another World: 20th Anniversary Edition* on [GOG](https://www.gog.com/en/game/another_world_20th_anniversary_edition) or [Steam](https://store.steampowered.com/app/233550/), and Another Rift plays it in your terminal. It's worth every cent!
 
-Late at night, a young physicist parks his Ferrari, rides the lift down to his laboratory and starts an experiment. Then the lightning strikes. Lester Knight Chaykin comes to under water, in a world that is not his, with something reaching up from below. **SWIM!**
+Late at night, a young physicist parks his Ferrari, rides the lift down to his laboratory and starts an experiment. Outside, a storm is brewing. **Lightning strikes!** And Lester Knight Chaykin comes to underwater, in a world that isn't his, with something reaching up from below. **SWIM!**
 
-No score, no health bar, no word of explanation: just you, an alien world that wants you dead, and one unlikely friend. Every scene is drawn from the game's own polygons, live, in blocks, sextants and diagonal wedges, or in Braille at the press of a key.
+If you played this in 1991, you've never forgotten it. If you didn't, we envy you. There's no score, no health bar and not one word of help: just you, a breathtaking alien world that wants you dead, and one unlikely friend. Every scene is drawn live from the game's own polygons, in blocks, sextants and diagonal wedges, or in Braille at the press of a key.
 
 ## Adding your copy
 
@@ -28,7 +28,9 @@ You do this once.
 
 ## History
 
-Eric Chahi began Another World in 1989 and made nearly all of it himself: the design, the art, the writing, and a small virtual machine to run it, so that the same game could move from computer to computer. Delphine Software released it on the Amiga and Atari ST in 1991. Its flat polygons, film cuts and wordless story shaped a generation of games after it. Another Rift is one more machine for that virtual machine to run on, built from Chahi's own technical notes.
+For two years Eric Chahi sat down and made a game nearly all by himself: the design, the art, the writing, even a little imaginary computer to run it on, so that it could travel from one real machine to the next. Delphine Software released Another World on the Amiga and Atari ST in 1991. Its flat, bold shapes, its film cuts and its wordless story left their mark on a whole generation of games.
+
+That imaginary computer has kept its promise ever since, and has turned up on one real machine after another. Now it runs in a terminal, built from Chahi's own technical notes.
 
 ## Credits
 
