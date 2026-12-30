@@ -34,7 +34,7 @@ Each scene arrives in colors that suit it. Press **t** and the whole show change
 - `--duration 60`: seconds for each scene
 - `drift config --init`: writes a settings file for speeds, numbers of stars and themes of your own
 
-From a terminal, start the show with `drift --showcase`; plain `drift` plays in a random order until you press any key.
+With `--showcase=false` drift is a plain screensaver: random order, and any key ends it.
 
 ## Credits
 
