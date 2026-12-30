@@ -1,0 +1,48 @@
+schema_version = 1
+id = "fantasmagorie"
+kind = "movie"
+title = "Fantasmagorie"
+description = "Émile Cohl's 1908 film, often called the first cartoon: a hand draws a clown, and a bottle becomes a flower, the flower an elephant. Silent, white on black, every line traced for your terminal."
+year = 1908
+license = "MIT"
+repo = "theasciiverse/fantasmagorie"
+provenance = "Émile Cohl drew and filmed Fantasmagorie for Gaumont in Paris, where it was first shown on August 17, 1908. The lines were traced from the film, drawing by drawing, in 2026."
+topics = ["cartoon", "animation", "silent film", "short film", "line drawing", "clown", "elephant", "1908", "france", "braille"]
+old = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# the film itself, to watch as a film; the copy the lines were traced from is
+# in SOURCE.md in theasciiverse/fantasmagorie
+[upstream]
+name = "Émile Cohl"
+url = "https://commons.wikimedia.org/wiki/File:La_Fantasmagorie_(1908).webm"
+
+# plays the film at the window's size; q or Esc ends it. RUST_LOG=debug logs to
+# stderr; it saves nothing
+[exec]
+game = "fantasmagorie"
+args = []
+
+# drawn anew for every size; readable from here up
+[min_terminal]
+cols = 80
+rows = 24
+
+# 24-bit color, 256 without it, NO_COLOR without either; keyboard only
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+glyphs = ["braille"]
+
+# 100x30, asciiverse/record-preview.sh: the hand draws the clown, then from the
+# bottle to the elephant, and the ride out on the horse
+[media]
+cast = "asciiverse/fantasmagorie.cast"
+thumbnail_at = 24.0
+
+[release]
+source = "github"
