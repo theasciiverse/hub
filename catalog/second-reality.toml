@@ -1,0 +1,49 @@
+schema_version = 1
+id = "second-reality"
+kind = "art"
+title = "Second Reality"
+description = "The demo that made PC owners stare in 1993, now made of text! Glass solids, plasma, a dot tunnel, a flight through a city: 15 minutes of Future Crew's finest, drawn live to the original music."
+year = 1993
+license = "Unlicense"
+repo = "theasciiverse/second-reality"
+provenance = "Future Crew, a handful of young Finns, won the PC demo competition at Assembly in July 1993 with it. Slashdot later put it among the top 10 hacks of all time, and for its 20th birthday Future Crew gave it to everyone."
+topics = ["demoscene", "demo", "future crew", "assembly", "1993", "finland", "plasma", "rotozoom", "tracker music", "mosaic", "braille", "ascii art", "classic"]
+old = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# the original's source and data, from which our version takes its movement,
+# timing, pictures and music
+[upstream]
+name = "Future Crew"
+url = "https://github.com/mtuomi/SecondReality"
+
+# the whole show with its music; q quits. RUST_LOG=debug logs to stderr; it
+# saves nothing
+[exec]
+game = "second-reality"
+args = []
+
+# drawn anew for every size; more detail in large windows
+[min_terminal]
+cols = 80
+rows = 24
+
+# 24-bit color, 256 without it, NO_COLOR without either; keyboard only.
+# Sextants and wedges only where the terminal is known to draw them itself
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+glyphs = ["braille"]
+
+# 100x30, asciiverse/record-preview.sh: the ships, the blast and the title, the lens, the
+# rotozoomer, the plasma cube and the city
+[media]
+cast = "asciiverse/second-reality.cast"
+thumbnail_at = 16.0
+
+[release]
+source = "github"
