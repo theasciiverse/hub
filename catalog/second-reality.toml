@@ -43,7 +43,7 @@ glyphs = ["braille"]
 # rotozoomer, the plasma cube and the city
 [media]
 cast = "asciiverse/second-reality.cast"
-thumbnail_at = 16.0
+thumbnail_at = 15.3
 
 [release]
 source = "github"
