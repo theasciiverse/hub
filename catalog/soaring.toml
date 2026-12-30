@@ -1,0 +1,45 @@
+schema_version = 1
+id = "soaring"
+kind = "game"
+title = "Soaring"
+description = "No engine, only height and the air. Ride the wind over snowy mountains by sailplane, hang glider or paraglider, or pull on a wingsuit and thread the rock at 210 km/h, rolling and flipping as you go."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/soaring"
+provenance = "Asciiverse made Soaring in Rust in 2026, for the love of flying without an engine. Its valley is imaginary, in the spirit of New Zealand's high country."
+topics = ["gliding", "flight", "3d", "wingsuit", "sailplane", "stunts", "relaxing", "gamepad", "real-time", "rust"]
+genre = "sports"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# scores, stars, settings and ghosts are in $XDG_DATA_HOME/soaring;
+# RUST_LOG=soaring=debug logs to stderr
+[exec]
+game = "soaring"
+args = []
+
+[min_terminal]
+cols = 80
+rows = 24
+
+# drawn on the graphics card where there is one, else on the processor
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+gamepad = true
+glyphs = ["sextants"]
+
+system_deps = ["libasound2", "libudev1"]
+
+# 100x30, CAST=asciiverse/soaring.cast cargo test --release preview: the
+# Needles, the sailplane, the Steps and the clubhouse
+[media]
+cast = "asciiverse/soaring.cast"
+thumbnail_at = 10.0
+
+[release]
+source = "github"
