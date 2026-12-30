@@ -1,0 +1,50 @@
+schema_version = 1
+id = "flipspire"
+kind = "game"
+title = "Flipspire"
+description = "Pull the plunger and don't blink! Eight cheerful pinball tables drawn in text: blow up a brick wall, ride the hand of a clock tower, land on the moon, and play on through a thunderstorm."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/flipspire"
+provenance = "Greenisus1 runs a little app store for the Raspberry Pi and keeps filling it with games that need nothing but a terminal. Flipspire, the pinball table, arrived there in October 2026, made to be played over SSH as happily as on the Pi itself."
+changes = "PATCHES.md"
+topics = ["pinball", "arcade", "physics", "high-score", "quick", "raspberry-pi", "keyboard", "python", "family"]
+genre = "pinball"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# main at e7394b6 (October 19, 2026), version 1.1.0, untagged; the physics and
+# first table are reworked and seven tables are ours, PATCHES.md in theasciiverse/flipspire
+[upstream]
+name = "Greenisus1"
+url = "https://github.com/Greenisus1/flipspire"
+git = "https://github.com/Greenisus1/flipspire"
+
+# a folder with the program and Python's parts, no Python needed; the best scores
+# are in $XDG_DATA_HOME/flipspire; LOG_LEVEL=info logs to stderr
+[exec]
+game = "flipspire"
+args = []
+
+# the game asks for this size itself
+[min_terminal]
+cols = 70
+rows = 24
+
+# box lines, blocks, geometric shapes and the named terminal colors; keyboard only
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+
+# 80x24, asciiverse/record-preview.py: the menu, the Brickyard, the Clock Tower
+# and Thunderstorm; the still is the dynamite going off
+[media]
+cast = "asciiverse/flipspire.cast"
+thumbnail_at = 9.95
+
+[release]
+source = "github"
