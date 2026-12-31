@@ -10,6 +10,8 @@ The Aztecs played patolli for stakes, and played it hard: when there was nothing
 - **The friar's equipment**: the mat, the cross, the twelve stones and the beans as Diego Durán described them around 1579
 - **R. C. Bell's rules**: the game as a games historian rebuilt it in 1969, pinched squares, rounded ends and all
 - **A purse and a pool**: every forfeit counts, and the winner takes it all
+- **Five black beans** cast beside a painted mat, white holes up or down
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Play the computer at three strengths, as Red or Blue, or a friend at the same keyboard.
 
@@ -25,6 +27,7 @@ Play the computer at three strengths, as Red or Blue, or a friend at the same ke
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

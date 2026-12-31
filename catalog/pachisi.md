@@ -9,6 +9,8 @@ At the emperor Akbar's court, around 1590, as many as two hundred players would 
 - **Pachisi after Tylor**: six cowries and the rules as Rajendralala Mitra of Calcutta gave them in 1879, castles and all, and three big throws in a row rot away to nothing
 - **Pachisi after Falkener**: the rules of 1892 that R. C. Bell reprinted, where a crowd of men on an open square is at its own peril: one enemy landing there takes them all!
 - **Chaupar after Abu'l-Fazl**: the game of Akbar's court, with three long dice, men already out on the board, no castles, and doublets that march a pair forward together
+- **A cross of cloth and six cowrie shells**, thrown beside it mouth up or mouth down; chaupar has its long dice
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Play the computer at three strengths, from either partnership, or a friend at the same keyboard; each side plays both colours of its partnership.
 
@@ -24,6 +26,7 @@ Play the computer at three strengths, from either partnership, or a friend at th
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

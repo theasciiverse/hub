@@ -9,6 +9,8 @@ Every jump you make opens a hollow your rival might use. Every stone you take mi
 - **Puʻuhonua o Hōnaunau**: the park's own rules, on the 9 by 11 board of its old stone papamū
 - **King's papamū**: the great board of 238 squares, fourteen by seventeen, that James King counted in 1779
 - **The computer at three strengths**, from either side, or a friend at the same keyboard
+- **Black lava and white coral** on a board of gray rock
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 ## Controls
 
@@ -23,6 +25,7 @@ Every jump you make opens a hollow your rival might use. Every stone you take mi
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

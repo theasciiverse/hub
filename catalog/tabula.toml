@@ -32,7 +32,7 @@ gamepad = false
 
 [media]
 cast = "asciiverse/casts/tabula.cast"
-thumbnail_at = 40.0
+thumbnail_at = 52.0
 
 [release]
 source = "github"

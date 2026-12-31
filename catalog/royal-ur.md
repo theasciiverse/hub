@@ -10,6 +10,8 @@ So which game will you play? Four reconstructions are here:
 - **British Museum 1990s**: five pieces and no safe square anywhere, a meaner race
 - **R. C. Bell 1960**: a betting game! Pieces enter only on a five, every rosette makes your opponent pay into the pool, and your purse carries from game to game
 - **The Babylonian tablet**: five birds, the Swallow, the Storm-bird, the Raven, the Rooster and the Eagle, each brought on by its own throw; a sheep's knucklebone, and an ox's you can **dare** for a bigger throw or nothing at all; rosettes that pay out to whoever lands and charge whoever passes
+- **A board of shell and lapis**, its rosettes red and blue, with jewel-tipped lots that land beside it
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Lose your whole purse and you will know why Babylon kept its accounts in clay. Play the computer at three strengths, or a friend at the same keyboard.
 
@@ -27,6 +29,7 @@ Lose your whole purse and you will know why Babylon kept its accounts in clay. P
 - `--demo`: the computer plays both sides
 - `--seed N`: the same throws every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

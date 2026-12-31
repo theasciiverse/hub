@@ -11,6 +11,8 @@ And when you're down to your last three? In today's game your men fly to any emp
 - **Three Men's Morris**: three men each on a little square, where a mill wins outright
 - **Three Men's Morris, placing only**: four counters each and no moving, noughts and crosses in pieces
 - **The computer at three strengths**, from either side, or a friend at the same keyboard
+- **Turned black and white men** on a warm wooden board with the lines cut into it
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 ## Controls
 
@@ -25,6 +27,7 @@ And when you're down to your last three? In today's game your men fly to any emp
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

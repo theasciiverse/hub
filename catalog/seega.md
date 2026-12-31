@@ -10,6 +10,8 @@ Move a kelb so that an enemy kelb is caught between it and another of yours, and
 - **Seega of seven**: seven by seven, twenty-four kelbs each
 - **Seega of nine**: nine by nine, forty kelbs each, a long war of position
 - **Every capture shown before you make it**: the kelbs a step would take are marked ✕ as you aim
+- **Gray stone and red brick** in holes pressed into the sand
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Play the computer at three strengths, from either side, or a friend at the same keyboard.
 
@@ -26,6 +28,7 @@ Play the computer at three strengths, from either side, or a friend at the same 
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

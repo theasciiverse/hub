@@ -32,7 +32,7 @@ gamepad = false
 
 [media]
 cast = "asciiverse/casts/royal-ur.cast"
-thumbnail_at = 60.0
+thumbnail_at = 58.5
 
 [release]
 source = "github"

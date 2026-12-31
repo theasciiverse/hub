@@ -9,6 +9,8 @@ This is chess as it was played a thousand years ago, at the court of the caliphs
 - **Chaturanga, the Indian rules**: where the shah left without a move is the winner
 - **The elephant in the corner**: another Indian game, the elephant starting in the corner and leaping two squares straight along the ranks and files
 - **Al-Biruni's elephant**: "the trunk and the four feet", one more elephant from India
+- **Red and black men on a ruled cloth**, each with its letter
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Play the computer at three strengths, from either side, or a friend at the same keyboard.
 
@@ -24,6 +26,7 @@ Play the computer at three strengths, from either side, or a friend at the same 
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

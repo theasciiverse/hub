@@ -11,6 +11,8 @@ Nobody wrote the rules down. What survives is the boards, the sticks, and tomb p
 - **Kendall, five pieces**: the rules on most Senet sets sold today
 - **Kendall, seven pieces**: Timothy Kendall's 1978 original, where a piece fallen into the water freezes your whole side until you fish it out
 - **R. C. Bell 1960**: ten men a side, a long die, and capture by landing: whoever bears off the most men wins
+- **Ivory cones against ebony spools** on a board of ebony and acacia, with split sticks that tumble as they fall
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Play the computer at three strengths, or a friend at the same keyboard.
 
@@ -28,6 +30,7 @@ Play the computer at three strengths, or a friend at the same keyboard.
 - `--demo`: the computer plays both sides
 - `--seed N`: the same throws every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

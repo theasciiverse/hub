@@ -13,6 +13,8 @@ Lost a game? Then comes the vela! The winner hands you seventeen of his men, one
 - **The vela**: the game of revenge, seventeen men handed over before the winner strikes back
 - **Fanoron-dimy**: "a small, quick fanorona" on five by five
 - **The computer at three strengths**, from either side, or a friend at the same keyboard
+- **Stones on a stone board**, its lines cut deep and the last move ringed in gold
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 ## Controls
 
@@ -27,6 +29,7 @@ Lost a game? Then comes the vela! The winner hands you seventeen of his men, one
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

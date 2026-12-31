@@ -8,6 +8,8 @@ Play the fox and it's a hunt: find the gap, wait for the slip, pick the gaggle a
 - **Seventeen geese**: four more geese in the line, but none may ever step back. Wedge them in and the fox wins anyway!
 - **Chains of jumps**: the fox may turn between jumps and stop when he likes; point at a landing and every goose the jump would eat turns red
 - **The computer at three strengths**, as fox or geese, or a friend at the same keyboard
+- **A proper fox, ears and all**, loose among white geese on dark wood
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 ## Controls
 
@@ -22,6 +24,7 @@ Play the fox and it's a hunt: find the gap, wait for the slip, pick the gaggle a
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

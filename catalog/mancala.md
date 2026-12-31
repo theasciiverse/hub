@@ -12,6 +12,8 @@ Mancala isn't one game but hundreds, played from West Africa to the Philippines,
 - **Pallanguli**: the Tamil game, where four seeds in a hole make a cow for its owner
 - **Toguz Kumalak**: nine holes of nine stones from the Kazakh steppe, where three stones in an enemy hole make it yours for good
 - **Bohnenspiel**: the bean game a Shah of Persia gave to Catherine the Great
+- **Seeds you can see**, heaped in pits cut into warm wood and sown one at a time
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Some games run over several boards: Kalah to 40 points, Lane's Cairo games to 60, Pallanguli round after round until someone is cleaned out. Play the computer at three strengths, from either side, or a friend at the same keyboard.
 
@@ -27,6 +29,7 @@ Some games run over several boards: Kalah to 40 points, Lane's Cairo games to 60
 
 - `--demo`: the computer plays both sides, going through the games in turn
 - `--seed N`: the same game every time
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

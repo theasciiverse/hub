@@ -12,6 +12,8 @@ The Norse rules are lost, so choose your saga:
 - **Tablut 9x9, after Linnaeus**: eight Swedes and their king against sixteen Muscovites, as the Sámi played it in Lapland in 1732, and the king escapes to any edge
 - **Tablut 9x9, after Bell 1960**: the same game as an 1811 mistranslation left it, with a king only four can take. He shouts **Raichi!** when he sees one way out and **Tuichi!** when he sees two. It is not fair, and it is fun
 - **The computer at three strengths**, from either side, or a friend at the same keyboard
+- **A gold king on carved wood**, his men in ivory and ebony round him
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 ## Controls
 
@@ -26,6 +28,7 @@ The Norse rules are lost, so choose your saga:
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

@@ -7,6 +7,8 @@ Now it's your turn at the board. Fifteen men each, three dice, and a race round 
 - **Tabula, the colours opposite**: the sides run against each other, as in backgammon, after Becq de Fouquières and Austin, the two who worked out Zeno's game
 - **Tabula, the colours the same way**: R. C. Bell's game, both sides running the same way round, so every point is fought over from the first throw
 - **Ludus duodecim scriptorum**: the older Roman game of twelve lines, on three rows of twelve, as Cicero and Ovid knew it
+- **Round men stacked on painted points**, with three ivory dice thrown beside the board
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 Play the computer at three strengths, from either side, or a friend at the same keyboard. Can you do better than the emperor?
 
@@ -22,6 +24,7 @@ Play the computer at three strengths, from either side, or a friend at the same 
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

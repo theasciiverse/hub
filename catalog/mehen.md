@@ -11,6 +11,8 @@ Bluff, double-bluff, and read your rival's face... or the computer's. It mixes i
 - **One against one, or teams of two or three**, as a relief from King Sahure's causeway shows three players on each side of the board
 - **A look-away screen** when two people share the keyboard, so nobody sees the fist
 - **The computer at three strengths**
+- **Glossy marbles** on a serpent carved in stone
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 ## Controls
 
@@ -26,6 +28,7 @@ Bluff, double-bluff, and read your rival's face... or the computer's. It mixes i
 - `--demo`: the computer plays both teams
 - `--seed N`: the same choices every time
 - `--plain`: start without the ornament, for fonts that draw braille thin
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 

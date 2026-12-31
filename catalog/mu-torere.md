@@ -7,6 +7,8 @@ It sounds simple. It's a knife-edge! Step into the pūtahi at the wrong moment a
 - **The pūtahi beside an enemy**: today's rule; a man may step into the centre only from beside an enemy man, and two perfect players draw
 - **Mū tōrere after Best**: the rule exactly as Tuta Nihoniho gave it, where it guards only the opening move and the side that moves second can win at once; play it and see how
 - **The computer at three strengths**, from either side, or a friend at the same keyboard
+- **Black and white stones** on dark wood
+- **Moves you can follow**: pieces lift, slide and fade as they are played, and any key hurries them along
 
 ## Controls
 
@@ -18,6 +20,7 @@ It sounds simple. It's a knife-edge! Step into the pūtahi at the wrong moment a
 
 - `--demo`: the computer plays both sides
 - `--seed N`: the same game every time
+- `--still`: pieces jump to their places instead of sliding
 
 ## History
 
