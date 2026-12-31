@@ -34,7 +34,7 @@ system_deps = ["libasound2", "libudev1"]
 
 [media]
 cast = "asciiverse/1d-pong.cast"
-thumbnail_at = 3.0
+thumbnail_at = 26.0
 
 [release]
 source = "github"
