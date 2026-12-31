@@ -1,0 +1,40 @@
+schema_version = 1
+id = "five-hundred"
+kind = "game"
+title = "Five Hundred"
+description = "Name your trumps, grab the kitty and win the tricks you promised. Or go misère and lose every one of them on purpose! The card game Australia took to heart."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/five-hundred"
+provenance = "500 was born in the United States, where its rules were published in 1904. Then bridge came along, and it was Australia that kept playing. We made this table for it in 2026."
+topics = ["500", "cards", "trick-taking", "bidding", "misere", "euchre", "australia", "single-player", "family", "rust"]
+genre = "card"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# settings and the saved game are in $XDG_STATE_HOME/five-hundred;
+# LOG_LEVEL=debug logs to stderr
+[exec]
+game = "five-hundred"
+args = []
+
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "basic"
+mouse = false
+
+system_deps = ["libasound2"]
+
+[media]
+cast = "asciiverse/five-hundred.cast"
+thumbnail_at = 1.0
+
+[release]
+source = "github"
