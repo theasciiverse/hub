@@ -1,0 +1,39 @@
+schema_version = 1
+id = "csirac"
+kind = "movie"
+title = "CSIRAC"
+description = "Sydney, 1951: a room full of glowing valves plays Colonel Bogey. Australia's first computer comes alive in your terminal, and every light moves with the music."
+year = 2026
+license = "MIT"
+repo = "theasciiverse/csirac"
+provenance = "Made by Asciiverse in 2026 about the computer built in Sydney in the late 1940s, one of the first in the world to play music."
+topics = ["computer history", "australia", "sydney", "1951", "computer music", "valves", "mercury delay line", "paper tape", "ascii art"]
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# the whole film, then it waits at The End; q quits. LOG_LEVEL=debug logs to stderr; it
+# saves nothing
+[exec]
+game = "csirac"
+args = []
+
+[min_terminal]
+cols = 80
+rows = 24
+
+# 24-bit color, 256 without it, NO_COLOR without either; keyboard only
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+glyphs = ["braille"]
+
+[media]
+cast = "asciiverse/csirac.cast"
+thumbnail_at = 24.0
+
+[release]
+source = "github"
