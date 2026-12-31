@@ -1,0 +1,39 @@
+schema_version = 1
+id = "two-up"
+kind = "game"
+title = "Two-up"
+description = "Two pennies spin up past the moon, and the whole ring holds its breath. Australia's old coin game, played for matchsticks: bet with your mates, or take the kip and try for three heads in a row!"
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/two-up"
+provenance = "We made Two-up from the real rules of the ring. The people around it are invented; the places and the pennies aren't."
+topics = ["australia", "coins", "luck", "history", "short", "rust"]
+genre = "board"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# best nights are in $XDG_STATE_HOME/two-up
+[exec]
+game = "two-up"
+args = []
+
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+
+system_deps = ["libasound2"]
+
+[media]
+cast = "asciiverse/two-up.cast"
+thumbnail_at = 2.0
+
+[release]
+source = "github"
